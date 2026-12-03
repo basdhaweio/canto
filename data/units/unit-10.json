@@ -1,0 +1,2434 @@
+{
+  "id": "unit-10",
+  "number": 10,
+  "title": "Health Care for Beginners",
+  "sources": [
+    "Unit 10 Healthcare.pdf",
+    "Unit 10 Practice.pdf"
+  ],
+  "goals": [],
+  "vocab": [
+    {
+      "id": "u10-v001",
+      "zh": "喂！",
+      "jp": "wai2",
+      "en": "Hello! (especially on the phone)",
+      "section": "Set 1",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u10-v002",
+      "zh": "诊所",
+      "jp": "can2 so2",
+      "en": "Clinic",
+      "section": "Set 1",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v003",
+      "zh": "帮",
+      "jp": "bong1",
+      "en": "On behalf, for the benefit of",
+      "section": "Set 1",
+      "pos": "",
+      "notes": "Met in Unit 4 as to help; always comes in front of the other verb (ngo5 bong1 nei5 zing2 saa1 leot6 I'll make the salad for you)"
+    },
+    {
+      "id": "u10-v004",
+      "zh": "挂号",
+      "jp": "gwaa3 hou6",
+      "en": "To register",
+      "section": "Set 1",
+      "pos": "verb",
+      "notes": "Dialogue 1 writes it 掛号"
+    },
+    {
+      "id": "u10-v005",
+      "zh": "舒服",
+      "jp": "syu1 fuk6",
+      "en": "Comfortable",
+      "section": "Set 1",
+      "pos": "adj",
+      "notes": ""
+    },
+    {
+      "id": "u10-v006",
+      "zh": "唔舒服",
+      "jp": "m4 syu1 fuk6",
+      "en": "Unwell, uncomfortable",
+      "section": "Set 1",
+      "pos": "adj",
+      "notes": "Also poorly, off color; jau5 di1 m4 syu1 fuk6 a bit off color"
+    },
+    {
+      "id": "u10-v007",
+      "zh": "有啲，有一啲",
+      "jp": "jau5 di1, jau5 jat1 di1",
+      "en": "Some, a little bit",
+      "section": "Set 1",
+      "pos": "",
+      "notes": "Put in front of many words to mean a certain amount of, some (jau5 di1 jan4 some people)"
+    },
+    {
+      "id": "u10-v008",
+      "zh": "头痛",
+      "jp": "tau4 tung3",
+      "en": "Headache",
+      "section": "Set 1",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v009",
+      "zh": "头",
+      "jp": "tau4",
+      "en": "The head",
+      "section": "Set 1",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v010",
+      "zh": "痛",
+      "jp": "tung3",
+      "en": "Pain, ache",
+      "section": "Set 1",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u10-v011",
+      "zh": "间中",
+      "jp": "gaan3 zung1",
+      "en": "Occasionally, periodically",
+      "section": "Set 1",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u10-v012",
+      "zh": "头晕",
+      "jp": "tau4 wan4",
+      "en": "Dizzy",
+      "section": "Set 1",
+      "pos": "adj",
+      "notes": ""
+    },
+    {
+      "id": "u10-v013",
+      "zh": "作呕",
+      "jp": "zok3 au2",
+      "en": "To retch, be about to vomit",
+      "section": "Set 1",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v014",
+      "zh": "呕",
+      "jp": "au2",
+      "en": "To vomit",
+      "section": "Set 1",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v015",
+      "zh": "病",
+      "jp": "beng6",
+      "en": "Illness",
+      "section": "Set 1",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v016",
+      "zh": "严重",
+      "jp": "jim4 zung6",
+      "en": "Serious, desperate",
+      "section": "Set 1",
+      "pos": "adj",
+      "notes": ""
+    },
+    {
+      "id": "u10-v017",
+      "zh": "忙",
+      "jp": "mong4",
+      "en": "Busy",
+      "section": "Set 1",
+      "pos": "adj",
+      "notes": ""
+    },
+    {
+      "id": "u10-v018",
+      "zh": "先至",
+      "jp": "sin1 zi3",
+      "en": "Only then",
+      "section": "Set 1",
+      "pos": "",
+      "notes": "Adverb: comes directly in front of a verb; think of it as 'not until'. Made of sin1 first + zi3 only then, which can be separated"
+    },
+    {
+      "id": "u10-v019",
+      "zh": "嗰阵时",
+      "jp": "go2 zan6 si4",
+      "en": "At that time",
+      "section": "Set 1",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u10-v020",
+      "zh": "打电话",
+      "jp": "daa2 din6 waa2",
+      "en": "Make a phone call",
+      "section": "Set 1",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v021",
+      "zh": "取消",
+      "jp": "ceoi2 siu1",
+      "en": "To cancel",
+      "section": "Set 1",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v022",
+      "zh": "医院",
+      "jp": "ji1 jyun2",
+      "en": "Hospital",
+      "section": "Set 1",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v023",
+      "zh": "左摇右摆",
+      "jp": "zo2 jiu4 jau6 baai2",
+      "en": "Shaking from side to side",
+      "section": "Set 2",
+      "pos": "",
+      "notes": "Four-character set phrase"
+    },
+    {
+      "id": "u10-v024",
+      "zh": "跳高踎低",
+      "jp": "tiu3 gou1 mau1 dai1",
+      "en": "Jumping up and down",
+      "section": "Set 2",
+      "pos": "",
+      "notes": "Four-character set phrase: tiu3 gou1 jump high + mau1 dai1 squat down"
+    },
+    {
+      "id": "u10-v025",
+      "zh": "起身",
+      "jp": "hei2 san1",
+      "en": "To get up in the morning",
+      "section": "Set 2",
+      "pos": "verb",
+      "notes": "Lit. to raise the body; sometimes just 'to get up'"
+    },
+    {
+      "id": "u10-v026",
+      "zh": "肚",
+      "jp": "tou5",
+      "en": "Stomach, abdomen",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v027",
+      "zh": "厕所",
+      "jp": "ci3 so2",
+      "en": "Toilet",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v028",
+      "zh": "上个礼拜",
+      "jp": "soeng6 go3 lai5 baai3",
+      "en": "Last week",
+      "section": "Set 2",
+      "pos": "",
+      "notes": "Lit. the week above; next week is haa6 go3 lai5 baai3"
+    },
+    {
+      "id": "u10-v029",
+      "zh": "樽",
+      "jp": "zeon1",
+      "en": "Classifier, a bottle of",
+      "section": "Set 2",
+      "pos": "classifier",
+      "notes": ""
+    },
+    {
+      "id": "u10-v030",
+      "zh": "药",
+      "jp": "joek6",
+      "en": "Medicine",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v031",
+      "zh": "药水",
+      "jp": "joek6 seoi2",
+      "en": "Medicine (liquid)",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v032",
+      "zh": "点呀=点样呀？",
+      "jp": "dim2 aa3 = dim2 joeng2 aa3?",
+      "en": "How is it? How's things?",
+      "section": "Set 2",
+      "pos": "phrase",
+      "notes": ""
+    },
+    {
+      "id": "u10-v033",
+      "zh": "啱啱",
+      "jp": "ngaam1 ngaam1",
+      "en": "A moment ago",
+      "section": "Set 2",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u10-v034",
+      "zh": "一分钟",
+      "jp": "jat1 fan1 zung1",
+      "en": "One minute",
+      "section": "Set 2",
+      "pos": "",
+      "notes": "Time-how-long expressions go after the verb (sap6 fan1 zung1 ten minutes)"
+    },
+    {
+      "id": "u10-v035",
+      "zh": "未",
+      "jp": "mei6",
+      "en": "Not yet",
+      "section": "Set 2",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u10-v036",
+      "zh": "之前",
+      "jp": "zi1 cin4",
+      "en": "Before",
+      "section": "Set 2",
+      "pos": "",
+      "notes": "Follows the phrase it refers to; opposite of zi1 hau6 after"
+    },
+    {
+      "id": "u10-v037",
+      "zh": "摇匀",
+      "jp": "jiu4 wan4",
+      "en": "To shake up",
+      "section": "Set 2",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v038",
+      "zh": "然后",
+      "jp": "jin4 hau6",
+      "en": "Afterwards",
+      "section": "Set 2",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u10-v039",
+      "zh": "头先",
+      "jp": "tau4 sin1",
+      "en": "Just now",
+      "section": "Set 2",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u10-v040",
+      "zh": "希望",
+      "jp": "hei1 mong6",
+      "en": "Hope",
+      "section": "Set 2",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u10-v041",
+      "zh": "补翻数",
+      "jp": "bou2 faan1 sou3",
+      "en": "To make up for",
+      "section": "Set 2",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v042",
+      "zh": "中医",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "zung1 ji1",
+      "en": "Chinese medicine",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "From the Insights box on Chinese and Western medicine"
+    },
+    {
+      "id": "u10-v043",
+      "zh": "西医",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "sai1 ji1",
+      "en": "Western medicine",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "From the Insights box on Chinese and Western medicine"
+    },
+    {
+      "id": "u10-v044",
+      "zh": "中国人",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "zung1 gwok3 jan4",
+      "en": "A Chinese (person)",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v045",
+      "zh": "西人",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "sai1 jan4",
+      "en": "A westerner",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v046",
+      "zh": "唐人",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "tong4 jan4",
+      "en": "A Chinese (earthy, less formal)",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v047",
+      "zh": "鬼佬",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gwai2 lou2",
+      "en": "A Westerner (lit. ghost fellow; informal)",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "Very common and not really offensive, though the strictly politically correct would avoid it"
+    },
+    {
+      "id": "u10-v048",
+      "zh": "沙律",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "saa1 leot6",
+      "en": "Salad",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "ngo5 bong1 nei5 zing2 saa1 leot6 I'll make the salad for you"
+    },
+    {
+      "id": "u10-v049",
+      "zh": "买嘢",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "maai5 je5",
+      "en": "To do the shopping",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "keoi5 bong1 ngo5 heoi3 maai5 je5 She does the shopping for me"
+    },
+    {
+      "id": "u10-v050",
+      "zh": "十个八个",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "sap6 go3 baat3 go3",
+      "en": "Eight or ten (lit. ten or eight classifiers)",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "Used because gau2 sap6 already means 90: sap6 jat6 baat3 jat6 eight or ten days; sap6 zi1 baat3 zi1 eight or ten pens"
+    },
+    {
+      "id": "u10-v051",
+      "zh": "打领呔",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "daa2 leng5 taai1",
+      "en": "To tie a necktie",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "One of the idiomatic uses of daa2 to hit"
+    },
+    {
+      "id": "u10-v052",
+      "zh": "跳高",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "tiu3 gou1",
+      "en": "Jump high; high jump (athletics)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "gou1 = high, tall"
+    },
+    {
+      "id": "u10-v053",
+      "zh": "踎低",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "mau1 dai1",
+      "en": "To squat down, to crouch down",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v054",
+      "zh": "上",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "soeng6",
+      "en": "Above",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "soeng6 go3 lai5 baai3 last week (lit. the week above); soeng6 and haa6 are a regular pair"
+    },
+    {
+      "id": "u10-v055",
+      "zh": "下",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "haa6",
+      "en": "Below",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "haa6 go3 lai5 baai3 next week (lit. the week below)"
+    },
+    {
+      "id": "u10-v056",
+      "zh": "下个礼拜",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "haa6 go3 lai5 baai3",
+      "en": "Next week",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "Also haa6 go3 sing1 kei4; haa6 go3 sing1 kei4 saam1 Wednesday of next week"
+    },
+    {
+      "id": "u10-v057",
+      "zh": "呢个礼拜",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "ni1 go3 lai5 baai3",
+      "en": "This week",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "Also ni1 go3 sing1 kei4 (the table prints sing1 kei5 here); ni1 go3 sing1 kei4 luk6 Saturday of this week"
+    },
+    {
+      "id": "u10-v058",
+      "zh": "前年",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "cin4 nin2",
+      "en": "The year before last",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "cin4 and hau6 are a regular pair"
+    },
+    {
+      "id": "u10-v059",
+      "zh": "后年",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "hau6 nin2",
+      "en": "The year after next",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v060",
+      "zh": "至",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "zi3",
+      "en": "Only then",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "Half of sin1 zi3; the two can be separated (… sin1 jin4 hau6 zi3 jam2), and zi3 can be used on its own still meaning only then"
+    },
+    {
+      "id": "u10-v061",
+      "zh": "先",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "sin1",
+      "en": "First; (on its own) only then",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "Half of sin1 zi3: jiu4 wan4 di1 joek6 seoi2 sin1 shake the medicine first"
+    },
+    {
+      "id": "u10-v062",
+      "zh": "俾",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "bei2",
+      "en": "To give; to (introduces the indirect object); to let, allow",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "As a verb: direct object then person (keoi5 bei2 zo2 jat1 baak3 man1 ngo5). After gei3, waan4, sung3 etc.: … bei2 + person. Permission: lou5 si1 bei2 ngo5 dei6 zou2 di1 zau2"
+    },
+    {
+      "id": "u10-v063",
+      "zh": "白菜",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "baak6 coi3",
+      "en": "Vegetables (Chinese cabbage)",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "bei2 gan1 baak6 coi3 aa3 Give me a catty of vegetables, please"
+    },
+    {
+      "id": "u10-v064",
+      "zh": "面",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "min2",
+      "en": "Face (respect)",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "nei5 bei2 di1 min2 keoi5 laa1 Show her some respect!"
+    },
+    {
+      "id": "u10-v065",
+      "zh": "锁匙",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "so2 si4",
+      "en": "Key",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "Classifier tiu4: tiu4 so2 si4 the key"
+    },
+    {
+      "id": "u10-v066",
+      "zh": "寄",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gei3",
+      "en": "To send (by post)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "Verb of giving: gei3 … bei2 + person"
+    },
+    {
+      "id": "u10-v067",
+      "zh": "还",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "waan4",
+      "en": "To return, give back",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "Verb of giving: waan4 … bei2 + person"
+    },
+    {
+      "id": "u10-v068",
+      "zh": "卡",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "kaa1",
+      "en": "Card",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "Classifier zoeng1: zoeng1 kaa1 a card"
+    },
+    {
+      "id": "u10-v069",
+      "zh": "老公",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "lou5 gung1",
+      "en": "Husband",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v070",
+      "zh": "留",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "lau4",
+      "en": "To leave (to someone)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "keoi5 lou5 gung1 lau4 zo2 gaan1 nguk1 bei2 keoi5 Her husband left her the house"
+    },
+    {
+      "id": "u10-v071",
+      "zh": "有钱佬",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "jau5 cin2 lou2",
+      "en": "A rich man",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v072",
+      "zh": "捐",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gyun1",
+      "en": "To donate",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v073",
+      "zh": "送",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "sung3",
+      "en": "To give (as a present)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "sung3 … bei2 + person; ni1 zek6 gaai3 zi2 sung3 bei2 nei5 ge3 This ring is (a present) for you"
+    },
+    {
+      "id": "u10-v074",
+      "zh": "同事",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "tung4 si6",
+      "en": "Colleague",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v075",
+      "zh": "花",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "faa1",
+      "en": "Flower(s)",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v076",
+      "zh": "生日",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "saang1 jat6",
+      "en": "Birthday",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v077",
+      "zh": "礼物",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "lai5 mat6",
+      "en": "Present, gift",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "saang1 jat6 lai5 mat6 birthday present"
+    },
+    {
+      "id": "u10-v078",
+      "zh": "戒指",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gaai3 zi2",
+      "en": "Ring",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "The slide prints the classifier as zek6 (ni1 zek6 gaai3 zi2)"
+    },
+    {
+      "id": "u10-v079",
+      "zh": "文件",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "man4 gin2",
+      "en": "Documents",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v080",
+      "zh": "签名",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "cim1 meng2",
+      "en": "To sign (one's name)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v081",
+      "zh": "传真",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "cyun4 zan1",
+      "en": "To fax",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v082",
+      "zh": "文章",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "man4 zoeng1",
+      "en": "Article",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "Classifier pin1"
+    },
+    {
+      "id": "u10-v083",
+      "zh": "篇",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "pin1",
+      "en": "Classifier for articles",
+      "section": "Grammar",
+      "pos": "classifier",
+      "notes": "pin1 man4 zoeng1 an article"
+    },
+    {
+      "id": "u10-v084",
+      "zh": "煮饭",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "zyu2 faan6",
+      "en": "To cook",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u10-v085",
+      "zh": "屋企人",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "nguk1 kei5 jan4",
+      "en": "Family (members)",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v086",
+      "zh": "老师",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "lou5 si1",
+      "en": "Teacher",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v087",
+      "zh": "电脑",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "din6 nou5",
+      "en": "Computer",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "Lit. electric brain"
+    },
+    {
+      "id": "u10-v088",
+      "zh": "教",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gaau3",
+      "en": "To teach",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "Takes two objects, person first: keoi5 gaau3 gwo3 hou2 do1 jan4 gong3 kam4"
+    },
+    {
+      "id": "u10-v089",
+      "zh": "钢琴",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gong3 kam4",
+      "en": "Piano",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v090",
+      "zh": "学生",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "hok6 saang1",
+      "en": "Student",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v091",
+      "zh": "罚",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "fat6",
+      "en": "To fine",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "Verb of deprivation, person first: gung1 si1 fat6 ngo5 dei6 gei2 baak3 man1"
+    },
+    {
+      "id": "u10-v092",
+      "zh": "偷",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "tau1",
+      "en": "To steal",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "Verb of deprivation, person first: tau1 zo2 ngo5 saam1 bun2 syu1"
+    },
+    {
+      "id": "u10-v093",
+      "zh": "抢",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "coeng2",
+      "en": "To rob",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "Verb of deprivation, person first: coeng2 keoi5 je5"
+    },
+    {
+      "id": "u10-v094",
+      "zh": "赢",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "jeng4",
+      "en": "To win",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "ngo5 jeng4 zo2 keoi5 hou2 do1 cin2 I won a lot of money from him"
+    },
+    {
+      "id": "u10-v095",
+      "zh": "贼",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "caak2",
+      "en": "Thief",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v096",
+      "zh": "琴晚",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "kam4 maan5",
+      "en": "Last night",
+      "section": "Grammar",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u10-v097",
+      "zh": "借",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "ze3",
+      "en": "To lend; to borrow",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "ze3 + person + object can mean either; tung4/hoeng3 + person + ze3 = borrow from; ze3 … bei2 + person = lend"
+    },
+    {
+      "id": "u10-v098",
+      "zh": "裙",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "kwan4",
+      "en": "Dress, skirt",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "Classifier tiu4: gei2 tiu4 kwan4 a few dresses"
+    },
+    {
+      "id": "u10-v099",
+      "zh": "睇病",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "tai2 beng6",
+      "en": "To see patients; to see a doctor",
+      "section": "Practice",
+      "pos": "verb",
+      "notes": "From Exercise 1 on the unit slides"
+    },
+    {
+      "id": "u10-v100",
+      "zh": "有病",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "jau5 beng6",
+      "en": "To be ill",
+      "section": "Practice",
+      "pos": "verb",
+      "notes": "From Exercise 2 on the unit slides"
+    },
+    {
+      "id": "u10-v101",
+      "zh": "猪仔",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "zyu1 zai2",
+      "en": "Piglet, piggy, a small pig",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": "From Exercise 3: zyu1 pig + zai2 (son) shows a little one"
+    },
+    {
+      "id": "u10-v102",
+      "zh": "猪肉",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "zyu1 juk6",
+      "en": "Pork",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": "From Exercise 3"
+    },
+    {
+      "id": "u10-v103",
+      "zh": "烧牛肉",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "siu1 ngau4 juk6",
+      "en": "Roast beef",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": "From Exercise 3 (roast = siu1)"
+    },
+    {
+      "id": "u10-v104",
+      "zh": "香水",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "hoeng1 seoi2",
+      "en": "Perfume",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v105",
+      "zh": "教会",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gaau3 wui2",
+      "en": "Church",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v106",
+      "zh": "封信",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "fung1 seon3",
+      "en": "A letter (fung1 = classifier for letters)",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v107",
+      "zh": "铅笔",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "jyun4 bat1",
+      "en": "Pencil",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": "zi1 jyun4 bat1 a pencil (classifier zi1)"
+    },
+    {
+      "id": "u10-v108",
+      "zh": "本",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "bun2",
+      "en": "Classifier for books",
+      "section": "Practice",
+      "pos": "classifier",
+      "notes": "loeng5 bun2 syu1 two books"
+    },
+    {
+      "id": "u10-v109",
+      "zh": "讲师",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gong2 si1",
+      "en": "Lecturer",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v110",
+      "zh": "歌",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "go1",
+      "en": "Song",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": "dim2 go1 to request a song"
+    },
+    {
+      "id": "u10-v111",
+      "zh": "大人",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "daai6 jan4",
+      "en": "Adult",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v112",
+      "zh": "英文",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "jing1 man4",
+      "en": "English (language)",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v113",
+      "zh": "政府",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "zing3 fu2",
+      "en": "Government",
+      "section": "Practice",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u10-v114",
+      "zh": "样",
+      "zh_source": "supplied",
+      "zh_confidence": "medium",
+      "jp": "joeng6",
+      "en": "Kind, sort (classifier)",
+      "section": "Practice",
+      "pos": "classifier",
+      "notes": "gei2 joeng6 je5 a few things"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u10-d1",
+      "title": "Dialogue 1",
+      "setting": "Mr. Wong phones his family doctor to make an appointment. The nurse answers",
+      "lines": [
+        {
+          "id": "u10-d1-l01",
+          "speaker": "Mr Wong",
+          "zh": "喂！呢处係唔係张医生嘅诊所呀？",
+          "jp": "wai2! ni1 cyu3 hai6 m4 hai6 Zoeng1 ji1 sang1 ge3 can2 so2 aa3?",
+          "en": "Hello! Is this Doctor Cheung's clinic?"
+        },
+        {
+          "id": "u10-d1-l02",
+          "speaker": "Nurse",
+          "zh": "係呀！",
+          "jp": "hai6 aa3!",
+          "en": "That's right!"
+        },
+        {
+          "id": "u10-d1-l03",
+          "speaker": "Mr Wong",
+          "zh": "我想睇医生，唔该你帮我掛号喇。",
+          "jp": "ngo5 soeng2 tai2 ji1 sang1, m4 goi1 nei5 bong1 ngo5 gwaa3 hou6 laa1.",
+          "en": "I want to see the doctor, please help me register"
+        },
+        {
+          "id": "u10-d1-l04",
+          "speaker": "Nurse",
+          "zh": "你贵姓呀？有乜野唔舒服呀？",
+          "jp": "nei5 gwai3 sing3 aa3? jau5 mat1 je5 m4 syu1 fuk6 aa3?",
+          "en": "What's your honorific surname? Where do you feel unwell?"
+        },
+        {
+          "id": "u10-d1-l05",
+          "speaker": "Mr Wong",
+          "zh": "我係王一港先生，我觉得有啲头痛，间中有啲头晕，仲有啲作呕添。",
+          "jp": "ngo5 hai6 Wong4 jat1 gong2 sin1 saang1, ngo5 gok3 dak1 jau5 di1 tau4 tung3, gaan3 zung1 jau5 di1 tau4 wan4, zung6 jau5 di1 zok3 au2 tim1.",
+          "en": "My name is Mr. Jat Gong Wong, I feel some headache, a bit dizzy, and a bit nauseous"
+        },
+        {
+          "id": "u10-d1-l06",
+          "speaker": "Nurse",
+          "zh": "你嘅病唔算好严重。我话你知，张医生好忙……",
+          "jp": "nei5 ge3 beng6 m4 syun3 hou2 jim4 zung6. ngo5 waa6 nei5 zi1, Zoeng1 ji1 sang1 hou2 mong4……",
+          "en": "Your illness is not too serious, let me tell you, Dr. Cheung is very busy"
+        },
+        {
+          "id": "u10-d1-l07",
+          "speaker": "Mr Wong",
+          "zh": "咁，我几时可以睇医生呀？",
+          "jp": "gam2, ngo5 gei2 si4 ho2 ji5 tai2 ji1 sang1 aa3?",
+          "en": "Then, when can I see the doctor?"
+        },
+        {
+          "id": "u10-d1-l08",
+          "speaker": "Nurse",
+          "zh": "我估你要等三四日先至可以见到张医生啵！",
+          "jp": "ngo5 gu2 nei5 jiu3 dang2 saam1 sei3 jat6 sin1 zi3 ho2 ji5 gin3 dou3 zoeng1 ji1 sang1 bo1!",
+          "en": "I guess you have to wait about 3-4 days only then you can see the doctor"
+        },
+        {
+          "id": "u10-d1-l09",
+          "speaker": "Mr Wong",
+          "zh": "乜野话！三四日之后！我估嗰阵时我已经死左啦？",
+          "jp": "mat1 je5 waa2! saam1 sei3 jat6 zi1 hau6! ngo5 gu2 go2 zan6 si4 ngo5 ji5 ging1 sei2 zo2 laa1?",
+          "en": "What the heck? 3-4 days later! I think I'm already dead by then!"
+        },
+        {
+          "id": "u10-d1-l10",
+          "speaker": "Nurse",
+          "zh": "唔紧要，嗰阵时请你太太打电话黎话我知取消掛号就得喇！",
+          "jp": "m4 gan2 jiu3, go2 zan6 si4 cing2 nei5 taai3 taai2 daa2 din6 waa2 lai4 waa6 ngo5 zi1 ceoi2 siu1 gwaa3 hou6 zau6 dak1 laa1!",
+          "en": "It's ok, at that time please ask your wife to call me to cancel the registration"
+        },
+        {
+          "id": "u10-d1-l11",
+          "speaker": "Mr Wong",
+          "zh": "唔得，唔得！我唔想等喇，我宜家就要去医院勒。",
+          "jp": "m4 dak1, m4 dak1! ngo5 m4 soeng2 dang2 laa1, ngo5 ji4 gaa1 zau6 jiu3 heoi3 ji1 jyun2 laak3.",
+          "en": "No way, no way! I don't want to wait, I must go to the hospital right now"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "u10-d2",
+      "title": "Dialogue 2",
+      "setting": "Mr Wong talks with his sick son, William",
+      "lines": [
+        {
+          "id": "u10-d2-l01",
+          "speaker": "Mr Wong",
+          "zh": "威廉，你做乜野左摇右摆，跳高踎低呀？你唔舒服吖？",
+          "jp": "wai1 lim4, nei5 zou6 mat1 je5 zo2 jiu4 jau6 baai2, tiu3 gou1 mau1 dai1 aa3? nei5 m4 syu1 fuk6 aa4?",
+          "en": "William, why are you shaking from side to side, jumping up and down? Are you feeling unwell?"
+        },
+        {
+          "id": "u10-d2-l02",
+          "speaker": "William",
+          "zh": "係啊，爸爸，我起身嗰阵时觉得个肚唔舒服。去完厕所之后，都仲有啲痛，所以我就饮咗上个礼拜妈妈买翻黎嗰樽药水勒。",
+          "jp": "hai6 aa3, baa4 baa1, ngo5 hei2 san1 go2 zan6 si4 gok3 dak1 go3 tou5 m4 syu1 fuk6. heoi3 jyun4 ci3 so2 zi1 hau6, dou1 zung6 jau5 di1 tung3, so2 ji5 ngo5 zau6 jam2 zo2 soeng6 go3 lai5 baai3 maa4 maa1 maai5 faan1 lai4 go2 zeon1 joek6 seoi2 laak3.",
+          "en": "Right, dad, when I woke up my stomach hurt. After I went to the toilet, I still felt a bit painful, so I drank the bottle of medicine that mom bought last week"
+        },
+        {
+          "id": "u10-d2-l03",
+          "speaker": "Mr Wong",
+          "zh": "宜家点呀？个肚仲痛唔痛呀？",
+          "jp": "ji4 gaa1 dim2 aa3? go3 tou5 zung6 tung3 m4 tung3 aa3?",
+          "en": "What about now? Does your stomach still hurt?"
+        },
+        {
+          "id": "u10-d2-l04",
+          "speaker": "William",
+          "zh": "我啱啱饮咗药水十分钟啫，仲未知。",
+          "jp": "ngo5 ngaam1 ngaam1 jam2 zo2 joek6 seoi2 sap6 fan1 zung1 ze1, zung6 mei6 zi1.",
+          "en": "I just drank the medicine ten minutes ago, I don't know yet"
+        },
+        {
+          "id": "u10-d2-l05",
+          "speaker": "Mr Wong",
+          "zh": "咁，做乜野你要左摇右摆呢？",
+          "jp": "gam2, zou6 mat1 je5 nei5 jiu3 zo2 jiu4 jau6 baai2 ne1?",
+          "en": "Then, why are you shaking from side to side?"
+        },
+        {
+          "id": "u10-d2-l06",
+          "speaker": "William",
+          "zh": "次次饮药水之前，妈妈都要我摇匀啲药水先然后至饮，但係头先饮药水嗰阵时，我唔记得摇匀，所以宜家左摇右摆，希望可以补翻数啦。",
+          "jp": "ci3 ci3 jam2 joek6 seoi2 zi1 cin4, maa4 maa1 dou1 jiu3 ngo5 jiu4 wan4 di1 joek6 seoi2 sin1 jin4 hau6 zi3 jam2, daan6 hai6 tau4 sin1 jam2 joek6 seoi2 go2 zan6 si4, ngo5 m4 gei3 dak1 jiu4 wan4, so2 ji5 ji4 gaa1 zo2 jiu4 jau6 baai2, hei1 mong6 ho2 ji5 bou2 faan1 sou3 laa1.",
+          "en": "Every time before I drink medicine, mom always ask me to shake the bottle, but I forgot to shake the bottle before I drank the medicine just now, so I'm shaking from side to side now, hopefully I can make up for it"
+        }
+      ],
+      "questions": [
+        "True or false? Go2 zeon1 joek6 seoi2 hai6 maa4 maa1 kam4 jat6 maai5 faan1 lai4 ge3.",
+        "True or false? Ci3 ci3 jam2 joek6 seoi2 zi1 cin4, maa4 maa1 dou1 jiu3 Wai1 lim4 jiu4 wan4 di1 joek6 seoi2 sin1.",
+        "True or false? Wai1 lim4 gok3 dak1 go3 tau4 m4 syu1 fuk6.",
+        "True or false? Wai1 lim4 jam2 zo2 joek6 seoi2 loeng5 go3 zung1 tau4 laak3."
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "u10-g01",
+      "title": "Bong1 on behalf of",
+      "summary": "bong1 (to help, Unit 4) can be used with other verbs to mean on behalf of, for the benefit of, for; it always comes in front of the other verb.",
+      "body": "We met the verb bong1 to help in Unit 4, it can be used with other verbs to mean on behalf of, for the benefit of, for, but note that it always in front of the other verbs:",
+      "examples": [
+        {
+          "id": "u10-g01-e01",
+          "jp": "ngo5 bong1 nei5 zing2 saa1 leot6",
+          "zh": "",
+          "en": "I'll make the salad for you",
+          "lit": ""
+        },
+        {
+          "id": "u10-g01-e02",
+          "jp": "keoi5 bong1 ngo5 heoi3 maai5 je5",
+          "zh": "",
+          "en": "She does the shopping for me",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "bong1",
+        "on behalf of",
+        "word order"
+      ]
+    },
+    {
+      "id": "u10-g02",
+      "title": "Syu1 fuk6 comfortable",
+      "summary": "syu1 fuk6 means comfortable and m4 syu1 fuk6 uncomfortable, but m4 syu1 fuk6 is also very commonly used to mean unwell, off color.",
+      "body": "syu1 fuk6 nicely translates the English comfortable and it follows naturally enough that m4 syu1 fuk6 should mean uncomfortable.\nBut it is also very commonly used to mean unwell, poorly, off color, and, rather as in English, someone may tell you that they are a bit off color, even if they are quite seriously ill.",
+      "examples": [],
+      "tags": [
+        "syu1 fuk6",
+        "m4 syu1 fuk6",
+        "health",
+        "negation"
+      ]
+    },
+    {
+      "id": "u10-g03",
+      "title": "Jau5 di1 a certain amount of",
+      "summary": "jau5 di1 goes in front of many words to mean a certain quantity of, some, a bit.",
+      "body": "Jau5 di1 can be put in front of many other words to indicate a certain quantity of, some. Here are some useful examples:",
+      "examples": [
+        {
+          "id": "u10-g03-e01",
+          "jp": "Jau5 di1 jan4",
+          "zh": "",
+          "en": "Some people",
+          "lit": ""
+        },
+        {
+          "id": "u10-g03-e02",
+          "jp": "Jau5 di1 m4 syu1 fuk6",
+          "zh": "",
+          "en": "A bit off color",
+          "lit": ""
+        },
+        {
+          "id": "u10-g03-e03",
+          "jp": "Jau5 di1 m4 soeng2 heoi3",
+          "zh": "",
+          "en": "A bit reluctant to go",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "jau5 di1",
+        "quantity"
+      ]
+    },
+    {
+      "id": "u10-g04",
+      "title": "Approximate Numbers",
+      "summary": "Put two neighbouring numbers together for an approximate number (saam1 sei3 jat6 three or four days); for nine or ten say sap6 … baat3 … (ten or eight), since gau2 sap6 means 90.",
+      "body": "In the dialogue the nurse tells Mr Wong he will have to wait three or four days (saam1 sei3 jat6). You can make up approximate numbers like that whenever you want to. Here are a few chosen at random:\nBut beware! There is one combination you cannot use in this way: if you think about it gau2 sap6 cannot mean nine or ten because it already means 90. So some other way of saying it had to be found and Cantonese has come up with a real humdinger – sap6 go3 baat3 go3 (ten or eight classifiers).",
+      "examples": [
+        {
+          "id": "u10-g04-e01",
+          "jp": "cat1 baat3 go3 jan4",
+          "zh": "",
+          "en": "Seven or eight people",
+          "lit": ""
+        },
+        {
+          "id": "u10-g04-e02",
+          "jp": "Keoi5 sap6 ji6 saam1 seoi3.",
+          "zh": "",
+          "en": "She's 12 or 13",
+          "lit": ""
+        },
+        {
+          "id": "u10-g04-e03",
+          "jp": "sei3 ng5 sap6 zek3 ngau4",
+          "zh": "",
+          "en": "40 or 50 heads of cattle",
+          "lit": ""
+        },
+        {
+          "id": "u10-g04-e04",
+          "jp": "sap6 jat6 baat3 jat6",
+          "zh": "",
+          "en": "Eight or ten days",
+          "lit": ""
+        },
+        {
+          "id": "u10-g04-e05",
+          "jp": "sap6 zi1 baat3 zi1.",
+          "zh": "",
+          "en": "Eight or ten pens",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "numbers",
+        "approximate numbers",
+        "sap6 go3 baat3 go3"
+      ]
+    },
+    {
+      "id": "u10-g05",
+      "title": "Sin1 zi3 only then",
+      "summary": "sin1 zi3 is an adverb that comes directly before the verb: only then, i.e. not until. It is made of sin1 first + zi3 only then, which can be separated, and either can be used alone meaning only then.",
+      "body": "Sin1 zi3 is an adverb and obeys the usual rule for adverbs: it must come directly in front of a verb. Literally it means only then, but you can remember it as the English expression not until:\nIt is made up of two separate words, sin1 first and zi3 only then, and sometimes they can be separated, as in William's last speech in the dialogue:\nIt is a little more long-winded than maa4 maa1 dou1 jiu3 ngo5 jiu4 wan4 di1 joek6 seoi2 sin1 zi3 jam2 and for that reason sounds slightly more emphatic, as though William is relaying the lesson his mother carefully taught him. And you will find that sometimes people use sin1 on its own or zi3 on its own, in both cases still meaning only then.",
+      "examples": [
+        {
+          "id": "u10-g05-e01",
+          "jp": "keoi5 ting1 jat6 sin1 zi3 heoi3 jat6 bun2.",
+          "zh": "",
+          "en": "She's not going to Japan until tomorrow",
+          "lit": "She tomorrow only then is going to Japan"
+        },
+        {
+          "id": "u10-g05-e02",
+          "jp": "maa4 maa1 dou1 jiu3 ngo5 jiu4 wan4 di1 joek6 seoi2 sin1 jin4 hau6 zi3 jam2",
+          "zh": "",
+          "en": "Mummy requires me to shake the medicine first (and) afterwards only then to drink it",
+          "lit": "Mummy requires me to shake the medicine first (and) afterwards only then to drink it"
+        }
+      ],
+      "tags": [
+        "sin1 zi3",
+        "sin1",
+        "zi3",
+        "adverbs",
+        "word order"
+      ]
+    },
+    {
+      "id": "u10-g06",
+      "title": "Daa2 to hit",
+      "summary": "daa2 literally means to hit, but is used idiomatically as a general purpose verb.",
+      "body": "Although daa2 literally means to hit (keoi5 daa2 ngo5 he hits me), you will meet it used in many idiomatic ways as a general purpose verb. Here are a few:",
+      "examples": [
+        {
+          "id": "u10-g06-e01",
+          "jp": "keoi5 daa2 ngo5",
+          "zh": "",
+          "en": "He hits me",
+          "lit": ""
+        },
+        {
+          "id": "u10-g06-e02",
+          "jp": "Daa2 bo1",
+          "zh": "",
+          "en": "To play ball",
+          "lit": ""
+        },
+        {
+          "id": "u10-g06-e03",
+          "jp": "Daa2 leng5 taai1",
+          "zh": "",
+          "en": "To tie a necktie",
+          "lit": ""
+        },
+        {
+          "id": "u10-g06-e04",
+          "jp": "Daa2 din6 waa2",
+          "zh": "",
+          "en": "To make a phone call",
+          "lit": ""
+        },
+        {
+          "id": "u10-g06-e05",
+          "jp": "Daa2 syun3",
+          "zh": "",
+          "en": "To reckon on, to intend to",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "daa2",
+        "idioms"
+      ]
+    },
+    {
+      "id": "u10-g07",
+      "title": "Four character phrases",
+      "summary": "Chinese thrives on four-character set phrases; Mr Wong uses two in Dialogue 2 (zo2 jiu4 jau6 baai2, tiu3 gou1 mau1 dai1). The second is made of two useful words.",
+      "body": "All the Chinese languages seem to thrive on using combinations of four characters as set phrases. Mr Wong uses two of them in his first speech in the dialogue.\nIt can often be misleading to translate these phrases literally, so we generally will not do so, but in this case the second four-character phrase is made up of two common useful words:",
+      "examples": [
+        {
+          "id": "u10-g07-e01",
+          "jp": "tiu3 gou1",
+          "zh": "",
+          "en": "Jump high (gou1 = high, tall), high jump (athletics)",
+          "lit": ""
+        },
+        {
+          "id": "u10-g07-e02",
+          "jp": "mau1 dai1",
+          "zh": "",
+          "en": "To squat down, to crouch down",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "four-character phrases",
+        "tiu3 gou1",
+        "mau1 dai1"
+      ]
+    },
+    {
+      "id": "u10-g08",
+      "title": "Last week, this week, and next week",
+      "summary": "soeng6 (above) go3 lai5 baai3 = last week, ni1 go3 lai5 baai3 = this week, haa6 (below) go3 lai5 baai3 = next week; sing1 kei4 can replace lai5 baai3.",
+      "body": "Soeng6 go3 lai5 baai3 means last week. Soeng6 means above, so it literally means the week above. Logically enough, the word for next week is the week below haa6 go3 lai5 baai3.",
+      "examples": [
+        {
+          "id": "u10-g08-e01",
+          "jp": "Soeng6 go3 lai5 baai3/sing1 kei4",
+          "zh": "",
+          "en": "Last week",
+          "lit": ""
+        },
+        {
+          "id": "u10-g08-e02",
+          "jp": "Ni1 go3 lai5 baai3/sing1 kei5",
+          "zh": "",
+          "en": "This week",
+          "lit": ""
+        },
+        {
+          "id": "u10-g08-e03",
+          "jp": "Haa6 go3 lai5 baai3/sing1 kei4",
+          "zh": "",
+          "en": "Next week",
+          "lit": ""
+        },
+        {
+          "id": "u10-g08-e04",
+          "jp": "soeng6 go3 lai5 baai3 sei3",
+          "zh": "",
+          "en": "Thursday of last week",
+          "lit": ""
+        },
+        {
+          "id": "u10-g08-e05",
+          "jp": "ni1 go3 sing1 kei4 luk6",
+          "zh": "",
+          "en": "Saturday of this week",
+          "lit": ""
+        },
+        {
+          "id": "u10-g08-e06",
+          "jp": "haa6 go3 sing1 kei4 saam1",
+          "zh": "",
+          "en": "Wednesday of next week",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "time",
+        "weeks",
+        "soeng6",
+        "haa6"
+      ]
+    },
+    {
+      "id": "u10-g09",
+      "title": "\"time how long\" again",
+      "summary": "Time-how-long expressions go after the verb (Unit 6); a minute is jat1 fan1 zung1, an hour jat1 go3 zung1 tau4.",
+      "body": "In Unit 6 we met the idea of time how long and you will remember that such time expressions are placed after the verb. An hour was jat1 go3 zung1 tau4 and now you can deal in minutes too: a minute is jat1 fan1 zung1.\nIn the dialogue, William says:",
+      "examples": [
+        {
+          "id": "u10-g09-e01",
+          "jp": "ngo5 ngaam1 ngaam1 jam2 zo2 joek6 seoi2 sap6 fan1 zung1 ze1",
+          "zh": "",
+          "en": "I've only had the medicine down for ten minutes",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "time",
+        "duration",
+        "fan1 zung1",
+        "word order"
+      ]
+    },
+    {
+      "id": "u10-g10",
+      "title": "Before and After",
+      "summary": "zi1 cin4 (before) and zi1 hau6 (after) follow the phrase they refer to; cin4 and hau6 are a regular pair (cin4 nin2, hau6 nin2, cin4 jat6, hau6 jat6).",
+      "body": "In Unit 6 we met zi1 hau6 meaning after. Its opposite is zi1 cin4 before. Both words follow the phrases they refer to, although in English they come in front of them:\nLike soeng6 and haa6, cin4 and hau6 are a regular pair.",
+      "examples": [
+        {
+          "id": "u10-g10-e01",
+          "jp": "ngo5 sik6 faan6 zi1 cin4, hou2 soeng2 heoi3 maai5 be1 zau2.",
+          "zh": "",
+          "en": "Before I eat, I would very much like to go and buy some beer",
+          "lit": ""
+        },
+        {
+          "id": "u10-g10-e02",
+          "jp": "keoi5 faan1 nguk1 kei5 zi1 hau6, nei5 jiu3 waa6 keoi5 zi1!",
+          "zh": "",
+          "en": "After he returns home, you must tell him!",
+          "lit": ""
+        },
+        {
+          "id": "u10-g10-e03",
+          "jp": "Cin4 nin2",
+          "zh": "",
+          "en": "The year before last",
+          "lit": ""
+        },
+        {
+          "id": "u10-g10-e04",
+          "jp": "Hau6 nin2",
+          "zh": "",
+          "en": "The year after next",
+          "lit": ""
+        },
+        {
+          "id": "u10-g10-e05",
+          "jp": "Cin4 jat6",
+          "zh": "",
+          "en": "The day before yesterday",
+          "lit": ""
+        },
+        {
+          "id": "u10-g10-e06",
+          "jp": "Hau6 jat6",
+          "zh": "",
+          "en": "The day after tomorrow",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "zi1 cin4",
+        "zi1 hau6",
+        "time",
+        "word order"
+      ]
+    },
+    {
+      "id": "u10-g11",
+      "title": "Bei2",
+      "summary": "bei2 as a verb 'give' takes the direct object first, then the person; with other verbs of giving (gei3 send, waan4 return, lau4 leave, gyun1 donate) bei2 'to' introduces the person after the object.",
+      "body": "bei2 is used both on its own as a verb meaning 'give' and together with other verbs of giving.\nThe verb bei2 takes two objects, the direct object (representing what is given) followed by the indirect object (representing the person to whom something is given):\nWith other verbs of giving such as gei3 'send' and waan4 'return', bei2 'to' is used to introduce the indirect object:",
+      "examples": [
+        {
+          "id": "u10-g11-e01",
+          "jp": "keoi5 bei2 zo2 jat1 baak3 man1 ngo5",
+          "zh": "",
+          "en": "She gave me one hundred dollars",
+          "lit": "She gave one hundred dollars me"
+        },
+        {
+          "id": "u10-g11-e02",
+          "jp": "ngo5 bei2 zo2 tiu4 so2 si4 ngo5 taai3 taai2",
+          "zh": "",
+          "en": "I gave my wife the key",
+          "lit": "I gave the key my wife"
+        },
+        {
+          "id": "u10-g11-e03",
+          "jp": "bei2 gan1 baak6 coi3 aa3",
+          "zh": "",
+          "en": "Give me a catty of vegetables, please",
+          "lit": "Give catty vegetables me"
+        },
+        {
+          "id": "u10-g11-e04",
+          "jp": "nei5 bei2 di1 min2 keoi5 laa1",
+          "zh": "",
+          "en": "Show her some respect!",
+          "lit": "You give some face (to) her"
+        },
+        {
+          "id": "u10-g11-e05",
+          "jp": "ngo5 pang4 jau5 gei3 zo2 zoeng1 kaa1 bei2 ngo5",
+          "zh": "",
+          "en": "My friend sent me a card",
+          "lit": ""
+        },
+        {
+          "id": "u10-g11-e06",
+          "jp": "ngo5 ji5 ging1 waan4 zo2 cin2 bei2 nei5",
+          "zh": "",
+          "en": "I've already returned the money to you",
+          "lit": ""
+        },
+        {
+          "id": "u10-g11-e07",
+          "jp": "keoi5 lou5 gung1 lau4 zo2 gaan1 nguk1 bei2 keoi5",
+          "zh": "",
+          "en": "Her husband left her the house",
+          "lit": ""
+        },
+        {
+          "id": "u10-g11-e08",
+          "jp": "jau5 go3 jau5 cin2 lou2 gyun1 zo2 hou2 do1 cin2 bei2 daai6 hok6",
+          "zh": "",
+          "en": "A rich man donated a lot of money to the university",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "bei2",
+        "two objects",
+        "indirect object",
+        "verbs of giving",
+        "gei3",
+        "waan4"
+      ]
+    },
+    {
+      "id": "u10-g12",
+      "title": "Sung3 'give'",
+      "summary": "sung3 … bei2 + person = to give as a present; a third verb can be added at the end to show what the object is for.",
+      "body": "The verb sung3 is used in this pattern to mean 'give' in the sense of giving presents:\nA third verb may be added to the construction to indicate the purpose for which the object will be used:",
+      "examples": [
+        {
+          "id": "u10-g12-e01",
+          "jp": "di1 tung4 si6 sung3 zo2 di1 faa1 bei2 keoi5",
+          "zh": "",
+          "en": "Her colleagues sent her some flowers",
+          "lit": ""
+        },
+        {
+          "id": "u10-g12-e02",
+          "jp": "keoi5 nin4 nin4 sung3 saang1 jat6 lai5 mat6 bei2 ngo5 go3 zai2",
+          "zh": "",
+          "en": "She gives my son a birthday present every year",
+          "lit": ""
+        },
+        {
+          "id": "u10-g12-e03",
+          "jp": "ni1 zek6 gaai3 zi2 sung3 bei2 nei5 ge3!",
+          "zh": "",
+          "en": "This ring is (a present) for you",
+          "lit": ""
+        },
+        {
+          "id": "u10-g12-e04",
+          "jp": "keoi5 wui5 gei3 di1 man4 gin2 bei2 nei5 cim1 meng2",
+          "zh": "",
+          "en": "She will send the documents for you to sign",
+          "lit": ""
+        },
+        {
+          "id": "u10-g12-e05",
+          "jp": "go2 hok6 saang1 cyun4 zan1 zo2 pin1 man4 zoeng1 bei2 ngo5 tai2",
+          "zh": "",
+          "en": "The student faxed an article for me to read",
+          "lit": ""
+        },
+        {
+          "id": "u10-g12-e06",
+          "jp": "keoi5 jiu3 zyu2 faan6 bei2 nguk1 kei5 jan4 sik6",
+          "zh": "",
+          "en": "She has to cook for her family (to eat)",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "sung3",
+        "bei2",
+        "verbs of giving",
+        "purpose"
+      ]
+    },
+    {
+      "id": "u10-g13",
+      "title": "Bei2 and permission",
+      "summary": "bei2 + person + verb = let someone do something.",
+      "body": "Bei2 can also indicate permission (allowing, letting someone do something):",
+      "examples": [
+        {
+          "id": "u10-g13-e01",
+          "jp": "lou5 si1 bei2 ngo5 dei6 zou2 di1 zau2",
+          "zh": "",
+          "en": "The teacher let us leave early",
+          "lit": ""
+        },
+        {
+          "id": "u10-g13-e02",
+          "jp": "ngo5 bei2 nei5 jung6 ngo5 go3 din6 nou5",
+          "zh": "",
+          "en": "I'll let you use my computer",
+          "lit": ""
+        },
+        {
+          "id": "u10-g13-e03",
+          "jp": "m4 hou2 bei2 jan4 zi1 aa3",
+          "zh": "",
+          "en": "Don't let anyone know",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "bei2",
+        "permission"
+      ]
+    },
+    {
+      "id": "u10-g14",
+      "title": "Other verbs with two objects",
+      "summary": "With gaau3 (teach), man6 (ask) and verbs of deprivation (fat6 fine, tau1 steal, coeng2 rob, jeng4 win) the person comes first, then the thing. ze3 + person + thing can mean lend or borrow; tung4/hoeng3 + person + ze3 = borrow from, ze3 … bei2 + person = lend.",
+      "body": "A number of other verbs can take two objects such as gaau3 (teach), man6 (ask), note the word order is different, with the indirect object coming first:\nA similar pattern appears with verbs of deprivation such as fat6 (fine) and tau1 (steal) or coeng2 (rob):\nThe verb when used in this pattern can mean either 'lend' or 'borrow' according to the context:\nTo make the meaning clear, the preposition tung4 or hoeng3 can be used to mean 'borrow from':\nBy contrast, using bei2 to introduce the indirect object gives the meaning 'lend':",
+      "examples": [
+        {
+          "id": "u10-g14-e01",
+          "jp": "keoi5 gaau3 gwo3 hou2 do1 jan4 gong3 kam4",
+          "zh": "",
+          "en": "She has taught a lot of people the piano",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e02",
+          "jp": "ngo5 zung1 ji3 man6 hok6 saang1 man6 tai4",
+          "zh": "",
+          "en": "I like to ask students questions",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e03",
+          "jp": "gung1 si1 fat6 ngo5 dei6 gei2 baak3 man1",
+          "zh": "",
+          "en": "The company fined us a few hundred dollars",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e04",
+          "jp": "ngo5 jeng4 zo2 keoi5 hou2 do1 cin2",
+          "zh": "",
+          "en": "I won a lot of money from him",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e05",
+          "jp": "jau5 go3 caak2 tau1 zo2 ngo5 saam1 bun2 syu1",
+          "zh": "",
+          "en": "A thief has stolen three books from me",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e06",
+          "jp": "kam4 maan5 jau5 jan4 coeng2 keoi5 je5",
+          "zh": "",
+          "en": "Last night someone robbed things from him",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e07",
+          "jp": "ngo5 ze3 zo2 keoi5 jat1 baak3 man1",
+          "zh": "",
+          "en": "I borrowed $100 from him. Or: I lent him $100",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e08",
+          "jp": "ngo5 gaa1 ze1 ze3 zo2 ngo5 gei2 tiu4 kwan4",
+          "zh": "",
+          "en": "My sister has borrowed a few dresses from me. Or: My sister has lent me a few dresses",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e09",
+          "jp": "ngo5 tung4 keoi5 ze3 zo2 jat1 baak3 man1",
+          "zh": "",
+          "en": "I borrowed $100 from him",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e10",
+          "jp": "ngo5 hoeng3 keoi5 ze3 zo2 jat1 baak3 man1",
+          "zh": "",
+          "en": "I borrowed $100 from him",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e11",
+          "jp": "ngo5 ze3 zo2 jat1 baak3 man1 bei2 keoi5",
+          "zh": "",
+          "en": "I lent him $100",
+          "lit": ""
+        },
+        {
+          "id": "u10-g14-e12",
+          "jp": "ngo5 gaa1 ze1 ze3 zo2 gei2 tiu4 kwan4 bei2 ngo5",
+          "zh": "",
+          "en": "My sister has lent me a few dresses",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "two objects",
+        "indirect object",
+        "gaau3",
+        "man6",
+        "ze3",
+        "tung4",
+        "hoeng3",
+        "bei2"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u10-e1",
+      "title": "True or False?",
+      "source": "Unit 10 Healthcare.pdf",
+      "instructions": "Answer hai6 or m4 hai6 to the following questions. Then spell out a longer answer in Cantonese (based on Dialogue 2). The slide starts the first longer answer for you: M4 hai6. Di1 joek6 seoi2 hai6 maa4 maa1…",
+      "type": "truefalse",
+      "items": [
+        {
+          "id": "u10-e1-i01",
+          "prompt": "Go2 zeon1 joek6 seoi2 hai6 maa4 maa1 kam4 jat6 maai5 faan1 lai4 ge3.",
+          "answer": "m4 hai6",
+          "answer_en": "Not so: Mum bought the medicine last week, not yesterday",
+          "hint": "Longer answer: M4 hai6. Di1 joek6 seoi2 hai6 maa4 maa1 soeng6 go3 lai5 baai3 maai5 faan1 lai4 ge3",
+          "confidence": "high"
+        },
+        {
+          "id": "u10-e1-i02",
+          "prompt": "Ci3 ci3 jam2 joek6 seoi2 zi1 cin4, maa4 maa1 dou1 jiu3 Wai1 lim4 jiu4 wan4 di1 joek6 seoi2 sin1.",
+          "answer": "hai6",
+          "answer_en": "True: every time before he drinks medicine, Mum wants William to shake it first",
+          "hint": "Longer answer: Hai6. Ci3 ci3 jam2 joek6 seoi2 zi1 cin4, maa4 maa1 dou1 jiu3 keoi5 jiu4 wan4 di1 joek6 seoi2 sin1",
+          "confidence": "high"
+        },
+        {
+          "id": "u10-e1-i03",
+          "prompt": "Wai1 lim4 gok3 dak1 go3 tau4 m4 syu1 fuk6.",
+          "answer": "m4 hai6",
+          "answer_en": "Not so: it was his stomach (go3 tou5), not his head",
+          "hint": "Longer answer: M4 hai6. Wai1 lim4 gok3 dak1 go3 tou5 m4 syu1 fuk6",
+          "confidence": "high"
+        },
+        {
+          "id": "u10-e1-i04",
+          "prompt": "Wai1 lim4 jam2 zo2 joek6 seoi2 loeng5 go3 zung1 tau4 laak3.",
+          "answer": "m4 hai6",
+          "answer_en": "Not so: he took the medicine only ten minutes ago",
+          "hint": "Longer answer: M4 hai6. Wai1 lim4 jam2 zo2 joek6 seoi2 sap6 fan1 zung1 ze1",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "u10-e2",
+      "title": "Exercise 1",
+      "source": "Unit 10 Healthcare.pdf",
+      "instructions": "Answer these questions in Cantonese",
+      "type": "reply",
+      "items": [
+        {
+          "id": "u10-e2-i01",
+          "prompt": "ji1 sang1 hai2 bin1 dou6 tai2 beng6 aa3?",
+          "answer": "ji1 sang1 hai2 can2 so2 tai2 beng6",
+          "answer_en": "Doctors see patients at the clinic",
+          "hint": "hai2 ji1 jyun2 (at the hospital) also works",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e2-i02",
+          "prompt": "wong4 sin1 saang1 hai6 bin1 gwok3 jan4 aa3?",
+          "answer": "keoi5 hai6 zung1 gwok3 jan4",
+          "answer_en": "He is Chinese",
+          "hint": "Not stated in this unit. The Insights slide gives zung1 gwok3 jan4 (a Chinese) and sai1 jan4 (a westerner); in Unit 6 Mr Wong flies back to Britain, so check with tutor",
+          "confidence": "low"
+        },
+        {
+          "id": "u10-e2-i03",
+          "prompt": "maa4 maa1 hai2 bin1 dou6 maai5 je5 aa3?",
+          "answer": "",
+          "answer_en": "",
+          "hint": "Not in the dialogues; answer with hai2 + place + maai5 je5, e.g. a shop or a department store",
+          "confidence": "none"
+        },
+        {
+          "id": "u10-e2-i04",
+          "prompt": "hoeng1 gong2 jan4 hai2 bin1 dou6 zyu6 aa3?",
+          "answer": "hoeng1 gong2 jan4 hai2 hoeng1 gong2 zyu6",
+          "answer_en": "Hong Kong people live in Hong Kong",
+          "hint": "",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e2-i05",
+          "prompt": "wong4 wai1 lim4 ge3 baa4 baa1 sing3 mat1 je5 aa3?",
+          "answer": "keoi5 sing3 Wong4",
+          "answer_en": "His surname is Wong",
+          "hint": "",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "u10-e3",
+      "title": "Exercise 2",
+      "source": "Unit 10 Healthcare.pdf",
+      "instructions": "Role play. Wong4 saang1, Wong4 taai2 dou1 jau5 beng6. dim2 gaai2 jau5 beng6 ne1? jan1 wai6 Wong4 taai3 taai2 jam2 gaa3 fe1 jam2 zo2 taai3 do1 laa3, Wong4 sin1 saang1 jam2 be1 zau2 jam2 zo2 taai3 do1 laa3. loeng5 go3 jan4 dou1 heoi3 zo2 tai2 Lei5 ji1 sang1. nei5 gu2 ji1 sang1 deoi3 keoi5 dei6 dim2 joeng2 gong2 ne1? Make up some lines for a very severe Dr Li, who tells them that they are both ruining their health and then tells each of them separately not to indulge their favorite vice any more.",
+      "type": "open",
+      "items": [
+        {
+          "id": "u10-e3-i01",
+          "prompt": "Dr Li tells Mr and Mrs Wong that they are both ruining their health",
+          "answer": "",
+          "answer_en": "",
+          "hint": "Mrs Wong has drunk too much coffee and Mr Wong too much beer; deoi3 san1 tai2 m4 hou2 (bad for the body), gin6 hong1 (health) from Unit 9",
+          "confidence": "none"
+        },
+        {
+          "id": "u10-e3-i02",
+          "prompt": "Dr Li tells Mrs Wong not to drink coffee any more",
+          "answer": "",
+          "answer_en": "",
+          "hint": "m4 hou2 + verb = don't: m4 hou2 zoi3 jam2 gaa3 fe1 laa3",
+          "confidence": "none"
+        },
+        {
+          "id": "u10-e3-i03",
+          "prompt": "Dr Li tells Mr Wong not to drink beer any more",
+          "answer": "",
+          "answer_en": "",
+          "hint": "m4 hou2 + verb = don't: m4 hou2 zoi3 jam2 be1 zau2 laa3",
+          "confidence": "none"
+        }
+      ]
+    },
+    {
+      "id": "u10-e4",
+      "title": "Exercise 3",
+      "source": "Unit 10 Healthcare.pdf",
+      "instructions": "Translation. You are advanced enough now to translate a suitably modified nursery rhyme into Cantonese. A pig is zyu1 and the word for a son (zai2) can be tacked onto any noun to show that it is a little one, so zyu1 zai2 is a piglet, a piggy, or just a small pig; and zyu1 juk6 is pork.",
+      "type": "translate",
+      "items": [
+        {
+          "id": "u10-e4-i01",
+          "prompt": "This little piggy went to market (went shopping).",
+          "answer": "ni1 zek3 zyu1 zai2 heoi3 zo2 maai5 je5",
+          "answer_en": "This little piggy went shopping",
+          "hint": "zek3 is the classifier for animals",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e4-i02",
+          "prompt": "This little piggy stayed at home.",
+          "answer": "ni1 zek3 zyu1 zai2 hai2 nguk1 kei5",
+          "answer_en": "This little piggy was at home",
+          "hint": "Free translation; lau4 hai2 nguk1 kei5 (stayed at home) also possible. Check with tutor",
+          "confidence": "low"
+        },
+        {
+          "id": "u10-e4-i03",
+          "prompt": "This little piggy had roast beef (roast = siu1).",
+          "answer": "ni1 zek3 zyu1 zai2 sik6 zo2 siu1 ngau4 juk6",
+          "answer_en": "This little piggy ate roast beef",
+          "hint": "",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e4-i04",
+          "prompt": "And this little piggy had none.",
+          "answer": "ni1 zek3 zyu1 zai2 mat1 je5 dou1 mou5 sik6",
+          "answer_en": "This little piggy ate nothing at all",
+          "hint": "Free translation; ni1 zek3 zyu1 zai2 mou5 sik6 also works. Check with tutor",
+          "confidence": "low"
+        },
+        {
+          "id": "u10-e4-i05",
+          "prompt": "And this little piggy went 'Oh! Oh! Oh!' to see the doctor.",
+          "answer": "ni1 zek3 zyu1 zai2 'Oh! Oh! Oh!' gam2 heoi3 tai2 ji1 sang1",
+          "answer_en": "This little piggy went 'Oh! Oh! Oh!' to see the doctor",
+          "hint": "Free translation; tai2 ji1 sang1 = to see the doctor. Check with tutor",
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "id": "u10-e5",
+      "title": "Exercise 4",
+      "source": "Unit 10 Healthcare.pdf",
+      "instructions": "Describe in Cantonese what Mr Chan is doing in each of the five pictures. Begin the first answer with can4 saang1 …, and the others with keoi5 … (pictures: playing pool, eating greedily at a table, drinking from a bottle while holding his stomach, bent over a washbasin looking sick, lying dead on a mortuary table with a 'CHAN' toe tag)",
+      "type": "open",
+      "items": [
+        {
+          "id": "u10-e5-i01",
+          "prompt": "Picture 1: playing pool",
+          "answer": "can4 saang1 daa2 gan2 bo1",
+          "answer_en": "Mr Chan is playing ball (pool)",
+          "hint": "daa2 bo1 is the general word for playing a ball game; gan2 = -ing",
+          "confidence": "low"
+        },
+        {
+          "id": "u10-e5-i02",
+          "prompt": "Picture 2: eating at a table",
+          "answer": "keoi5 sik6 gan2 je5",
+          "answer_en": "He is eating",
+          "hint": "keoi5 sik6 gan2 faan6 also works",
+          "confidence": "low"
+        },
+        {
+          "id": "u10-e5-i03",
+          "prompt": "Picture 3: drinking from a bottle, holding his stomach",
+          "answer": "keoi5 jam2 gan2 zau2",
+          "answer_en": "He is drinking (alcohol)",
+          "hint": "Could add keoi5 go3 tou5 m4 syu1 fuk6 (his stomach is unwell)",
+          "confidence": "low"
+        },
+        {
+          "id": "u10-e5-i04",
+          "prompt": "Picture 4: bent over a washbasin",
+          "answer": "keoi5 au2 gan2",
+          "answer_en": "He is vomiting",
+          "hint": "zok3 au2 (retching) also fits; the picture is open to interpretation",
+          "confidence": "low"
+        },
+        {
+          "id": "u10-e5-i05",
+          "prompt": "Picture 5: on a mortuary table with a toe tag",
+          "answer": "keoi5 sei2 zo2 laa1",
+          "answer_en": "He's dead",
+          "hint": "From Dialogue 1: ngo5 ji5 ging1 sei2 zo2 laa1",
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "id": "u10-e6",
+      "title": "Practice 1",
+      "source": "Unit 10 Practice.pdf",
+      "instructions": "Add an indirect object to show who the object is given to",
+      "type": "fill",
+      "items": [
+        {
+          "id": "u10-e6-i01",
+          "prompt": "ngo5 jiu3 bei2 cin2 (I have to pay (money))",
+          "answer": "ngo5 jiu3 bei2 cin2 keoi5",
+          "answer_en": "I have to pay him",
+          "hint": "bei2 as the main verb: object then person (bei2 cin2 keoi5)",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e6-i02",
+          "prompt": "nei5 jiu3 waan4 syu1 (You need to return some books)",
+          "answer": "nei5 jiu3 waan4 syu1 bei2 keoi5",
+          "answer_en": "You need to return the books to him",
+          "hint": "Any recipient works; the pattern is object + bei2 + person",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e6-i03",
+          "prompt": "ngo5 soeng2 sung3 lai5 mat6 (I want to give a present)",
+          "answer": "ngo5 soeng2 sung3 lai5 mat6 bei2 keoi5",
+          "answer_en": "I want to give her a present",
+          "hint": "Any recipient works; the pattern is object + bei2 + person",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e6-i04",
+          "prompt": "ngo5 heoi3 gei3 seon3 (I'm going to send a letter)",
+          "answer": "ngo5 heoi3 gei3 seon3 bei2 keoi5",
+          "answer_en": "I'm going to send him a letter",
+          "hint": "Any recipient works; the pattern is object + bei2 + person",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e6-i05",
+          "prompt": "faai3 di1 daa2 din6 waa2 (Hurry up and call (telephone))",
+          "answer": "faai3 di1 daa2 din6 waa2 bei2 keoi5",
+          "answer_en": "Hurry up and call him",
+          "hint": "Any recipient works; the pattern is object + bei2 + person",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e6-i06",
+          "prompt": "nei5 ting1 jat6 gaau1 gung1 fo3 (Hand in your homework tomorrow)",
+          "answer": "nei5 ting1 jat6 gaau1 gung1 fo3 bei2 lou5 si1",
+          "answer_en": "Hand in your homework to the teacher tomorrow",
+          "hint": "Any recipient works; the pattern is object + bei2 + person",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e6-i07",
+          "prompt": "m4 goi1 nei5 lau4 sung3 (Please leave some food (for someone to eat))",
+          "answer": "m4 goi1 nei5 lau4 sung3 bei2 keoi5 sik6",
+          "answer_en": "Please leave some food for him to eat",
+          "hint": "Add the purpose verb at the end: … bei2 + person + sik6",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e6-i08",
+          "prompt": "ngo5 sing4 jat6 maai5 saam1 (I'm always buying clothes (for someone to wear))",
+          "answer": "ngo5 sing4 jat6 maai5 saam1 bei2 go3 zai2 zeok3",
+          "answer_en": "I'm always buying clothes for my son to wear",
+          "hint": "Purpose verb zeok3 (wear) is supplied, not taught in this unit",
+          "confidence": "low"
+        },
+        {
+          "id": "u10-e6-i09",
+          "prompt": "ngo5 ho2 ji5 gaan2 tou3 hei3 (I can pick a film (for someone to watch))",
+          "answer": "ngo5 ho2 ji5 gaan2 tou3 hei3 bei2 nei5 tai2",
+          "answer_en": "I can pick a film for you to watch",
+          "hint": "Add the purpose verb at the end: … bei2 + person + tai2",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e6-i10",
+          "prompt": "ngo5 soeng2 dim2 go1 (I'd like to request a song (for someone to listen to))",
+          "answer": "ngo5 soeng2 dim2 go1 bei2 nei5 teng1",
+          "answer_en": "I'd like to request a song for you to listen to",
+          "hint": "Add the purpose verb at the end: … bei2 + person + teng1",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "id": "u10-e7",
+      "title": "Practice 2",
+      "source": "Unit 10 Practice.pdf",
+      "instructions": "Translate the following sentence using appropriate verbs of giving",
+      "type": "translate",
+      "items": [
+        {
+          "id": "u10-e7-i01",
+          "prompt": "He gave me some perfume (di1 hoeng1 seoi2)",
+          "answer": "keoi5 bei2 zo2 di1 hoeng1 seoi2 ngo5",
+          "answer_en": "",
+          "hint": "As a present: keoi5 sung3 zo2 di1 hoeng1 seoi2 bei2 ngo5",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e7-i02",
+          "prompt": "The doctor (ji1 sang1) gave me some medicine (di1 joek6)",
+          "answer": "ji1 sang1 bei2 zo2 di1 joek6 ngo5",
+          "answer_en": "",
+          "hint": "bei2 as the main verb: thing then person",
+          "confidence": "high"
+        },
+        {
+          "id": "u10-e7-i03",
+          "prompt": "I'm going to return the documents (di1 man4 gin2) to you",
+          "answer": "ngo5 wui5 waan4 di1 man4 gin2 bei2 nei5",
+          "answer_en": "",
+          "hint": "ngo5 heoi3 waan4 … also possible",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e7-i04",
+          "prompt": "The boss (lou5 baan2) donated a lot of money to the church (gaau3 wui2)",
+          "answer": "lou5 baan2 gyun1 zo2 hou2 do1 cin2 bei2 gaau3 wui2",
+          "answer_en": "",
+          "hint": "",
+          "confidence": "high"
+        },
+        {
+          "id": "u10-e7-i05",
+          "prompt": "He sent his family (nguk1 kei5 jan4) a letter (fung1 seon3)",
+          "answer": "keoi5 gei3 zo2 fung1 seon3 bei2 keoi5 nguk1 kei5 jan4",
+          "answer_en": "",
+          "hint": "",
+          "confidence": "high"
+        },
+        {
+          "id": "u10-e7-i06",
+          "prompt": "I lent him a pencil (zi1 jyun4 bat1)",
+          "answer": "ngo5 ze3 zo2 zi1 jyun4 bat1 bei2 keoi5",
+          "answer_en": "",
+          "hint": "ze3 … bei2 + person = lend",
+          "confidence": "high"
+        },
+        {
+          "id": "u10-e7-i07",
+          "prompt": "Please give him face (respect: min2)",
+          "answer": "m4 goi1 nei5 bei2 di1 min2 keoi5 laa1",
+          "answer_en": "",
+          "hint": "Cf. the slide: nei5 bei2 di1 min2 keoi5 laa1",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e7-i08",
+          "prompt": "You must give me back the key (tiu4 so2 si4)",
+          "answer": "nei5 jiu3 waan4 tiu4 so2 si4 bei2 ngo5",
+          "answer_en": "",
+          "hint": "",
+          "confidence": "high"
+        },
+        {
+          "id": "u10-e7-i09",
+          "prompt": "He wants to borrow two books (loeng5 bun2 syu1) from me",
+          "answer": "keoi5 soeng2 tung4 ngo5 ze3 loeng5 bun2 syu1",
+          "answer_en": "",
+          "hint": "hoeng3 ngo5 ze3 … also correct",
+          "confidence": "high"
+        },
+        {
+          "id": "u10-e7-i10",
+          "prompt": "The lecturer (go3 gong2 si1) gave us some homework (gung1 fo3) to do",
+          "answer": "go3 gong2 si1 bei2 zo2 di1 gung1 fo3 ngo5 dei6 zou6",
+          "answer_en": "",
+          "hint": "Purpose verb zou6 goes at the end",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "id": "u10-e8",
+      "title": "Practice 3",
+      "source": "Unit 10 Practice.pdf",
+      "instructions": "Add an indirect object to show the recipient of the action. Example: ngo5 sik1 gaau3 gong3 kam4 I know how to teach the piano —> ngo5 sik1 gaau3 daai6 jan4 gong3 kam4 I know how to teach adults the piano",
+      "type": "fill",
+      "items": [
+        {
+          "id": "u10-e8-i01",
+          "prompt": "ngo5 dei6 zung6 jiu3 bei2 cin2 (We still have to pay (money))",
+          "answer": "ngo5 dei6 zung6 jiu3 bei2 cin2 keoi5",
+          "answer_en": "We still have to pay him",
+          "hint": "Any recipient works; bei2 + thing + person",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e8-i02",
+          "prompt": "ngo5 gaa1 ze1 ze3 zo2 hou2 do1 saam1 (My sister lent a lot of clothes)",
+          "answer": "ngo5 gaa1 ze1 ze3 zo2 hou2 do1 saam1 bei2 ngo5",
+          "answer_en": "My sister lent me a lot of clothes",
+          "hint": "ze3 … bei2 + person = lend",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e8-i03",
+          "prompt": "go2 go3 jan4 sing4 jat6 tau1 je5 (That person is always stealing things)",
+          "answer": "go2 go3 jan4 sing4 jat6 tau1 ngo5 je5",
+          "answer_en": "That person is always stealing things from me",
+          "hint": "Verbs of deprivation: person first, then the thing",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e8-i04",
+          "prompt": "jau5 jan4 coeng2 zo2 hou2 do1 cin2 (Somebody has robbed a lot of money)",
+          "answer": "jau5 jan4 coeng2 zo2 keoi5 hou2 do1 cin2",
+          "answer_en": "Somebody has robbed him of a lot of money",
+          "hint": "Verbs of deprivation: person first, then the thing",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e8-i05",
+          "prompt": "ngo5 heoi3 ze3 gei2 bun2 syu1 (I'm going to borrow a few books)",
+          "answer": "ngo5 heoi3 tung4 keoi5 ze3 gei2 bun2 syu1",
+          "answer_en": "I'm going to borrow a few books from him",
+          "hint": "hoeng3 keoi5 ze3 … also correct",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e8-i06",
+          "prompt": "keoi5 soeng2 man6 gei2 joeng6 je5 (She wants to ask a few things)",
+          "answer": "keoi5 soeng2 man6 nei5 gei2 joeng6 je5",
+          "answer_en": "She wants to ask you a few things",
+          "hint": "man6: person first, then the thing",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e8-i07",
+          "prompt": "ngo5 go3 pang4 jau5 gaau3 jing1 man4 ge3 (My friend teaches English)",
+          "answer": "ngo5 go3 pang4 jau5 gaau3 hok6 saang1 jing1 man4 ge3",
+          "answer_en": "My friend teaches students English",
+          "hint": "gaau3: person first, then the subject",
+          "confidence": "medium"
+        },
+        {
+          "id": "u10-e8-i08",
+          "prompt": "zing3 fu2 wui5 fat6 cin2 (The government will impose a fine)",
+          "answer": "zing3 fu2 wui5 fat6 nei5 cin2",
+          "answer_en": "The government will fine you",
+          "hint": "fat6: person first, then the money",
+          "confidence": "medium"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "u10-n1",
+      "title": "Chinese and Western Medicine",
+      "body": "Chinese medicine (zung1 ji1) and Western medicine (sai1 ji1) have very different traditions and practices. Each has begun to acknowledge and learn from the other in recent years and the practitioners now combine elements of both schools in their treatments.\nThe contrast between Chinese and western is echoed in a number of expressions, perhaps most basically in a Chinese (zung1 gwok3 jan4) and a westerner (sai1 jan4).\nAnother pair of terms which are more earthy and less formal are a Chinese (tong4 jan4) and a ghost fellow (gwai2 lou2). This last term for a Westerner is in very common use and is not really to be considered offensive, although the strictly political correct would probably avoid it."
+    },
+    {
+      "id": "u10-n2",
+      "title": "Hei2 san1",
+      "body": "Hei2 san1 literally means to raise the body, and in Cantonese is the regular way to say to get up in the morning. It is also sometimes used to mean \"to get up\""
+    }
+  ]
+}

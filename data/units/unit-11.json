@@ -1,0 +1,2685 @@
+{
+  "id": "unit-11",
+  "number": 11,
+  "title": "The World of Fashion",
+  "sources": [
+    "Unit 11 World of Fashion.pdf"
+  ],
+  "goals": [],
+  "vocab": [
+    {
+      "id": "u11-v001",
+      "zh": "顶",
+      "jp": "deng2",
+      "en": "Classifier for hats",
+      "section": "Set 1",
+      "pos": "classifier",
+      "notes": "The grammar slide on gan2/zyu6 spells it ding2 (jat1 ding2 hou2 leng3 ge3 mou2)"
+    },
+    {
+      "id": "u11-v002",
+      "zh": "帽",
+      "jp": "mou2",
+      "en": "Hat, cap",
+      "section": "Set 1",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v003",
+      "zh": "设计",
+      "jp": "cit3 gai3",
+      "en": "Design, to design",
+      "section": "Set 1",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u11-v004",
+      "zh": "唔错",
+      "jp": "m4 co3",
+      "en": "Not bad, pretty good",
+      "section": "Set 1",
+      "pos": "adj",
+      "notes": ""
+    },
+    {
+      "id": "u11-v005",
+      "zh": "可惜",
+      "jp": "ho2 sik1",
+      "en": "It is a pity that, unfortunately",
+      "section": "Set 1",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u11-v006",
+      "zh": "试",
+      "jp": "si3",
+      "en": "To try, to test",
+      "section": "Set 1",
+      "pos": "verb",
+      "notes": "si3 haa5 have a try"
+    },
+    {
+      "id": "u11-v007",
+      "zh": "运，运输",
+      "jp": "wan6, wan6 syu1",
+      "en": "To transport",
+      "section": "Set 1",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v008",
+      "zh": "运到，运输到",
+      "jp": "wan6 dou3, wan6 syu1 dou3",
+      "en": "To arrive by transport",
+      "section": "Set 1",
+      "pos": "verb",
+      "notes": "zeoi3 san1 wan6 dou3 newly arrived"
+    },
+    {
+      "id": "u11-v009",
+      "zh": "硬",
+      "jp": "ngaang6",
+      "en": "Hard, unyielding",
+      "section": "Set 1",
+      "pos": "adj",
+      "notes": ""
+    },
+    {
+      "id": "u11-v010",
+      "zh": "戴",
+      "jp": "daai3",
+      "en": "To wear, to put on",
+      "section": "Set 1",
+      "pos": "verb",
+      "notes": "Used for accessories: hats, spectacles, watches, rings, jewelry, gloves (Grammar: three verbs for to wear)"
+    },
+    {
+      "id": "u11-v011",
+      "zh": "…起黎",
+      "jp": "… hei2 lai4",
+      "en": "Verb ending, when it comes to, once you start",
+      "section": "Set 1",
+      "pos": "",
+      "notes": "gong2 hei2 lai4 now you come to mention it; daai3 hei2 lai4 hou2 m4 syu1 fuk6 it feels uncomfortable wearing it",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v012",
+      "zh": "新款",
+      "jp": "san1 fun2",
+      "en": "New style",
+      "section": "Set 1",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u11-v013",
+      "zh": "大方",
+      "jp": "daai6 fong1",
+      "en": "Tasteful, sophisticated",
+      "section": "Set 1",
+      "pos": "adj",
+      "notes": ""
+    },
+    {
+      "id": "u11-v014",
+      "zh": "唔知",
+      "jp": "m4 zi1",
+      "en": "I wonder",
+      "section": "Set 1",
+      "pos": "",
+      "notes": "m4 zi1 jiu3 gei2 do1 cin2 ne1? I wonder how much it costs"
+    },
+    {
+      "id": "u11-v015",
+      "zh": "百",
+      "jp": "baak3",
+      "en": "Hundred",
+      "section": "Set 1",
+      "pos": "number",
+      "notes": "jat1 baak3 100; gau2 baak3 ng5 sap6 man1 $950"
+    },
+    {
+      "id": "u11-v016",
+      "zh": "价钱牌",
+      "jp": "gaa3 cin4 paai2",
+      "en": "Price tag",
+      "section": "Set 1",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v017",
+      "zh": "价钱",
+      "jp": "gaa3 cin4",
+      "en": "Price",
+      "section": "Set 1",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v018",
+      "zh": "住",
+      "jp": "zyu6",
+      "en": "Verb ending, ongoing state of",
+      "section": "Set 1",
+      "pos": "",
+      "notes": "English printed as on the slide. Shows a steady ongoing state (daai3 zyu6 wearing), contrasted with gan2 for continuing action. Also the verb to live (Unit 3)",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v019",
+      "zh": "正係",
+      "jp": "zing3 hai6",
+      "en": "Just happens to be",
+      "section": "Set 1",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u11-v020",
+      "zh": "今晚",
+      "jp": "gam1 maan5",
+      "en": "Tonight, this evening",
+      "section": "Set 2",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u11-v021",
+      "zh": "参加",
+      "jp": "caam1 gaa1",
+      "en": "To take part in",
+      "section": "Set 2",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v022",
+      "zh": "时装",
+      "jp": "si4 zong1",
+      "en": "Fashion",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v023",
+      "zh": "展览",
+      "jp": "zin2 laam5",
+      "en": "Show, exhibition",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v024",
+      "zh": "酒会",
+      "jp": "zau2 wui2",
+      "en": "Reception, cocktail party",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v025",
+      "zh": "相反",
+      "jp": "soeng1 faan2",
+      "en": "On the contrary",
+      "section": "Set 2",
+      "pos": "",
+      "notes": "ngaam1 ngaam1 soeng1 faan2 exactly the contrary"
+    },
+    {
+      "id": "u11-v026",
+      "zh": "梳化椅",
+      "jp": "so1 faa3 ji2",
+      "en": "Sofa, easy chair",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": "Questions 2d on the slides prints so1 faa2 ji2"
+    },
+    {
+      "id": "u11-v027",
+      "zh": "椅",
+      "jp": "ji2",
+      "en": "Chair",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v028",
+      "zh": "停",
+      "jp": "ting4",
+      "en": "To stop",
+      "section": "Set 2",
+      "pos": "verb",
+      "notes": "m4 ting4 gam2 non-stop, unstoppably"
+    },
+    {
+      "id": "u11-v029",
+      "zh": "倾计",
+      "jp": "king1 gai2",
+      "en": "To chat",
+      "section": "Set 2",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v030",
+      "zh": "大声",
+      "jp": "daai6 seng1",
+      "en": "Loud, in a loud voice",
+      "section": "Set 2",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u11-v031",
+      "zh": "赞",
+      "jp": "zaan3",
+      "en": "To praise",
+      "section": "Set 2",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v032",
+      "zh": "外套",
+      "jp": "ngoi6 tou3",
+      "en": "Jacket",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v033",
+      "zh": "被迫",
+      "jp": "bei6 bik1",
+      "en": "To be forced to, compelled to",
+      "section": "Set 2",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u11-v034",
+      "zh": "实在",
+      "jp": "sat6 zoi6",
+      "en": "In fact, really",
+      "section": "Set 2",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u11-v035",
+      "zh": "着",
+      "jp": "zoek6",
+      "en": "To wear (clothes)",
+      "section": "Set 2",
+      "pos": "verb",
+      "notes": "Printed zoek6 on the vocab slide; Dialogue 2 prints zeok6 and the grammar slide Zeok3 (standard Jyutping zoek3). For clothing: shirts, jackets, trousers, underclothes, shoes and socks"
+    },
+    {
+      "id": "u11-v036",
+      "zh": "花样",
+      "jp": "faa1 joeng2",
+      "en": "Pattern",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v037",
+      "zh": "布料",
+      "jp": "bou3 liu2",
+      "en": "Material, fabric",
+      "section": "Set 2",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v038",
+      "zh": "一样",
+      "jp": "jat1 joeng6",
+      "en": "The same",
+      "section": "Set 2",
+      "pos": "",
+      "notes": "A tung4 B jat1 joeng6 A is the same as B"
+    },
+    {
+      "id": "u11-v039",
+      "zh": "有人",
+      "jp": "jau5 jan4",
+      "en": "Somebody",
+      "section": "Set 2",
+      "pos": "",
+      "notes": ""
+    },
+    {
+      "id": "u11-v040",
+      "zh": "经过",
+      "jp": "ging1 gwo3",
+      "en": "To pass by",
+      "section": "Set 2",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v041",
+      "zh": "以为",
+      "jp": "ji5 wai4",
+      "en": "To think, to assume",
+      "section": "Set 2",
+      "pos": "verb",
+      "notes": "Most often used when the thought turned out to be wrong (Grammar: ji5 wai4 to think wrongly)"
+    },
+    {
+      "id": "u11-v042",
+      "zh": "空",
+      "jp": "hung1",
+      "en": "Empty",
+      "section": "Set 2",
+      "pos": "adj",
+      "notes": ""
+    },
+    {
+      "id": "u11-v043",
+      "zh": "落黎",
+      "jp": "lok6 lai4",
+      "en": "Verb ending: downwards",
+      "section": "Set 2",
+      "pos": "",
+      "notes": "co5 lok6 lai4 come sitting down",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v044",
+      "zh": "张",
+      "jp": "zoeng1",
+      "en": "Classifier for flat things (paper, chairs, sheets etc.)",
+      "section": "Set 2",
+      "pos": "classifier",
+      "notes": ""
+    },
+    {
+      "id": "u11-v045",
+      "zh": "入",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "jap6",
+      "en": "Directional verb ending: in",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "maai5 jap6 buy in, acquire",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v046",
+      "zh": "出",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "ceot1",
+      "en": "Directional verb ending: out",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "gei3 ceot1 send out; teng1 dak1 ceot1 can tell (by listening)",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v047",
+      "zh": "起",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "hei2",
+      "en": "Directional verb ending: up",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "gwaa3 hei2 hang up; tiu3 hei2 jump up; figurative: lou5 baan2 hou2 tai2 hei2 keoi5 the boss has a high opinion of him; maai5 m4 hei2 cannot afford",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v048",
+      "zh": "低",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "dai1",
+      "en": "Directional verb ending: down",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "fong3 dai1 / baai2 dai1 put down",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v049",
+      "zh": "返",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "faan1",
+      "en": "Directional verb ending: back",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "lo2 faan1 bring back; figurative: keoi5 ji4 gaa1 zou6 faan1 ging2 caat3 he's gone back to being a policeman",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v050",
+      "zh": "开",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "hoi1",
+      "en": "Directional verb ending: away",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "haang4 hoi1 walk away, step out",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v051",
+      "zh": "埋",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "maai4",
+      "en": "Directional verb ending: closer",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "haang4 maai4 come closer",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v052",
+      "zh": "饱",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "baau2",
+      "en": "Resultative verb ending: full up",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "sik6 baau2 eat one's full share",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v053",
+      "zh": "错",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "co3",
+      "en": "Resultative verb ending: wrongly",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "gaan2 co3 make the wrong choice",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v054",
+      "zh": "掂",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "dim6",
+      "en": "Resultative verb ending: conclusively",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "gaau2 dim6 deal with",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v055",
+      "zh": "定",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "ding6",
+      "en": "Resultative verb ending: ready",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "lam2 ding6 think in advance",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v056",
+      "zh": "到",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "dou3",
+      "en": "Resultative verb ending: arrive",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "heoi3 dou3 arrive (the potential-construction slide prints heoi3 m4 dou2 / heoi3 dak1 dou2)",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v057",
+      "zh": "好",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "hou2",
+      "en": "Resultative verb ending: complete",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "zou6 hou2 finish up (doing)",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v058",
+      "zh": "净",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "zing6",
+      "en": "Resultative verb ending: remain",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "sik6 zing6 leave behind (after eating)",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v059",
+      "zh": "明",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "ming4",
+      "en": "Resultative verb ending: clear",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "se2 ming4 put in writing; teng1 dak1 ming4 can understand (what one hears)",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v060",
+      "zh": "死",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "sei2",
+      "en": "Resultative verb ending: to death (lit. to die)",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "mun6 sei2 (be) bored to death",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v061",
+      "zh": "坏",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "waai6",
+      "en": "Resultative verb ending: bad, broken",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "gaau3 waai6 lead astray",
+      "fn": "ending"
+    },
+    {
+      "id": "u11-v062",
+      "zh": "千",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "cin1",
+      "en": "Thousand",
+      "section": "Grammar",
+      "pos": "number",
+      "notes": "jat1 cin1 1,000; ji6 cin1 2,000"
+    },
+    {
+      "id": "u11-v063",
+      "zh": "万",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "maan6",
+      "en": "Ten thousand",
+      "section": "Grammar",
+      "pos": "number",
+      "notes": "jat1 maan6 10,000; sap6 maan6 100,000; jat1 baak3 maan6 1,000,000. Some overseas Chinese say sap6 cin1 for 10,000"
+    },
+    {
+      "id": "u11-v064",
+      "zh": "百子千孙",
+      "jp": "baak3 zi2 cin1 syun1",
+      "en": "May you have a hundred sons and a thousand grandsons",
+      "section": "Grammar",
+      "pos": "phrase",
+      "notes": "A common good wish at New Year or other happy occasions (Insight: round numbers)"
+    },
+    {
+      "id": "u11-v065",
+      "zh": "百家姓",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "baak3 gaa1 sing3",
+      "en": "The Old Hundred Surnames: the Chinese people",
+      "section": "Grammar",
+      "pos": "phrase",
+      "notes": "Insight: round numbers"
+    },
+    {
+      "id": "u11-v066",
+      "zh": "千里眼",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "cin1 lei5 ngaan5",
+      "en": "Thousand Mile Eyes (a protective god who acted as lookout for trouble)",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "Insight: round numbers"
+    },
+    {
+      "id": "u11-v067",
+      "zh": "万里长城",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "maan6 lei5 coeng4 sing4",
+      "en": "The Great Wall of China",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": "Lit. the ten thousand mile long wall (Insight: round numbers)"
+    },
+    {
+      "id": "u11-v068",
+      "zh": "跳起",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "tiu3 hei2",
+      "en": "Jump up",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v069",
+      "zh": "跳过",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "tiu3 gwo3",
+      "en": "Jump over",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v070",
+      "zh": "摆",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "baai2",
+      "en": "To put, to place",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "baai2 dai1 put down; baai2 faan1 put back"
+    },
+    {
+      "id": "u11-v071",
+      "zh": "摆低",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "baai2 dai1",
+      "en": "Put down",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v072",
+      "zh": "摆返",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "baai2 faan1",
+      "en": "Put back",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v073",
+      "zh": "买入",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "maai5 jap6",
+      "en": "Buy in, acquire",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v074",
+      "zh": "寄出",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gei3 ceot1",
+      "en": "Send out",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v075",
+      "zh": "挂起",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gwaa3 hei2",
+      "en": "Hang up (clothes, etc.)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v076",
+      "zh": "放",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "fong3",
+      "en": "To put",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v077",
+      "zh": "放低",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "fong3 dai1",
+      "en": "Put down",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v078",
+      "zh": "攞",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "lo2",
+      "en": "To bring",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v079",
+      "zh": "攞返",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "lo2 faan1",
+      "en": "Bring back",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v080",
+      "zh": "行开",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "haang4 hoi1",
+      "en": "Walk away, step out",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v081",
+      "zh": "行埋",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "haang4 maai4",
+      "en": "Come closer",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v082",
+      "zh": "警察",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "ging2 caat3",
+      "en": "Policeman",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v083",
+      "zh": "写",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "se2",
+      "en": "To write",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "se2 gwo3 rewrite (write over); se2 ming4 put in writing"
+    },
+    {
+      "id": "u11-v084",
+      "zh": "食饱",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "sik6 baau2",
+      "en": "Eat one's full share",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v085",
+      "zh": "拣",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gaan2",
+      "en": "To choose",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v086",
+      "zh": "拣错",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gaan2 co3",
+      "en": "Make the wrong choice",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v087",
+      "zh": "搞",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gaau2",
+      "en": "To manage",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "gaau2 dim6 deal with"
+    },
+    {
+      "id": "u11-v088",
+      "zh": "谂定",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "lam2 ding6",
+      "en": "Think in advance",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v089",
+      "zh": "收到",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "sau1 dou2",
+      "en": "Receive",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v090",
+      "zh": "去到",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "heoi3 dou3",
+      "en": "Arrive",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v091",
+      "zh": "做好",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "zou6 hou2",
+      "en": "Finish up (doing)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v092",
+      "zh": "食净",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "sik6 zing6",
+      "en": "Leave behind (after eating)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v093",
+      "zh": "写明",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "se2 ming4",
+      "en": "Put in writing",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v094",
+      "zh": "闷死",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "mun6 sei2",
+      "en": "(Be) bored to death",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v095",
+      "zh": "做成",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "zou6 sing4",
+      "en": "Complete (a deal, etc.)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v096",
+      "zh": "教坏",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gaau3 waai6",
+      "en": "Lead astray",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v097",
+      "zh": "睇完",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "tai2 jyun4",
+      "en": "Finish reading",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v098",
+      "zh": "听到",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "teng1 dou2",
+      "en": "Hear",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "teng1 dou2 seng1 hear a noise"
+    },
+    {
+      "id": "u11-v099",
+      "zh": "睇到",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "tai2 dou2",
+      "en": "See",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "tai2 dou2 bou3 gou3 see a report"
+    },
+    {
+      "id": "u11-v100",
+      "zh": "见到",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gin3 dou2",
+      "en": "See, notice",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v101",
+      "zh": "揾到",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "wan2 dou2",
+      "en": "Find",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v102",
+      "zh": "闻",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "man4",
+      "en": "To smell",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v103",
+      "zh": "闻到",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "man4 dou2",
+      "en": "Smell (something)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v104",
+      "zh": "谂到",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "lam2 dou2",
+      "en": "Think of (a problem, solution, etc)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "lam2 dou2 go3 baan6 faat3 think of a way"
+    },
+    {
+      "id": "u11-v105",
+      "zh": "感觉",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gam2 gok3",
+      "en": "Feeling",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v106",
+      "zh": "感觉到",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gam2 gok3 dou2",
+      "en": "Feel (something)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v107",
+      "zh": "声",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "seng1",
+      "en": "Noise, sound",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v108",
+      "zh": "报告",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "bou3 gou3",
+      "en": "Report",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v109",
+      "zh": "办法",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "baan6 faat3",
+      "en": "Way, method",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v110",
+      "zh": "电影明星",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "din6 jing2 ming4 sing1",
+      "en": "Film star",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v111",
+      "zh": "广东话",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gwong2 dung1 waa2",
+      "en": "Cantonese (language)",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v112",
+      "zh": "英文名",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "jing1 man4 meng2",
+      "en": "English name",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v113",
+      "zh": "听唔出",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "teng1 m4 ceot1",
+      "en": "Cannot tell",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v114",
+      "zh": "听得出",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "teng1 dak1 ceot1",
+      "en": "Can tell (by listening)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v115",
+      "zh": "听唔明",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "teng1 m4 ming4",
+      "en": "Cannot understand",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v116",
+      "zh": "听得明",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "teng1 dak1 ming4",
+      "en": "Can understand (what one hears)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v117",
+      "zh": "信唔过",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "seon3 m4 gwo3",
+      "en": "Cannot trust",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v118",
+      "zh": "信得过",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "seon3 dak1 gwo3",
+      "en": "Can trust",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v119",
+      "zh": "买唔起",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "maai5 m4 hei2",
+      "en": "Cannot afford",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v120",
+      "zh": "买得起",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "maai5 dak1 hei2",
+      "en": "Can afford",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v121",
+      "zh": "顶唔顺",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "ding2 m4 seon6",
+      "en": "Cannot stand",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v122",
+      "zh": "顶得顺",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "ding2 dak1 seon6",
+      "en": "Can stand",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v123",
+      "zh": "赶唔切",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gon2 m4 cit3",
+      "en": "Cannot make it (in time)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v124",
+      "zh": "赶得切",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "gon2 dak1 cit3",
+      "en": "Can make it (in time)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": ""
+    },
+    {
+      "id": "u11-v126",
+      "zh": "听晚",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "ting1 maan5",
+      "en": "Tomorrow evening, tomorrow night",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v127",
+      "zh": "前晚",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "cin4 maan5",
+      "en": "The evening of the day before yesterday",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v128",
+      "zh": "后晚",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "hau6 maan5",
+      "en": "The evening of the day after tomorrow",
+      "section": "Grammar",
+      "pos": "noun",
+      "notes": ""
+    },
+    {
+      "id": "u11-v129",
+      "zh": "啱啱",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "ngaam1 ngaam1",
+      "en": "Exactly, precisely",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "Second meaning; the first (a moment ago, just) was met earlier. ngaam1 ngaam1 soeng1 faan2 exactly the contrary; ngaam1 ngaam1 hou2 exactly right"
+    },
+    {
+      "id": "u11-v130",
+      "zh": "喺度",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "hai2 dou6",
+      "en": "At the indicated place: here, there",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "Can surround a noun: hai2 so1 faa3 ji2 dou6 on the sofa; hai2 ce1 dou6 somewhere at/near the car. Schoolchildren answer the register with hai2 dou6 (Here!)"
+    },
+    {
+      "id": "u11-v131",
+      "zh": "边度",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "bin1 dou6",
+      "en": "Where?",
+      "section": "Grammar",
+      "pos": "",
+      "notes": "The hai2 dou6 slide says it was met in Units 3 and 5, alongside ni1 dou6 here and go2 dou6 there"
+    },
+    {
+      "id": "u11-v132",
+      "zh": "打",
+      "zh_source": "supplied",
+      "zh_confidence": "high",
+      "jp": "daa2",
+      "en": "To wear (something tied on, like a necktie or headscarf)",
+      "section": "Grammar",
+      "pos": "verb",
+      "notes": "The least common of the three verbs for to wear (zeok3 clothing, daai3 accessories). Also to hit (Unit 9)"
+    },
+    {
+      "id": "u11-v133",
+      "zh": "你以为啦！",
+      "zh_source": "supplied",
+      "zh_confidence": "medium",
+      "jp": "nei5 ji5 wai4 laa1!",
+      "en": "You reckon! That's what you think! Think again, pal!",
+      "section": "Grammar",
+      "pos": "phrase",
+      "notes": "Very colloquial (Insight)"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u11-d1",
+      "title": "Dialogue 1",
+      "setting": "Miss Wong shops for a new hat and finally thinks she has found the very thing, but…",
+      "lines": [
+        {
+          "id": "u11-d1-l01",
+          "speaker": "Miss Wong",
+          "zh": "呢顶帽嘅设计唔错，颜色又好，可惜太贵勒！",
+          "jp": "ni1 deng2 mou2 ge3 cit3 gai3 m4 co3, ngaan4 sik1 jau6 hou2, ho2 sik1 taai3 gwai3 laak3!",
+          "en": "This hat's style is not bad, color is nice, but it's too expensive!"
+        },
+        {
+          "id": "u11-d1-l02",
+          "speaker": "Assistant",
+          "zh": "小姐，试下呢顶喇，係最新运到架。",
+          "jp": "siu2 ze2, si3 haa5 ni1 deng2 laa1, hai6 zeoi3 san1 wan6 dou3 gaa3",
+          "en": "Miss, try this one, it's newly arrived"
+        },
+        {
+          "id": "u11-d1-l03",
+          "speaker": "Miss Wong",
+          "zh": "我唔中意佢嘅质地，我觉得太硬勒，戴起黎好唔舒服。",
+          "jp": "ngo5 m4 zung1 ji3 keoi5 ge3 zat1 dei2, ngo5 gok3 dak1 taai3 ngaang6 laak3, daai3 hei2 lai4 hou2 m4 syu1 fuk6",
+          "en": "I don't like its texture, I feel it's too hard, it feels uncomfortable wearing it"
+        },
+        {
+          "id": "u11-d1-l04",
+          "speaker": "Assistant",
+          "zh": "小姐，再试吓呢两顶啦。佢地都唔错架。",
+          "jp": "siu2 ze2, zoi3 si3 haa3 ni1 loeng5 deng2 laa1. keoi5 dei6 dou1 m4 co3 gaa3",
+          "en": "Miss, try these two. They are also not bad"
+        },
+        {
+          "id": "u11-d1-l05",
+          "speaker": "Miss Wong",
+          "zh": "係，佢地都唔错，但係呢两顶帽都係旧年嘅款式，你地仲有冇啲新款嘅呀？......咦！呢顶唔错啵，又新款又大方。等我试吓！",
+          "jp": "hai6, keoi5 dei6 dou1 m4 co3, daan6 hai6 ni1 loeng5 deng2 mou2 dou1 hai6 gau6 nin2 ge3 fun2 sik1, nei5 dei6 zung6 jau5 mou5 di1 san1 fun2 ge3 aa3? ......ji2! ni1 deng2 m4 co3 bo3, jau6 san1 fun2 jau6 daai6 fong1. dang2 ngo5 si3 haa5!",
+          "en": "Right, they are both not bad, but these two hats are last year's style, do you have any new style? ……Oh! This one is not bad, both new style and of good taste. Let me try it!"
+        },
+        {
+          "id": "u11-d1-l06",
+          "speaker": "Assistant",
+          "zh": "真係好靓！",
+          "jp": "zan1 hai6 hou2 leng3!",
+          "en": "It's really pretty!"
+        },
+        {
+          "id": "u11-d1-l07",
+          "speaker": "Miss Wong",
+          "zh": "你都话靓吖！唔知要几多钱呢？",
+          "jp": "nei5 dou1 waa6 leng3 aa4! m4 zi1 jiu3 gei2 do1 cin2 ne1?",
+          "en": "You said it's pretty too! Don't know how much it costs"
+        },
+        {
+          "id": "u11-d1-l08",
+          "speaker": "Assistant",
+          "zh": "九百五十蚊。",
+          "jp": "gau2 baak3 ng5 sap6 man1",
+          "en": "$950"
+        },
+        {
+          "id": "u11-d1-l09",
+          "speaker": "Miss Wong",
+          "zh": "佢都冇价钱牌，你点知呀？",
+          "jp": "keoi5 dou1 mou5 gaa3 cin4 paai2, nei5 dim2 zi1 aa3?",
+          "en": "It doesn't have a price tag, how do you know?"
+        },
+        {
+          "id": "u11-d1-l10",
+          "speaker": "Assistant",
+          "zh": "小姐，你戴住嘅帽正係我嘅！",
+          "jp": "siu2 ze2, nei5 daai3 zyu6 ge3 mou2 zing3 hai6 ngo5 ge3!",
+          "en": "Miss, the hat you are wearing just happens to be mine!"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "u11-d2",
+      "title": "Dialogue 2",
+      "setting": "Mrs Wong explains to her husband why she talked so much at a party",
+      "lines": [
+        {
+          "id": "u11-d2-l01",
+          "speaker": "Mr. Wong",
+          "zh": "太太，今晚我地参加嘅时装展览酒会你一定觉得好开心嘞。",
+          "jp": "taai3 taai2, gam1 maan5 ngo5 dei6 caam1 gaa1 ge3 si4 zong1 zin2 laam5 zau2 wui2 nei5 jat1 ding6 gok3 dak1 hou2 hoi1 sam1 laak3",
+          "en": "Wife, tonight we participated in the fashion show reception, you must feel very happy"
+        },
+        {
+          "id": "u11-d2-l02",
+          "speaker": "Mrs. Wong",
+          "zh": "唔係啵！啱啱相反，我觉得好唔开心。",
+          "jp": "m4 hai6 bo1! ngaam1 ngaam1 soeng1 faan2, ngo5 gok3 dak1 hou2 m4 hoi1 sam1",
+          "en": "No really! On the contrary, I'm very unhappy"
+        },
+        {
+          "id": "u11-d2-l03",
+          "speaker": "Mr. Wong",
+          "zh": "唔係吖：我睇见你坐喺梳化椅度，唔停咁同张太太，何太太，王小姐佢地倾计。你仲大声赞王小姐件衫裙好靓，又赞张太太件外套嘅款式好新。",
+          "jp": "m4 hai6 aa1: ngo5 tai2 gin3 nei5 co5 hai2 so1 faa3 ji2 dou6, m4 ting4 gam2 tung4 zoeng1 taai3 taai2, ho4 taai3 taai2, wong4 siu2 ze2 keoi5 dei6 king1 gai2. nei5 zung6 daai6 seng1 zaan3 wong4 siu2 ze2 gin6 saam1 kwan4 hou2 leng3, jau6 zaan3 zoeng1 taai3 taai3 gin6 ngoi6 tou3 ge3 fun2 sik1 hou2 san1",
+          "en": "No, I saw you sitting on the sofa, chatting with Mrs. Cheung, Mrs. Ho, and Miss Wong unstoppably. You even loudly praised Miss Wong's dress is pretty, and praised Mrs. Cheung's jacket's style is new"
+        },
+        {
+          "id": "u11-d2-l04",
+          "speaker": "Mrs. Wong",
+          "zh": "我係被迫要唔停咁大声倾计啫，实在我唔想架。",
+          "jp": "ngo5 hai6 bei6 bik1 jiu3 m4 ting4 gam2 daai6 seng1 king1 gai2 ze1, sat6 zoi6 ngo5 m4 soeng2 gaa3",
+          "en": "I was only forced to chat loudly, I really didn't want to"
+        },
+        {
+          "id": "u11-d2-l05",
+          "speaker": "Mr. Wong",
+          "zh": "点解呢？",
+          "jp": "dim2 gaai2 ne1?",
+          "en": "Why?"
+        },
+        {
+          "id": "u11-d2-l06",
+          "speaker": "Mrs. Wong",
+          "zh": "因为我着嗰套衫裙嘅颜色同花样，同啲梳化椅嘅布料一样。我坐喺梳化椅度，如果唔讲嘢，有人经过以为有一张空椅，想坐落黎添。",
+          "jp": "jan1 wai4 ngo5 zeok6 go2 tou3 saam1 kwan4 ge3 ngaan4 sik1 tung4 faa1 joeng2, tung4 di1 so1 faa3 ji2 ge3 bou3 liu2 jat1 joeng6. ngo5 co5 hai2 so1 faa3 ji2 dou6, jyu4 gwo2 m4 gong2 je5, jau5 jan4 ging1 gwo3 ji5 wai4 jau5 jat1 zoeng1 hung1 ji2, soeng2 co5 lok6 lai4 tim1",
+          "en": "Because the dress I was wearing has the same color and style as the fabric of the sofa. I was sitting on the sofa, if I didn't talk, someone passed by and thought that was an empty chair and wanted to sit down"
+        }
+      ],
+      "questions": [
+        "1. Have you understood? What does the cartoon caption mean? Kam4 jat6 ngo5 ji2 wai4 ni1 zoeng1 ji2 hou2 syu1 fuk6, daan6 hai6 ji4 gaa1…!",
+        "2. Strike out the wrong alternatives in brackets: a. Wong4 sin1 saang1 tung4 Wong4 taai3 taai2 caam1 gaa1 ge3 hai6 (zou6 saang1 ji3/din6 jing2/si4 zong1) zau2 wui2.",
+        "2. Strike out the wrong alternatives in brackets: b. Wong4 taai2 waa6, keoi5 (m4 hoi1 sam1/hou2 hoi1 sam1).",
+        "2. Strike out the wrong alternatives in brackets: c. Wong4 taai2 zaan3 Zoeng1 taai2 (san1 tai2 hou2 hou2/hou2 sik1 zyu2 sung3/hou2 sik1 jau4 seoi2/gin3 ngoi6 tou3 hou2 leng3).",
+        "2. Strike out the wrong alternatives in brackets: d. Wong4 taai3 taai2 tou3 saam1 kwan4 ge3 ngaan4 sik1, faa1 joeng2 tung4 (so1 faa2 ji2/laap6 saap6 tung2/din6 nyun5 lou4) jat1 joeng6."
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "u11-g01",
+      "title": "…hei2 lai4 When it comes to it",
+      "summary": "-hei2 lai4 is a verb ending meaning once you start … or when it comes to …, depending on context.",
+      "body": "-hei2 lai4 is a verb ending which will mean once you start … or when it comes to … depending on context. Here are two examples which should give you the feel of its use:",
+      "examples": [
+        {
+          "id": "u11-g01-e01",
+          "jp": "gong2 hei2 lai4, ngo5 dou1 sik1 ho4 sin1 saang1",
+          "zh": "",
+          "en": "Now you come to mention it, I know Mr Ho as well",
+          "lit": ""
+        },
+        {
+          "id": "u11-g01-e02",
+          "jp": "jung6 hei2 lai4, nei5 jau6 gok3 dak1 hou2 syu1 fuk6",
+          "zh": "",
+          "en": "When you start using it, you will find it very comfortable",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "verb endings",
+        "hei2 lai4"
+      ]
+    },
+    {
+      "id": "u11-g02",
+      "title": "Higher numbers",
+      "summary": "Cantonese counts sap6 (10), baak3 (100), cin1 (1,000), then maan6 (10,000) and goes on in units of 10,000: 100,000 is sap6 maan6 and 1,000,000 is jat1 baak3 maan6. A gap in the columns is shown by a single ling4 (zero).",
+      "body": "Up to now you have been able to count as far as 99 only. One hundred is jat1 baak3, 200 is ji6 baak3, 999 is gau2 baak3 gau2 sap6 gau2 and 1,000 is jat1 cin1; 2,000 is ji6 cin1, 9,999 is gau2 cin1 gau2 baak3 gau2 sap6 gau2…\nThere is a difference from English. The Chinese have a special word for 10,000, which is maan6, so 10,000 is jat1 maan6, 20,000 is ji6 maan6, 90,000 is gau2 maan6, 100,000 is sap6 maan6 and 1,000,000 is jat1 baak3 maan6. In short, Cantonese goes up to 10,000 and then starts counting in units of 10,000, while English goes up to 1,000 and starts counting in units of 1,000 until it gets to units of a million. Here it is in table form: 1 jat1; 10 sap6; 100 jat1 baak3; 1,000 jat1 cin1; 10,000 jat1 maan6; 100,000 sap6 maan6; 1,000,000 jat1 baak3 maan6\nSome overseas Chinese (notably those in Singapore and Britain) seem to be slipping into Western ways, so that you might hear them saying sap6 cin1 instead of jat1 maan6 for 10,000.\nThe natural progression in Cantonese, then, is from sap6 to baak3 to cin1 to maan6. If one or more of these categories is missed out, as for instance with the number 103 where there is no number in the sap6 column, Cantonese indicates this by throwing in the word ling4 zero. So 103 is jat1 baak3 ling4 saam1. If more than one category is missed out it is still only necessary to put in one ling4, so 10,003 is jat1 maan6 ling4 saam1",
+      "examples": [
+        {
+          "id": "u11-g02-e01",
+          "jp": "jat1",
+          "zh": "",
+          "en": "1",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e02",
+          "jp": "sap6",
+          "zh": "",
+          "en": "10",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e03",
+          "jp": "jat1 baak3",
+          "zh": "",
+          "en": "100",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e04",
+          "jp": "ji6 baak3",
+          "zh": "",
+          "en": "200",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e05",
+          "jp": "gau2 baak3 gau2 sap6 gau2",
+          "zh": "",
+          "en": "999",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e06",
+          "jp": "jat1 cin1",
+          "zh": "",
+          "en": "1,000",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e07",
+          "jp": "ji6 cin1",
+          "zh": "",
+          "en": "2,000",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e08",
+          "jp": "gau2 cin1 gau2 baak3 gau2 sap6 gau2",
+          "zh": "",
+          "en": "9,999",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e09",
+          "jp": "jat1 maan6",
+          "zh": "",
+          "en": "10,000",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e10",
+          "jp": "ji6 maan6",
+          "zh": "",
+          "en": "20,000",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e11",
+          "jp": "gau2 maan6",
+          "zh": "",
+          "en": "90,000",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e12",
+          "jp": "sap6 maan6",
+          "zh": "",
+          "en": "100,000",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e13",
+          "jp": "jat1 baak3 maan6",
+          "zh": "",
+          "en": "1,000,000",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e14",
+          "jp": "sap6 cin1",
+          "zh": "",
+          "en": "10,000 (overseas usage, e.g. Singapore and Britain, instead of jat1 maan6)",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e15",
+          "jp": "jat1 baak3 ling4 saam1",
+          "zh": "",
+          "en": "103",
+          "lit": ""
+        },
+        {
+          "id": "u11-g02-e16",
+          "jp": "jat1 maan6 ling4 saam1",
+          "zh": "",
+          "en": "10,003",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "numbers",
+        "baak3",
+        "cin1",
+        "maan6",
+        "ling4"
+      ]
+    },
+    {
+      "id": "u11-g03",
+      "title": "The verb endings gan2 and zyu6 compared",
+      "summary": "-gan2 shows that an activity is still going on; -zyu6 shows that the activity has come to a halt, leaving a steady ongoing state.",
+      "body": "In Unit 4 -gan2 was introduced as a verb ending which showed continuing action. At first sight zyu6 does not seem so different, but they are not interchangeable.\n-gan2 tells us that activity is still going on, but -zyu6 says that the activity has come to a halt and that we are left with a steady ongoing state. The following examples should make it clear:",
+      "examples": [
+        {
+          "id": "u11-g03-e01",
+          "jp": "Wong4 taai2 daai3 gan2 jat1 ding2 hou2 leng3 ge3 mou2",
+          "zh": "",
+          "en": "Mrs Wong is putting on a beautiful hat",
+          "lit": ""
+        },
+        {
+          "id": "u11-g03-e02",
+          "jp": "wong4 taai2 daai3 zyu6 jat1 ding2 hou2 leng3 ge3 mou2",
+          "zh": "",
+          "en": "Mrs Wong is wearing a beautiful hat",
+          "lit": ""
+        },
+        {
+          "id": "u11-g03-e03",
+          "jp": "ngo5 tai2 gan2 keoi5",
+          "zh": "",
+          "en": "I'm taking a glance at her",
+          "lit": ""
+        },
+        {
+          "id": "u11-g03-e04",
+          "jp": "ngo5 tai2 zyu6 keoi5",
+          "zh": "",
+          "en": "I'm keeping an eye on her",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "verb endings",
+        "aspect",
+        "gan2",
+        "zyu6"
+      ]
+    },
+    {
+      "id": "u11-g04",
+      "title": "Verbs and particles: directional particles",
+      "summary": "Cantonese verbs combine with a rich set of particles (verbal complements). Directional particles such as jap6, ceot1, hei2, dai1, faan1, gwo3, hoi1 and maai4 show the direction of the movement or action; the combinations are often predictable but can be figurative or idiomatic.",
+      "body": "Cantonese verb combines with a rich, versatile set of particles (also known as verbal complements) as in the following cases: tiu3 hei2 jump up, tiu3 gwo3 jump over, baai2 dai1 put down, baai2 faan1 put back.\nThe particles may indicate the state of an object as the result of an action, or different phases of an action (beginning, continuing or ending). According to the functions they serve, they can be divided into the following categories:\n1. Directional particles, indicating the direction of movement or action: jap6 in; ceot1 out; hei2 up; dai1 down; faan1 back; gwo3 over, past; hoi1 away; maai4 closer.\nThe meaning of the combinations is often predictable, as in the examples, but it can also be figurative or quite idiomatic as in the following cases (hei2 up, faan1 back, gwo3 over):",
+      "examples": [
+        {
+          "id": "u11-g04-e01",
+          "jp": "tiu3 hei2",
+          "zh": "",
+          "en": "Jump up",
+          "lit": ""
+        },
+        {
+          "id": "u11-g04-e02",
+          "jp": "tiu3 gwo3",
+          "zh": "",
+          "en": "Jump over",
+          "lit": ""
+        },
+        {
+          "id": "u11-g04-e03",
+          "jp": "baai2 dai1",
+          "zh": "",
+          "en": "Put down",
+          "lit": ""
+        },
+        {
+          "id": "u11-g04-e04",
+          "jp": "baai2 faan1",
+          "zh": "",
+          "en": "Put back",
+          "lit": ""
+        },
+        {
+          "id": "u11-g04-e05",
+          "jp": "maai5 jap6",
+          "zh": "",
+          "en": "Buy in, acquire",
+          "lit": "maai5 buy + jap6 in"
+        },
+        {
+          "id": "u11-g04-e06",
+          "jp": "gei3 ceot1",
+          "zh": "",
+          "en": "Send out",
+          "lit": "gei3 send + ceot1 out"
+        },
+        {
+          "id": "u11-g04-e07",
+          "jp": "gwaa3 hei2",
+          "zh": "",
+          "en": "Hang up (clothes, etc.)",
+          "lit": "gwaa3 hang + hei2 up"
+        },
+        {
+          "id": "u11-g04-e08",
+          "jp": "fong3 dai1",
+          "zh": "",
+          "en": "Put down",
+          "lit": "fong3 put + dai1 down"
+        },
+        {
+          "id": "u11-g04-e09",
+          "jp": "lo2 faan1",
+          "zh": "",
+          "en": "Bring back",
+          "lit": "lo2 bring + faan1 back"
+        },
+        {
+          "id": "u11-g04-e10",
+          "jp": "ging1 gwo3",
+          "zh": "",
+          "en": "Pass by",
+          "lit": "ging1 pass + gwo3 over, past"
+        },
+        {
+          "id": "u11-g04-e11",
+          "jp": "haang4 hoi1",
+          "zh": "",
+          "en": "Walk away, step out",
+          "lit": "haang4 walk + hoi1 away"
+        },
+        {
+          "id": "u11-g04-e12",
+          "jp": "haang4 maai4",
+          "zh": "",
+          "en": "Come closer",
+          "lit": "haang4 walk + maai4 closer"
+        },
+        {
+          "id": "u11-g04-e13",
+          "jp": "lou5 baan2 hou2 tai2 hei2 keoi5",
+          "zh": "",
+          "en": "The boss has a high opinion of him",
+          "lit": ""
+        },
+        {
+          "id": "u11-g04-e14",
+          "jp": "ngo5 zung6 mei6 zou6 hei2 gung1 fo3",
+          "zh": "",
+          "en": "I haven't finished my homework",
+          "lit": ""
+        },
+        {
+          "id": "u11-g04-e15",
+          "jp": "keoi5 ji4 gaa1 zou6 faan1 ging2 caat3",
+          "zh": "",
+          "en": "He's gone back to being a policeman",
+          "lit": ""
+        },
+        {
+          "id": "u11-g04-e16",
+          "jp": "ngo5 soeng2 maai5 faan1 di1 leng3 saam1",
+          "zh": "",
+          "en": "I want to buy myself some nice clothes",
+          "lit": ""
+        },
+        {
+          "id": "u11-g04-e17",
+          "jp": "nei5 zeoi3 hou2 se2 gwo3 pin1 man2",
+          "zh": "",
+          "en": "You'd better rewrite (write over) the essay",
+          "lit": ""
+        },
+        {
+          "id": "u11-g04-e18",
+          "jp": "ngo5 haa6 ci3 sin1 tung4 nei5 waan2 gwo3",
+          "zh": "",
+          "en": "I'll play with you again next time",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "verb endings",
+        "verbal complements",
+        "directional particles",
+        "jap6",
+        "ceot1",
+        "hei2",
+        "dai1",
+        "faan1",
+        "gwo3",
+        "hoi1",
+        "maai4"
+      ]
+    },
+    {
+      "id": "u11-g05",
+      "title": "Resultative particles",
+      "summary": "Resultative particles added to a verb describe the extent or consequences of the action, e.g. sik6 baau2 eat one's fill, gaan2 co3 choose wrongly, tai2 jyun4 finish reading.",
+      "body": "Resultative particles, describing the extent or consequences of an action: baau2 full up; co3 wrongly; dim6 conclusively; ding6 ready; dou2 accomplish; dou3 arrive; hou2 complete; zing6 remain; ming4 clear; sei2 to die; sing4 succeed; waai6 bad, broken; jyun4 to the end.",
+      "examples": [
+        {
+          "id": "u11-g05-e01",
+          "jp": "sik6 baau2",
+          "zh": "",
+          "en": "Eat one's full share",
+          "lit": "Eat + baau2 (full up)"
+        },
+        {
+          "id": "u11-g05-e02",
+          "jp": "gaan2 co3",
+          "zh": "",
+          "en": "Make the wrong choice",
+          "lit": "Choose + co3 (wrongly)"
+        },
+        {
+          "id": "u11-g05-e03",
+          "jp": "gaau2 dim6",
+          "zh": "",
+          "en": "Deal with",
+          "lit": "Manage + dim6 (conclusively)"
+        },
+        {
+          "id": "u11-g05-e04",
+          "jp": "lam2 ding6",
+          "zh": "",
+          "en": "Think in advance",
+          "lit": "Think + ding6 (ready)"
+        },
+        {
+          "id": "u11-g05-e05",
+          "jp": "sau1 dou2",
+          "zh": "",
+          "en": "Receive",
+          "lit": "Collect + dou2 (accomplish)"
+        },
+        {
+          "id": "u11-g05-e06",
+          "jp": "heoi3 dou3",
+          "zh": "",
+          "en": "Arrive",
+          "lit": "Go + dou3 (arrive)"
+        },
+        {
+          "id": "u11-g05-e07",
+          "jp": "zou6 hou2",
+          "zh": "",
+          "en": "Finish up (doing)",
+          "lit": "Do + hou2 (complete)"
+        },
+        {
+          "id": "u11-g05-e08",
+          "jp": "sik6 zing6",
+          "zh": "",
+          "en": "Leave behind (after eating)",
+          "lit": "Eat + zing6 (remain)"
+        },
+        {
+          "id": "u11-g05-e09",
+          "jp": "se2 ming4",
+          "zh": "",
+          "en": "Put in writing",
+          "lit": "Write + ming4 (clear)"
+        },
+        {
+          "id": "u11-g05-e10",
+          "jp": "mun6 sei2",
+          "zh": "",
+          "en": "(Be) bored to death",
+          "lit": "Bored + sei2 (to die)"
+        },
+        {
+          "id": "u11-g05-e11",
+          "jp": "zou6 sing4",
+          "zh": "",
+          "en": "Complete (a deal, etc.)",
+          "lit": "Do + sing4 (succeed)"
+        },
+        {
+          "id": "u11-g05-e12",
+          "jp": "gaau3 waai6",
+          "zh": "",
+          "en": "Lead astray",
+          "lit": "Teach + waai6 (bad, broken)"
+        },
+        {
+          "id": "u11-g05-e13",
+          "jp": "tai2 jyun4",
+          "zh": "",
+          "en": "Finish reading",
+          "lit": "Read + jyun4 (to the end)"
+        }
+      ],
+      "tags": [
+        "verb endings",
+        "verbal complements",
+        "resultative particles",
+        "baau2",
+        "co3",
+        "dim6",
+        "ding6",
+        "dou2",
+        "dou3",
+        "hou2",
+        "zing6",
+        "ming4",
+        "sei2",
+        "sing4",
+        "waai6",
+        "jyun4"
+      ]
+    },
+    {
+      "id": "u11-g06",
+      "title": "Verbs of perception",
+      "summary": "A verb of perception combines with the particle dou2 to show successful perception: teng1 listen → teng1 dou2 hear, tai2 look → tai2 dou2 see.",
+      "body": "An important subtype of verb+particle construction involves verbs of perception. In these combinations, a verb denoting some mode of perception combines with the particle dou2 to indicate successful perception of an object: teng1 listen; tai2 look, watch, read; gin3 see, meet; wan2 seek, look for; man4 smell; lam2 think (about); gam2 gok3 feeling.\nThe simple verbs on the left describe activities, the combination with dou2 indicate successful perception:",
+      "examples": [
+        {
+          "id": "u11-g06-e01",
+          "jp": "teng1 dou2",
+          "zh": "",
+          "en": "Hear",
+          "lit": "teng1 (listen) + dou2"
+        },
+        {
+          "id": "u11-g06-e02",
+          "jp": "tai2 dou2",
+          "zh": "",
+          "en": "See",
+          "lit": "tai2 (look, watch, read) + dou2"
+        },
+        {
+          "id": "u11-g06-e03",
+          "jp": "gin3 dou2",
+          "zh": "",
+          "en": "See, notice",
+          "lit": "gin3 (see, meet) + dou2"
+        },
+        {
+          "id": "u11-g06-e04",
+          "jp": "wan2 dou2",
+          "zh": "",
+          "en": "Find",
+          "lit": "wan2 (seek, look for) + dou2"
+        },
+        {
+          "id": "u11-g06-e05",
+          "jp": "man4 dou2",
+          "zh": "",
+          "en": "Smell (something)",
+          "lit": "man4 (smell) + dou2"
+        },
+        {
+          "id": "u11-g06-e06",
+          "jp": "lam2 dou2",
+          "zh": "",
+          "en": "Think of (a problem, solution, etc)",
+          "lit": "lam2 (think about) + dou2"
+        },
+        {
+          "id": "u11-g06-e07",
+          "jp": "gam2 gok3 dou2",
+          "zh": "",
+          "en": "Feel (something)",
+          "lit": "gam2 gok3 (feeling) + dou2"
+        },
+        {
+          "id": "u11-g06-e08",
+          "jp": "teng1",
+          "zh": "",
+          "en": "Listen to songs",
+          "lit": ""
+        },
+        {
+          "id": "u11-g06-e09",
+          "jp": "teng1 dou2 seng1",
+          "zh": "",
+          "en": "Hear a noise",
+          "lit": ""
+        },
+        {
+          "id": "u11-g06-e10",
+          "jp": "tai2",
+          "zh": "",
+          "en": "Watch the news",
+          "lit": ""
+        },
+        {
+          "id": "u11-g06-e11",
+          "jp": "tai2 dou2 bou3 gou3",
+          "zh": "",
+          "en": "See a report",
+          "lit": ""
+        },
+        {
+          "id": "u11-g06-e12",
+          "jp": "lam2",
+          "zh": "",
+          "en": "(Try to) think of a way",
+          "lit": ""
+        },
+        {
+          "id": "u11-g06-e13",
+          "jp": "lam2 dou2 go3 baan6 faat3",
+          "zh": "",
+          "en": "Think of a way",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "verb endings",
+        "verbal complements",
+        "perception",
+        "dou2"
+      ]
+    },
+    {
+      "id": "u11-g07",
+      "title": "Potential constructions",
+      "summary": "Verb-particle combinations can be split by m4 (inability) or dak1 (potential): tai2 m4 dou2 cannot see, tai2 dak1 dou2 can see. Many such pairs have idiomatic meanings.",
+      "body": "Verb-particle combinations can be separated by m4 and dak1 in constructions which express inability and potential respectively:\nSome examples:\nSuch combinations often have idiomatic meanings:",
+      "examples": [
+        {
+          "id": "u11-g07-e01",
+          "jp": "heoi3 m4 dou2",
+          "zh": "",
+          "en": "Cannot get there",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e02",
+          "jp": "heoi3 dak1 dou2",
+          "zh": "",
+          "en": "Can get there",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e03",
+          "jp": "tai2 m4 dou2",
+          "zh": "",
+          "en": "Cannot see",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e04",
+          "jp": "tai2 (dak1) dou2",
+          "zh": "",
+          "en": "Can see",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e05",
+          "jp": "teng1 m4 ceot1",
+          "zh": "",
+          "en": "Cannot tell",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e06",
+          "jp": "teng1 dak1 ceot1",
+          "zh": "",
+          "en": "Can tell (by listening)",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e07",
+          "jp": "teng1 m4 ming4",
+          "zh": "",
+          "en": "Cannot understand",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e08",
+          "jp": "teng1 dak1 ming4",
+          "zh": "",
+          "en": "Can understand (what one hears)",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e09",
+          "jp": "ngo5 dei6 tai2 m4 dou2 go3 din6 jing2 ming4 sing1",
+          "zh": "",
+          "en": "We could not see the film star",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e10",
+          "jp": "ngo5 teng1 dak1 ming4 nei5 ge3 gwong2 dung1 waa2",
+          "zh": "",
+          "en": "I can understand your Cantonese",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e11",
+          "jp": "ngo5 teng1 dak1 ceot1 nei5 hai6 mei5 gwok3 jan4",
+          "zh": "",
+          "en": "I can tell (by listening) that you're American",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e12",
+          "jp": "ngo5 lam2 m4 hei2 keoi5 go3 jing1 man4 meng2",
+          "zh": "",
+          "en": "I cannot think of his English name",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e13",
+          "jp": "seon3 m4 gwo3",
+          "zh": "",
+          "en": "Cannot trust",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e14",
+          "jp": "seon3 dak1 gwo3",
+          "zh": "",
+          "en": "Can trust",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e15",
+          "jp": "maai5 m4 hei2",
+          "zh": "",
+          "en": "Cannot afford",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e16",
+          "jp": "maai5 dak1 hei2",
+          "zh": "",
+          "en": "Can afford",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e17",
+          "jp": "ding2 m4 seon6",
+          "zh": "",
+          "en": "Cannot stand",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e18",
+          "jp": "ding2 dak1 seon6",
+          "zh": "",
+          "en": "Can stand",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e19",
+          "jp": "gon2 m4 cit3",
+          "zh": "",
+          "en": "Cannot make it (in time)",
+          "lit": ""
+        },
+        {
+          "id": "u11-g07-e20",
+          "jp": "gon2 dak1 cit3",
+          "zh": "",
+          "en": "Can make it (in time)",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "potential",
+        "verbal complements",
+        "m4",
+        "dak1"
+      ]
+    },
+    {
+      "id": "u11-g08",
+      "title": "Late in the day",
+      "summary": "maan5 means evening, late in the day; gam1 maan5 is this evening, and kam4/ting1/cin4/hau6 maan5 give the other evenings.",
+      "body": "maan5 means evening, late in the day (not late for an appointment). This evening or tonight is gam1 maan5 and from there you can build another little set of terms:",
+      "examples": [
+        {
+          "id": "u11-g08-e01",
+          "jp": "kam4 maan5",
+          "zh": "",
+          "en": "Yesterday evening, last night",
+          "lit": ""
+        },
+        {
+          "id": "u11-g08-e02",
+          "jp": "ting1 maan5",
+          "zh": "",
+          "en": "Tomorrow evening, tomorrow night",
+          "lit": ""
+        },
+        {
+          "id": "u11-g08-e03",
+          "jp": "cin4 maan5",
+          "zh": "",
+          "en": "The evening of the day before yesterday",
+          "lit": ""
+        },
+        {
+          "id": "u11-g08-e04",
+          "jp": "hau6 maan5",
+          "zh": "",
+          "en": "The evening of the day after tomorrow",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "time words",
+        "maan5"
+      ]
+    },
+    {
+      "id": "u11-g09",
+      "title": "Ngaam1 ngaam1 again",
+      "summary": "Besides a moment ago, ngaam1 ngaam1 also means exactly, precisely.",
+      "body": "In Unit 10 we met ngaam1 ngaam1 meaning a moment ago. It has a second meaning of exactly, precisely. In the dialogue Mrs Wong says ngaam1 ngaam1 soeng1 faan2 – it's exactly to the contrary – and you might note these other examples:",
+      "examples": [
+        {
+          "id": "u11-g09-e01",
+          "jp": "ngaam1 ngaam1 soeng1 faan2",
+          "zh": "啱啱相反",
+          "en": "It's exactly to the contrary",
+          "lit": ""
+        },
+        {
+          "id": "u11-g09-e02",
+          "jp": "ngaam1 ngaam1 jat1 go3 zung1 tau4",
+          "zh": "",
+          "en": "Exactly one hour",
+          "lit": ""
+        },
+        {
+          "id": "u11-g09-e03",
+          "jp": "ngaam1 ngaam1 hou2",
+          "zh": "",
+          "en": "Exactly right",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "adverbs",
+        "ngaam1 ngaam1"
+      ]
+    },
+    {
+      "id": "u11-g10",
+      "title": "Hai2 dou6 At the indicated place",
+      "summary": "hai2 dou6 (lit. at the place) loosely means here or there, the place we both know about; split round a noun (hai2 … dou6) it means vaguely in/on/at/near that thing.",
+      "body": "We met ni1 dou6 here, go2 dou6 there and bin1 dou6 where? in Units 3 and 5. Hai2 dou6 (lit: at the place) is used rather loosely to mean either here or there and really seems to mean at the place we both know about.\nHai2 dou6 can be split to surround a noun and then it indicates a rather vague relationship with the noun, like in/on/at/in the general vicinity of. In the dialogue Mr Wong says ngo5 tai2 gin3 nei5 co5 hai2 so1 faa3 ji2 dou6.\nBut if you were to ask someone where they had thoughtlessly left their keys, they might reply hai2 ce1 dou6 and you would not be sure whether the keys were in, on top of, under or just somewhere on the ground near the car. It can be quite useful to be able to be so vague, so hai2 dou6 is worth remembering.",
+      "examples": [
+        {
+          "id": "u11-g10-e01",
+          "jp": "nei5 hai2 dou6 zou6 mat1 je5 aa3?",
+          "zh": "",
+          "en": "What are you doing there? (to someone on the phone) / What are you doing here? (to someone who is in the same room as you)",
+          "lit": ""
+        },
+        {
+          "id": "u11-g10-e02",
+          "jp": "ngo5 tai2 gin3 nei5 co5 hai2 so1 faa3 ji2 dou6",
+          "zh": "我睇见你坐喺梳化椅度",
+          "en": "I saw you sitting there on the sofa (on seems the most likely place for Mrs Wong to be)",
+          "lit": ""
+        },
+        {
+          "id": "u11-g10-e03",
+          "jp": "hai2 ce1 dou6",
+          "zh": "",
+          "en": "At the car (in, on top of, under or just somewhere near the car)",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "location",
+        "hai2 dou6",
+        "dou6"
+      ]
+    },
+    {
+      "id": "u11-g11",
+      "title": "Three verbs for to wear",
+      "summary": "zeok3 is for clothing, daai3 for accessories, and daa2 for things tied on such as a necktie or headscarf.",
+      "body": "We have now met three verbs which can all be translated as to wear in English:\nZeok3 is to wear clothing, that is shirts, jackets, trousers, underclothes, shoes and socks\nDaai3 is to wear accessories, that is hats, spectacles, watches, rings, jewelry, gloves, etc.\nDaa2 is the least common and means to wear something which has to be tied on like a necktie or headscarf",
+      "examples": [
+        {
+          "id": "u11-g11-e01",
+          "jp": "zeok3",
+          "zh": "着",
+          "en": "To wear clothing (shirts, jackets, trousers, underclothes, shoes and socks)",
+          "lit": ""
+        },
+        {
+          "id": "u11-g11-e02",
+          "jp": "daai3",
+          "zh": "戴",
+          "en": "To wear accessories (hats, spectacles, watches, rings, jewelry, gloves, etc.)",
+          "lit": ""
+        },
+        {
+          "id": "u11-g11-e03",
+          "jp": "daa2",
+          "zh": "",
+          "en": "To wear something which has to be tied on (a necktie or headscarf)",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "verbs",
+        "to wear",
+        "zeok3",
+        "daai3",
+        "daa2"
+      ]
+    },
+    {
+      "id": "u11-g12",
+      "title": "ji5 wai4 To think wrongly",
+      "summary": "ji5 wai4 means to assume, to think, but is most often used when the speaker already knows the thought was wrong.",
+      "body": "ji5 wai4 means to assume or to think, to consider, but it is probably most often used when the speaker already knows that what he/she thought was actually wrong. In the dialogue Mrs Wong says that she was talking so much so that no one would fail to know she was there and think (wrongly) that there was a vacant chair. Here are some more examples:",
+      "examples": [
+        {
+          "id": "u11-g12-e01",
+          "jp": "ngo5 ji5 wai4 keoi5 hai6 jat6 bun2 jan4",
+          "zh": "",
+          "en": "I thought she was Japanese (but now I know that she is actually Korean)",
+          "lit": ""
+        },
+        {
+          "id": "u11-g12-e02",
+          "jp": "keoi5 ji5 wai4 gam1 jat6 hai6 lai5 baai3 jat6",
+          "zh": "",
+          "en": "He thought that today was Sunday (but of course it's actually Saturday)",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "verbs",
+        "ji5 wai4"
+      ]
+    },
+    {
+      "id": "u11-g13",
+      "title": "Verb ending -lok6 lai4",
+      "summary": "lok6 means to come/fall/go down; as a verb ending -lok6 lai4 shows the action happens in a downward direction.",
+      "body": "We met lok6 in lok6 siu2 baa1 to alight from the mini-bus and in lok6 syut3 to snow. The basic meaning of lok6 is to come down, to fall down, to go down.\nAs a verb ending -lok6 lai4 shows that the action of the verb is happening in a downward direction:",
+      "examples": [
+        {
+          "id": "u11-g13-e01",
+          "jp": "co5 lok6 lai4",
+          "zh": "坐落黎",
+          "en": "Come sitting down",
+          "lit": ""
+        },
+        {
+          "id": "u11-g13-e02",
+          "jp": "jau4 fei1 gei1 go2 dou6 tai2 lok6 lai4",
+          "zh": "",
+          "en": "Looking down from the aircraft",
+          "lit": ""
+        }
+      ],
+      "tags": [
+        "verb endings",
+        "lok6 lai4",
+        "direction"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u11-e1",
+      "title": "Questions 1: What does the cartoon caption mean?",
+      "source": "Unit 11 World of Fashion.pdf",
+      "instructions": "Have you understood? What does the cartoon caption mean? (Based on Dialogue 2. The cartoon shows a man leaping up from a flower-patterned armchair in which a woman in a matching flower-patterned dress is sitting; his speech bubble gives the caption in Yale romanisation.)",
+      "type": "translate",
+      "items": [
+        {
+          "id": "u11-e1-i01",
+          "prompt": "Kam4 jat6 ngo5 ji2 wai4 ni1 zoeng1 ji2 hou2 syu1 fuk6, daan6 hai6 ji4 gaa1…!",
+          "answer": "Yesterday I thought this chair was very comfortable, but now…!",
+          "answer_en": "Yesterday I thought this chair was very comfortable, but now…!",
+          "hint": "The slide prints ji2 wai4; the word is ji5 wai4 (to think wrongly), as the cartoon's Yale yíh-wàih confirms. The joke: he has sat down on Mrs Wong, whose dress matches the chair, so the 'comfortable chair' was her",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "id": "u11-e2",
+      "title": "Questions 2: Strike out the wrong alternatives",
+      "source": "Unit 11 World of Fashion.pdf",
+      "instructions": "Quickly decide which of the alternatives in brackets to strike out, so that you leave a correct statement (based on Dialogue 2).",
+      "type": "fill",
+      "items": [
+        {
+          "id": "u11-e2-i01",
+          "prompt": "a. Wong4 sin1 saang1 tung4 Wong4 taai3 taai2 caam1 gaa1 ge3 hai6 (zou6 saang1 ji3/din6 jing2/si4 zong1) zau2 wui2.",
+          "answer": "si4 zong1",
+          "answer_en": "Mr and Mrs Wong attended a fashion (show) reception",
+          "hint": "",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e2-i02",
+          "prompt": "b. Wong4 taai2 waa6, keoi5 (m4 hoi1 sam1/hou2 hoi1 sam1).",
+          "answer": "m4 hoi1 sam1",
+          "answer_en": "Mrs Wong says she is unhappy",
+          "hint": "",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e2-i03",
+          "prompt": "c. Wong4 taai2 zaan3 Zoeng1 taai2 (san1 tai2 hou2 hou2/hou2 sik1 zyu2 sung3/hou2 sik1 jau4 seoi2/gin3 ngoi6 tou3 hou2 leng3).",
+          "answer": "gin3 ngoi6 tou3 hou2 leng3",
+          "answer_en": "Mrs Wong praised Mrs Cheung's jacket as very pretty",
+          "hint": "In the dialogue she praises the style of Mrs Cheung's jacket as new (gin6 ngoi6 tou3 ge3 fun2 sik1 hou2 san1); the other options (health, cooking, swimming) are never mentioned. The slide writes gin3 here for the classifier gin6",
+          "confidence": "medium"
+        },
+        {
+          "id": "u11-e2-i04",
+          "prompt": "d. Wong4 taai3 taai2 tou3 saam1 kwan4 ge3 ngaan4 sik1, faa1 joeng2 tung4 (so1 faa2 ji2/laap6 saap6 tung2/din6 nyun5 lou4) jat1 joeng6.",
+          "answer": "so1 faa2 ji2",
+          "answer_en": "The colour and pattern of Mrs Wong's dress were the same as the sofa",
+          "hint": "Printed so1 faa2 ji2 on this slide; the vocab slide spells sofa so1 faa3 ji2",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "u11-e3",
+      "title": "Exercise 1",
+      "source": "Unit 11 World of Fashion.pdf",
+      "instructions": "Try your number skills by putting these figures into Cantonese. You probably know that one of the hardest things to do is to count naturally in a second language, so the more practice you do the better.",
+      "type": "translate",
+      "items": [
+        {
+          "id": "u11-e3-i01",
+          "prompt": "16 young ladies",
+          "answer": "sap6 luk6 go3 siu2 ze2",
+          "answer_en": "16 young ladies",
+          "hint": "go3 is the general classifier for people",
+          "confidence": "medium"
+        },
+        {
+          "id": "u11-e3-i02",
+          "prompt": "200 sheets of paper",
+          "answer": "ji6 baak3 zoeng1 zi2",
+          "answer_en": "200 sheets of paper",
+          "hint": "zoeng1 is the classifier for flat things such as paper (Set 2); zi2 (纸) paper is not on the unit's vocabulary slides. The slides teach 200 as ji6 baak3",
+          "confidence": "medium"
+        },
+        {
+          "id": "u11-e3-i03",
+          "prompt": "$5,600",
+          "answer": "ng5 cin1 luk6 baak3 man1",
+          "answer_en": "$5,600",
+          "hint": "man1 dollar (Unit 5)",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e3-i04",
+          "prompt": "1,000,000 Chinese people",
+          "answer": "jat1 baak3 maan6 go3 zung1 gwok3 jan4",
+          "answer_en": "1,000,000 Chinese people",
+          "hint": "1,000,000 = jat1 baak3 maan6 (a hundred ten-thousands)",
+          "confidence": "medium"
+        },
+        {
+          "id": "u11-e3-i05",
+          "prompt": "12,750",
+          "answer": "jat1 maan6 ji6 cin1 cat1 baak3 ng5 sap6",
+          "answer_en": "12,750",
+          "hint": "",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e3-i06",
+          "prompt": "8,034",
+          "answer": "baat3 cin1 ling4 saam1 sap6 sei3",
+          "answer_en": "8,034",
+          "hint": "The empty baak3 column is shown by ling4",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e3-i07",
+          "prompt": "11 hours",
+          "answer": "sap6 jat1 go3 zung1 tau4",
+          "answer_en": "11 hours",
+          "hint": "zung1 tau4 hour takes the classifier go3",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e3-i08",
+          "prompt": "2 lobsters",
+          "answer": "loeng5 zek3 lung4 haa1",
+          "answer_en": "2 lobsters",
+          "hint": "loeng5 (not ji6) before a classifier; zek3 is the classifier for animals; lung4 haa1 lobster (Unit 4)",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "id": "u11-e4",
+      "title": "Exercise 2",
+      "source": "Unit 11 World of Fashion.pdf",
+      "instructions": "Give the opposite of the words on the left",
+      "type": "fill",
+      "items": [
+        {
+          "id": "u11-e4-i01",
+          "prompt": "san1 fun2 → _____ fun2",
+          "answer": "gau6 fun2",
+          "answer_en": "Old style (opposite of new style)",
+          "hint": "gau6 old, as in gau6 nin2 last year",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e4-i02",
+          "prompt": "taai3 gwai3 → taai3 _____",
+          "answer": "taai3 peng4",
+          "answer_en": "Too cheap (opposite of too expensive)",
+          "hint": "",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e4-i03",
+          "prompt": "maai5 nguk1 → _____ nguk1",
+          "answer": "maai6 nguk1",
+          "answer_en": "To sell a house (opposite of to buy a house)",
+          "hint": "Note the tone: maai5 buy, maai6 sell",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e4-i04",
+          "prompt": "zi1 hau6 → zi1 ______",
+          "answer": "zi1 cin4",
+          "answer_en": "Before (opposite of after)",
+          "hint": "",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e4-i05",
+          "prompt": "laang5",
+          "answer": "jit6",
+          "answer_en": "Hot (opposite of cold)",
+          "hint": "",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e4-i06",
+          "prompt": "dung1 bak1",
+          "answer": "sai1 naam4",
+          "answer_en": "Southwest (opposite of northeast)",
+          "hint": "",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "u11-e5",
+      "title": "Exercise 3",
+      "source": "Unit 11 World of Fashion.pdf",
+      "instructions": "Here's a brain-teaser for you. Miss Ho's cryptic answer to my question does contain enough information to reveal all the facts, but you will have to work hard to find them out! The question: haa6 go3 sing1 kei4 Ho4 sin1 saang1, Ho4 taai3 taai2, Ho4 siu2 ze2 dou1 wui5 fong3 jat1 jat6 gaa3. ho2 sik1 keoi5 dei6 m4 hai6 jat1 cai4 fong3: jat1 go3 fong3 lai5 baai3 jat1, jat1 go3 fong3 lai5 baai3 ji6, jat1 go3 fong3 lai5 baai3 saam1. keoi5 dei6 fong3 gaa3 soeng2 zou6 mat1 je5 ne1? jat1 go3 soeng2 heoi3 tai2 hei3, jat1 go3 soeng2 heoi3 paa4 saan1, jat1 go3 soeng2 heoi3 zau2 lau4 sik6 lung4 haa1. ngo5 man6 ho4 siu2 ze2 bin1 go3 soeng2 hai2 bin1 jat1 jat6 heoi3 bin1 dou6 aa3? keoi5 waa6: Miss Ho's answer: baa4 baa1 soeng2 heoi3 paa4 saan1, ngo5 lai5 baai3 ji6 fong3 gaa3. jau5 jan4 soeng2 lai5 baai3 jat1 heoi3 sik6 lung4 haa1. naa4! nei5 ho2 m4 ho2 ji5 waa6 ngo5 zi1 ni1 saam1 go3 jan4 leoi5 bin6 bin1 go3 soeng2 heoi3 tai2 hei3? bin1 go3 soeng2 heoi3 sik6 lung4 haa1? sing1 kei4 saam1 fong3 gaa3 hai6 bin1 go3 aa3?",
+      "type": "reply",
+      "items": [
+        {
+          "id": "u11-e5-i01",
+          "prompt": "bin1 go3 soeng2 heoi3 tai2 hei3?",
+          "answer": "Ho4 siu2 ze2 soeng2 heoi3 tai2 hei3",
+          "answer_en": "Miss Ho wants to go to see a film (on Tuesday)",
+          "hint": "Father wants to climb hills, so the lobster-eater (Monday) is Mrs Ho or Miss Ho; Miss Ho's day off is Tuesday, so the lobster-eater is Mrs Ho on Monday, leaving the film for Miss Ho",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e5-i02",
+          "prompt": "bin1 go3 soeng2 heoi3 sik6 lung4 haa1?",
+          "answer": "Ho4 taai3 taai2 soeng2 heoi3 sik6 lung4 haa1",
+          "answer_en": "Mrs Ho wants to go and eat lobster (on Monday)",
+          "hint": "",
+          "confidence": "high"
+        },
+        {
+          "id": "u11-e5-i03",
+          "prompt": "sing1 kei4 saam1 fong3 gaa3 hai6 bin1 go3 aa3?",
+          "answer": "sing1 kei4 saam1 fong3 gaa3 hai6 Ho4 sin1 saang1",
+          "answer_en": "Mr Ho (Miss Ho's father) has Wednesday off, and goes hill climbing",
+          "hint": "",
+          "confidence": "high"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "u11-n1",
+      "title": "Insight: Round numbers",
+      "body": "Chinese loves round numbers. May you have a hundred sons and a thousand grandsons was a very common good wish to someone at New Year or on other happy occasions (百子千孙, baak3 zi2 cin1 syun1).\nThe Old Hundred Surnames (baak3 gaa1 sing3) is a regular way of talking of The Chinese People.\nThousand Mile Eyes (cin1 lei5 ngaan5) was the name of a protective god who acted as lookout for trouble.\nThe Ten Thousand Mile Long Wall (maan6 lei5 coeng4 sing4) is what is known in English as the Great Wall of China. None of these numbers is meant to be taken literally: they all mean something like lots of."
+    },
+    {
+      "id": "u11-n2",
+      "title": "Insight: hai2 dou6 (Here!)",
+      "body": "When a teacher takes the register, schoolchildren reply hai2 dou6, just as they would say Here in the same situation in Britain.\nAnd the answer to the question Can you see that book you are looking for? might well be hai2 dou6 It's here. I've found it."
+    },
+    {
+      "id": "u11-n3",
+      "title": "Insight: nei5 ji5 wai4 laa1!",
+      "body": "You might like to learn a very colloquial expression: nei5 ji5 wai4 laa1! which corresponds to the English You reckon! That's what you think! Think again, pal!"
+    }
+  ]
+}
