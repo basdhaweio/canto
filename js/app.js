@@ -379,6 +379,7 @@
       h('p', { class: 'small muted', text: `Canto ${APP_VERSION} · content v${idx.version || '?'} · ${D.units().length} units, ${D.allVocab().length} words. New units appear after the course PDFs are transcribed and pushed (see docs/INGEST.md in the repo).` }),
       h('div', { class: 'btngroup mt' },
         h('button', { class: 'btn', text: 'Refresh content', onClick: async () => { if (navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage('clear-cache'); const keys = await caches.keys(); await Promise.all(keys.map((k) => caches.delete(k))); location.reload(); } }),
+        window.CantoAndroid && typeof window.CantoAndroid.checkUpdate === 'function' ? h('button', { class: 'btn', text: `Check for app update (build ${window.CantoAndroid.appBuild()})`, onClick: () => window.CantoAndroid.checkUpdate() }) : null,
         Canto.installPrompt ? h('button', { class: 'btn primary', text: 'Install app', onClick: async () => { Canto.installPrompt.prompt(); } }) : null),
       h('div', { class: 'divider' }),
       h('h3', { text: 'Coming later' }),
