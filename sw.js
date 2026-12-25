@@ -1,5 +1,5 @@
 /* Canto service worker: app shell cached, content JSON network-first. */
-const VERSION = 'canto-v36';
+const VERSION = 'canto-v37';
 const SHELL = [
   './', './index.html', './manifest.json', './css/app.css',
   './js/ui.js', './js/data.js', './js/progress.js', './js/game.js', './js/journey.js', './js/native.js', './js/plan.js', './js/unit.js', './js/flashcards.js', './js/quiz.js',
@@ -32,9 +32,8 @@ self.addEventListener('fetch', (e) => {
   if (url.pathname.includes('/data/')) {
     // Content: network first so new units show up, cache as fallback for offline.
     e.respondWith(
-      fetch(req).then((res) => {
-        const copy = res.clone();
-        caches.open(VERSION).then((c) => c.put(req, copy));
+      fetch(req, { cache: 'no-cache' }).then((res) => {
+        if (res && res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
         return res;
       }).catch(() => caches.match(req))
     );
@@ -45,7 +44,9 @@ self.addEventListener('fetch', (e) => {
   e.respondWith(
     caches.match(req).then((cached) => {
       const network = fetch(req, { cache: 'no-cache' }).then((res) => {
-        if (res && res.ok) caches.open(VERSION).then((c) => c.put(req, res.clone()));
+        // Copy the response before it is handed to the page: once the page has read it, it can no longer be copied,
+        // the save fails without a word, and the saved file never catches up with the site.
+        if (res && res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
         return res;
       }).catch(() => cached);
       return cached || network;
