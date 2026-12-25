@@ -133,7 +133,7 @@
     const extra = Math.max(0, +query.more || 0);
     const due = shuffle(P.todayDue(cards, { extra }));
     // New cards wait until the backlog is gone, so it shrinks instead of growing.
-    const news = allDue.length ? [] : orderNew(fresh).slice(0, P.settings().newPerDay);
+    const news = allDue.length || Canto.plan.off() ? [] : orderNew(fresh).slice(0, P.settings().newPerDay);   // a planned day off: no new cards
     if (!due.length && !news.length) return h('div', { class: 'empty' }, allDue.length ? `Today's reviews are done. ${allDue.length} more are waiting for the next few days. ` : 'Nothing due right now. ',
       allDue.length ? h('a', { href: '#/review?more=10', text: 'Do 10 more' }) : h('a', { href: '#/study', text: 'Start a custom session' }), '.');
     const queue = due.length ? due : news;
@@ -248,7 +248,8 @@
           h('div', { class: 'stat' }, h('b', { style: { color: 'var(--sky)' }, text: String(e) }), h('span', { text: 'easy' }))),
         h('div', { class: 'btngroup mt', style: { justifyContent: 'center' } },
           h('a', { class: 'btn primary', href: '#/study', text: 'Another session' }),
-          h('a', { class: 'btn', href: '#/', text: 'Home' }))));
+          h('a', { class: 'btn', href: '#/', text: 'Home' }),
+          Canto.plan.forgeRow())));
       counter.textContent = `${s.total} / ${s.total}`; bar.firstChild.style.width = '100%';
       Canto.session = null;
       const gained = Canto.game.compute().total - (s.xp0 || 0);

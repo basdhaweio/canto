@@ -10,14 +10,16 @@ A personal study app for the Cantonese tutoring course (Dr. Candise Lin). Everyt
 
 - **Flashcards** with spaced repetition (SM-2). Scope by unit, section, or card type (word→meaning, meaning→word, grammar examples, dialogue lines). Modes: daily review (due + new), due only, new only, cram. Daily review is capped (30 a day by default, in Settings): a backlog is spread over the next days, most at-risk cards first, and new cards resume once it is cleared.
 - **Quiz** where the app grades you: multiple choice or typed Jyutping, particles as fill-the-gap in course sentences. Right = Good, near miss (tones off) or 'I guessed' = Hard, wrong = Again; time taken is ignored; misses are counted per word and listed as Trouble words.
-- **Journey** (gamified like Forge): XP and levels with Cantonese titles, a streak with freezes, daily and weekly quests, an epic quest per unit, six stats, 34 achievements, an activity heatmap and celebrations. Rules in [docs/GAME.md](docs/GAME.md).
+- **Journey** (gamified like Forge): XP and levels with Cantonese titles, a streak with freezes, a five-card day (answer 5 cards from any source and the day is done), weekly quests, an epic quest per unit, six stats, 34 achievements, an activity heatmap and celebrations. Rules in [docs/GAME.md](docs/GAME.md).
 - **Dialogues** with read / run-through (English hidden) / role-play (your lines hidden) modes. Tap any word for its meaning and a quick quiz that feeds the schedule.
 - **Grammar** notes per unit with every example from the slides; hide a column to test yourself, or drill the examples as cards.
 - **Exercises** unit by unit, with answers where they follow from the slides (confidence marked), self-marking, saved answers.
 - **Dictionary** across every unit (characters, Jyutping with or without tones, English), starred words.
-- **Sessions** — the syllabus, homework episode questions with saved answers, "next session" prep on the home screen.
+- **Sessions** — the syllabus, homework episode questions with saved answers, "next session" prep on the home screen with the class time shown in the phone's time zone.
 - **Home-screen widget** (KWGT on Android): flip cards, next card, and a Grade button that opens the card in the app. Setup in [docs/WIDGET.md](docs/WIDGET.md). Long-press the app icon for Review / Particles / Numbers / Dictionary shortcuts.
 - Works offline once loaded (service worker); progress lives in the browser, with export/import to move between devices.
+
+**Plan, reminders, word of the day** (docs/PLAN.md): a private plan file can set how many cards finish a day, the lesson time and its meeting link, and days off from new cards, and shows what it would change before anything is applied. The Android app can send a daily nudge while closed, and has a second home-screen widget with a word of the day.
 
 ## Layout
 

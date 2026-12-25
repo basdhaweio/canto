@@ -15,6 +15,12 @@ Canto.game = (() => {
     [25, 'Chatterbox', '吹水佬'], [30, 'Storyteller', '讲古佬'], [40, 'Scholar', '学者'], [50, 'Master', '师傅'], [65, 'Legend', '传奇'], [80, 'Mythic', '神级'],
   ];
   const DEFAULT_GOALS = { reviews: 20, learn: 10, quiz: 15 };
+  // The five-card day. From FIVE_FROM a day has one quest (5 cards from any source), counts toward the streak at five,
+  // and the week asks for three study days. Everything is derived from history, so every rule that changed is gated on
+  // the date: days before FIVE_FROM (and weeks that ended before it) are scored exactly as they always were.
+  const FIVE_FROM = '2026-12-25', FIVE = 5;
+  const OLD = { activeAt: 10, weekDays: 5 }, NEW = { activeAt: FIVE, weekDays: 3 };
+  const rulesFor = (date) => (date >= FIVE_FROM ? NEW : OLD);
 
   function titleFor(L) { let t = TITLES[0]; for (const x of TITLES) if (L >= x[0]) t = x; return { en: t[1], zh: t[2] }; }
   function levelInfo(xp) {
@@ -27,16 +33,42 @@ Canto.game = (() => {
     return { level: L, pct: (points - cur) / (next - cur) };
   }
   function goals() { return Object.assign({}, DEFAULT_GOALS, (P().settings().goals || {})); }
+  // Optional extra daily quests (the four from before the five-card day). Off by default. Each day remembers whether
+  // they were on (activity[date].x), so switching them off later never takes back what a past day earned.
+  const extrasOn = () => !!P().settings().extraQuests;
+  function setExtras(on) {
+    P().setSetting('extraQuests', !!on);
+    const a = (P().load().activity || {})[today()];
+    if (a) { if (on) a.x = 1; else delete a.x; }
+    P().save();
+  }
+  // Cards answered in a day's log entry: every grade (flashcards, quick quiz, widget, a quiz answer that reschedules
+  // its card) plus practice-quiz answers. Entries written before the counter existed fall back to grades + quiz answers.
+  const logged = (a) => Object.values(a.g || {}).reduce((x, y) => x + y, 0) + ((a.q && (a.q.r + a.q.w + a.q.c)) || 0);
+  const cardsIn = (a) => (a.n !== undefined ? a.n : logged(a));
+  function countCard(d, date) {
+    d.n++;
+    if (date === today()) { if (extrasOn()) d.x = 1; else delete d.x; }
+  }
+  // Today's five done? (Cheap: read by the top bar on every render.)
+  // The floor — how many cards finish a day — is five unless a plan set another number. A change is dated
+  // (settings.floors: [{from, n}], oldest first), so a day keeps the floor it was studied under.
+  function floorAt(date) { let n = FIVE; for (const f of P().settings().floors || []) if (f && f.from <= date && f.n > 0) n = f.n; return n; }
+  function setFloor(n) { const t = today(); P().setSetting('floors', (P().settings().floors || []).filter((f) => f && f.from < t).concat([{ from: t, n }])); }
+  function dayDone() { const a = (P().load().activity || {})[today()]; return !!a && cardsIn(a) >= floorAt(today()); }
   function weekStart(d) { const dt = new Date(d + 'T00:00:00'); const wd = (dt.getDay() + 6) % 7; return addDays(d, -wd); } // Monday
 
   // ---------- Hooks (called by progress/quiz/dialogue) ----------
   function day(date) {
     const p = P().load();
     p.activity = p.activity || {};
-    return p.activity[date] || (p.activity[date] = { g: {}, learned: 0, q: { r: 0, w: 0, c: 0 }, tone: 0, clear: false });
+    const d = p.activity[date] || (p.activity[date] = { g: {}, learned: 0, q: { r: 0, w: 0, c: 0 }, tone: 0, clear: false, n: 0 });
+    if (d.n === undefined) d.n = logged(d);   // an entry from before the counter: start from what it already logged
+    return d;
   }
   function onGrade(key, wasNew, date) {
     const t = today(), d = day(date || t), kind = key.split(':')[1] || 'f';
+    countCard(d, date || t);
     d.g[kind] = (d.g[kind] || 0) + 1;
     if (wasNew) d.learned++;
     if (!d.clear && (date || t) === t) {
@@ -44,8 +76,10 @@ Canto.game = (() => {
       if (C.due === 0) d.clear = true;
     }
   }
-  function onQuizAnswer(result, typedExact) {
+  // ungraded: a practice-quiz answer, which no grade follows (a graded one is counted by onGrade).
+  function onQuizAnswer(result, typedExact, ungraded) {
     const d = day(today());
+    if (ungraded) countCard(d, today());
     d.q[result === 'right' ? 'r' : result === 'close' ? 'c' : 'w']++;
     if (typedExact) d.tone++;
   }
@@ -69,7 +103,7 @@ Canto.game = (() => {
     const p = P().load(), t = today(), G = goals();
     const act = p.activity || {};
     const days = {};
-    const dayRec = (d) => days[d] || (days[d] = { date: d, graded: 0, learned: 0, qr: 0, qw: 0, qc: 0, tone: 0, ex: 0, exRight: 0, dlg: 0, lesson: 0, clear: false, xp: 0 });
+    const dayRec = (d) => days[d] || (days[d] = { date: d, graded: 0, learned: 0, qr: 0, qw: 0, qc: 0, tone: 0, ex: 0, exRight: 0, dlg: 0, lesson: 0, clear: false, n: null, extras: false, xp: 0 });
 
     let legacyGraded = 0;
     for (const [d, n] of Object.entries(p.reviews || {})) {
@@ -83,6 +117,8 @@ Canto.game = (() => {
       r.learned += a.learned || 0; loggedLearned += a.learned || 0;
       r.qr += (a.q && a.q.r) || 0; r.qw += (a.q && a.q.w) || 0; r.qc += (a.q && a.q.c) || 0;
       r.tone += a.tone || 0; r.clear = !!a.clear;
+      if (a.n !== undefined) r.n = a.n;
+      r.extras = !!a.x;
     }
     let exDone = 0, exRight = 0;
     for (const x of Object.values(p.exercises || {})) {
@@ -114,7 +150,11 @@ Canto.game = (() => {
     const noNewLeft = due0.fresh === 0;
     function dailyQuests(r, isToday) {
       const quiz = r.qr + r.qw + r.qc;
-      const list = [
+      const floor = floorAt(r.date);
+      const five = { id: 'five', icon: '🖐️', label: `${floor} cards`, value: r.cards, goal: floor };
+      const extras = r.date < FIVE_FROM || (isToday ? extrasOn() : r.extras);
+      const list = !extras ? [five] : [
+        ...(r.date < FIVE_FROM ? [] : [five]),
         { id: 'reviews', icon: '📇', label: `Review ${G.reviews} cards`, value: r.graded, goal: G.reviews },
         { id: 'learn', icon: '🌱', label: `Learn ${G.learn} new words`, value: r.learned, goal: G.learn, auto: isToday && noNewLeft },
         { id: 'quiz', icon: '✅', label: `Answer ${G.quiz} quiz questions`, value: quiz, goal: G.quiz },
@@ -125,6 +165,7 @@ Canto.game = (() => {
     }
     let questXP = 0, perfectDays = 0;
     for (const r of Object.values(days)) {
+      r.cards = r.n !== null ? r.n : r.graded + r.qr + r.qw + r.qc;
       r.xp = r.graded * XP.grade + r.learned * XP.learn + r.qr * XP.quizRight + r.qc * XP.quizClose + r.qw * XP.quizWrong
         + r.tone * XP.tone + r.ex * XP.exercise + r.dlg * XP.dialogue + r.lesson * XP.lesson;
       r.quests = dailyQuests(r, r.date === t);
@@ -132,10 +173,10 @@ Canto.game = (() => {
       r.xp += met * XP.daily; questXP += met * XP.daily;
       r.perfect = met === r.quests.length;
       if (r.perfect) { r.xp += XP.perfectDay; questXP += XP.perfectDay; perfectDays++; }
-      r.active = r.graded + r.qr + r.qw + r.qc >= 10 || r.ex >= 3 || r.dlg >= 1 || r.lesson >= 1;
+      r.active = (r.date < FIVE_FROM ? r.graded + r.qr + r.qw + r.qc : r.cards) >= (r.date < FIVE_FROM ? OLD.activeAt : floorAt(r.date)) || r.ex >= 3 || r.dlg >= 1 || r.lesson >= 1;
     }
     const todayRec = dayRec(t);
-    if (!todayRec.quests) { todayRec.quests = dailyQuests(todayRec, true); todayRec.xp = 0; todayRec.perfect = false; todayRec.active = false; }
+    if (!todayRec.quests) { todayRec.cards = 0; todayRec.quests = dailyQuests(todayRec, true); todayRec.xp = 0; todayRec.perfect = false; todayRec.active = false; }
 
     // Streak with freezes (Forge rules)
     const activeDates = Object.keys(days).filter((d) => days[d].active && d <= t).sort();
@@ -164,8 +205,9 @@ Canto.game = (() => {
       const dates = Array.from({ length: 7 }, (_, i) => addDays(ws, i));
       const sum = (f) => dates.reduce((a, d) => a + (days[d] ? f(days[d]) : 0), 0);
       const qAns = sum((r) => r.qr + r.qw + r.qc), qRight = sum((r) => r.qr);
+      const needDays = rulesFor(dates[6]).weekDays;   // the week that contains FIVE_FROM already gets the new target
       const list = [
-        { id: 'days', icon: '📅', label: 'Study 5 days', value: dates.filter((d) => days[d] && days[d].active).length, goal: 5 },
+        { id: 'days', icon: '📅', label: `Study ${needDays} days`, value: dates.filter((d) => days[d] && days[d].active).length, goal: needDays },
         { id: 'quiz', icon: '🎯', label: 'Answer 60 quiz questions, 80% right', value: qAns >= 60 && qRight / qAns >= 0.8 ? 60 : Math.min(59, qAns), goal: 60, note: qAns ? `${Math.round((qRight / qAns) * 100)}% right` : '' },
         { id: 'dialogue', icon: '💬', label: 'Practise 2 dialogues', value: sum((r) => r.dlg), goal: 2 },
         { id: 'exercise', icon: '✍️', label: 'Do 10 exercise items', value: sum((r) => r.ex), goal: 10 },
@@ -358,7 +400,7 @@ Canto.game = (() => {
     }
     const r = C.today;
     for (const q of r.quests) if (q.met && !seen.q[t + ':' + q.id]) { seen.q[t + ':' + q.id] = 1; dirty = true; Canto.ui.toast(`${q.icon} Daily quest: ${q.label}  +${XP.daily} XP`, 2600); }
-    if (r.perfect && !seen.days[t]) { seen.days[t] = 1; dirty = true; celebrate({ icon: '☀️', eyebrow: 'Today', title: 'Perfect day', sub: 'Every daily quest done.', xp: XP.perfectDay }); }
+    if (r.perfect && !seen.days[t]) { seen.days[t] = 1; dirty = true; celebrate({ icon: '☀️', eyebrow: 'Today', title: r.quests.length > 1 ? 'Perfect day' : 'Done for today', sub: r.quests.length > 1 ? 'Every daily quest done.' : `${floorAt(t)} cards. Anything more is a bonus.`, xp: XP.perfectDay }); }
     const W = C.thisWeek;
     if (W) {
       for (const q of W.list) if (q.met && !seen.q[W.ws + ':w:' + q.id]) { seen.q[W.ws + ':w:' + q.id] = 1; dirty = true; Canto.ui.toast(`${q.icon} Weekly quest: ${q.label}  +${XP.weekly} XP`, 2800); }
@@ -390,5 +432,5 @@ Canto.game = (() => {
     return g;
   }
 
-  return { XP, TITLES, compute, afterChange, chrome, celebrate, confetti, heatmap, levelInfo, titleFor, goals, weekStart, onGrade, onQuizAnswer, onQuizRun, onDialoguePractised, DEFAULT_GOALS };
+  return { XP, TITLES, compute, afterChange, chrome, celebrate, confetti, heatmap, levelInfo, titleFor, goals, weekStart, onGrade, onQuizAnswer, onQuizRun, onDialoguePractised, DEFAULT_GOALS, FIVE_FROM, FIVE, dayDone, extrasOn, setExtras, floorAt, setFloor, cardsIn };
 })();

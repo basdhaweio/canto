@@ -34,6 +34,8 @@
         case 'sessions': el = Canto.views.sessions(); break;
         case 'journey': el = Canto.views.journey(); break;
         case 'settings': el = Canto.views.settings(); break;
+        // the word-of-the-day widget opens here: Home with that word's sheet on top
+        case 'word': el = Canto.views.home(); nav = 'home'; setTimeout(() => { const v = D.byId.vocab[seg[1]]; if (v) Canto.views.wordSheet([v]); }, 60); break;
         default: el = h('div', { class: 'empty', text: 'Page not found.' });
       }
     } catch (e) {
@@ -48,13 +50,14 @@
     Canto.updateDuePill();
     Canto.game.afterChange();
     Canto.native.push();
+    Canto.plan.remind.push();
   }
 
   Canto.updateDuePill = () => {
     const pillEl = document.getElementById('due-pill');
     const cards = P.buildCards({ unitIds: null, kinds: P.settings().cardKinds });
     const { due } = P.dueCount(cards);
-    pillEl.hidden = !due;
+    pillEl.hidden = !due || Canto.game.dayDone();   // once today's five are in, more cards are an offer, not a badge
     pillEl.textContent = due + ' due';
     pillEl.onclick = () => (location.hash = '#/review');
     pillEl.style.cursor = 'pointer';
@@ -67,21 +70,28 @@
     const streak = P.streak();
     const todayN = P.reviewedToday();
     const GC = Canto.game.compute();
+    const done = Canto.game.dayDone();   // today's five are in: from here nothing on this page reads as still to do
     const wrap = h('div');
     const hour = new Date().getHours();
     const greet = hour < 12 ? '早晨' : hour < 18 ? '午安' : '晚上好';
     const hero = h('div', { class: 'hero' },
       h('div', { class: 'eyebrow', text: greet + ' · ' + new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' }) }),
-      h('h1', { text: c.due ? `${c.due} cards today` : c.later ? 'Done for today' : todayN ? 'All caught up' : 'Nothing due yet' }),
-      h('div', { class: 'muted', text: c.due ? (c.later ? `Today's share of your reviews. The other ${c.later} wait for the next few days.` : 'Daily review keeps the schedule honest.')
+      h('h1', { text: done ? 'Done for today' : c.due ? `${c.due} cards today` : c.later ? 'Done for today' : todayN ? 'All caught up' : 'Nothing due yet' }),
+      h('div', { class: 'muted', text: done ? (c.due ? `${c.due} more card${c.due === 1 ? '' : 's'} available if you want ${c.due === 1 ? 'it' : 'them'}.` : c.later ? `${c.later} more are spread over the next few days.` : c.fresh ? 'New cards are there whenever you want them.' : 'Nothing else is waiting.')
+        : c.due ? (c.later ? `Today's share of your reviews. The other ${c.later} wait for the next few days.` : 'Daily review keeps the schedule honest.')
         : c.later ? `${c.later} more are spread over the next few days. New cards resume once they're cleared.`
         : c.fresh ? `${c.fresh} new cards waiting whenever you want them.` : 'Add card types in Settings to study more.' }),
       h('div', { class: 'btngroup mt' },
-        c.due ? h('a', { class: 'btn primary', href: '#/review', text: `Review ${c.due}` }) : c.later ? h('a', { class: 'btn', href: '#/review?more=10', text: 'Do 10 more' })
-          : c.fresh ? h('a', { class: 'btn primary', href: '#/review', text: `Learn ${Math.min(c.fresh, P.settings().newPerDay)} new` }) : null,
+        done ? (c.due || c.fresh ? h('a', { class: 'btn', href: '#/review', text: 'More cards' }) : c.later ? h('a', { class: 'btn', href: '#/review?more=10', text: 'More cards' }) : null)
+          : c.due ? h('a', { class: 'btn primary', href: '#/review', text: `Review ${c.due}` }) : c.later ? h('a', { class: 'btn', href: '#/review?more=10', text: 'Do 10 more' })
+          : c.fresh && !Canto.plan.off() ? h('a', { class: 'btn primary', href: '#/review', text: `Learn ${Math.min(c.fresh, P.settings().newPerDay)} new` }) : null,
         h('a', { class: 'btn', href: '#/study', text: 'Custom session' })),
       h('div', { class: 'mt' }, Canto.views.levelStrip(GC)));
     wrap.append(hero);
+    const planCard = Canto.plan.card();          // a plan update that's waiting
+    if (planCard) wrap.append(planCard);
+    const wotd = Canto.plan.wordCard();
+    if (wotd) wrap.append(wotd);
     // In the Android app with nothing studied yet: offer to bring progress over from the browser version.
     if (Canto.native.on() && !Object.keys(P.load().cards).length && !P.load().movedPrompt) {
       const fileIn = h('input', { type: 'file', accept: '.json,application/json', hidden: true });
@@ -98,12 +108,13 @@
       const cur = P.load().sessions.current || 1;
       const s = syl.sessions.find((x) => x.n === cur) || syl.sessions[0];
       const u = s.unit ? D.unit(s.unit) : null;
-      const when = nextSessionDate(syl);
+      const when = nextSessionDate(), link = Canto.lesson().link;
       wrap.append(h('div', { class: 'card mt' },
-        h('div', { class: 'row between' }, h('div', null, h('div', { class: 'eyebrow', text: `Next session · #${s.n} · ${when.label}` }), h('h2', { text: s.title })), h('a', { class: 'btn sm', href: '#/sessions', text: 'All sessions' })),
+        h('div', { class: 'row between' }, h('div', null, h('div', { class: 'eyebrow', text: when.paused ? `Lessons paused · next up #${s.n}` : `Next session · #${s.n} · ${when.label}` }), h('h2', { text: s.title })), h('a', { class: 'btn sm', href: '#/sessions', text: 'All sessions' })),
         h('div', { class: 'muted small', text: (s.topics || []).join(' · ') + (s.episode ? ` · watch episode ${s.episode}` : '') }),
         when.overdue ? h('div', { class: 'small', style: { color: 'var(--amber)', marginTop: '4px' } }, 'That date has passed — mark it done in ', h('a', { href: '#/sessions', text: 'Sessions' }), ' to move on.') : null,
         h('div', { class: 'btngroup mt' },
+          link && !when.paused ? h('a', { class: 'btn', href: link, target: '_blank', rel: 'noopener', text: 'Join' }) : null,
           u ? h('a', { class: 'btn', href: '#/unit/' + u.id, text: `Open Unit ${u.number}` }) : null,
           u ? h('a', { class: 'btn', href: `#/study?unit=${u.id}&mode=mixed&go=1`, text: 'Prep flashcards' }) : null,
           s.questions && s.questions.length ? h('a', { class: 'btn ghost', href: '#/sessions', text: `Episode ${s.episode} questions` }) : null)));
@@ -127,28 +138,74 @@
       const uc = P.dueCount(P.buildCards({ unitIds: [u.id], kinds: P.settings().cardKinds }));
       prog.append(h('a', { class: 'unitrow', href: '#/unit/' + u.id, style: { color: 'inherit' } },
         h('div', { class: 'n', text: String(u.number) }),
-        h('div', { class: 't' }, h('div', { text: u.title }), h('div', { class: 'small muted', text: `${st.seen}/${st.total} words seen · ${st.mature} mature` + (uc.due ? ` · ${uc.due} due` : '') })),
+        h('div', { class: 't' }, h('div', { text: u.title }), h('div', { class: 'small muted', text: `${st.seen}/${st.total} words seen · ${st.mature} mature` + (uc.due && !done ? ` · ${uc.due} due` : '') })),
         h('div', { class: 'progress' }, h('i', { class: st.total && st.mature === st.total ? 'green' : '', style: { width: (st.total ? (st.seen / st.total) * 100 : 0) + '%' } }))));
     }
     wrap.append(prog);
     return wrap;
   };
 
-  // Next session date: the date set in Sessions if any, otherwise the next occurrence of the syllabus weekday.
-  function nextSessionDate(syl) {
-    const today = Canto.ui.today();
-    let date = P.load().sessions.nextDate || '';
-    if (!date) {
-      const d = new Date(today + 'T00:00:00');
-      const wd = syl.weekday ?? 1;
-      let add = (wd - d.getDay() + 7) % 7;
-      if (add === 0 && new Date().getHours() >= 20) add = 7;
-      date = Canto.ui.addDays(today, add);
-    }
-    const days = Math.round((new Date(date + 'T00:00:00') - new Date(today + 'T00:00:00')) / 86400000);
-    const pretty = new Date(date + 'T00:00:00').toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+  // ---------- Lesson time ----------
+  // The class is fixed in its own time zone (data/syllabus.json); the phone shows it in the phone's. A private plan kept
+  // only on this device (localStorage 'canto.plan', at .applied.lesson) may move the day, time or zone, pause lessons, or
+  // carry the meeting link, which is never part of the public data. No plan is the normal case.
+  Canto.lesson = () => {
+    const syl = D.state.syllabus || {};
+    let L = null;
+    try { L = ((JSON.parse(localStorage.getItem('canto.plan') || 'null') || {}).applied || {}).lesson; } catch (e) { L = null; }
+    if (!L || typeof L !== 'object') L = {};
+    const okWd = (n) => Number.isInteger(n) && n >= 0 && n <= 6;
+    const okTime = (s) => typeof s === 'string' && /^([01]?\d|2[0-3]):[0-5]\d$/.test(s);
+    const okTz = (z) => { if (typeof z !== 'string' || !z) return false; try { new Intl.DateTimeFormat('en-US', { timeZone: z }); return true; } catch (e) { return false; } };
+    return {
+      weekday: okWd(L.weekday) ? L.weekday : okWd(syl.weekday) ? syl.weekday : 4,
+      time: okTime(L.time) ? L.time : okTime(syl.time_local) ? syl.time_local : '18:00',
+      tz: okTz(L.tz) ? L.tz : okTz(syl.timezone) ? syl.timezone : 'America/New_York',
+      link: typeof L.link === 'string' && /^https:\/\//i.test(L.link) ? L.link : '',
+      paused: L.paused === true,
+    };
+  };
+  // Clock reading of an instant in a zone, and the instant of a clock reading in a zone. The offset comes from Intl for
+  // that very instant and is checked a second time, so a guess that lands across a clock change still comes out right.
+  function zoneParts(date, tz) {
+    const o = {};
+    for (const p of new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(date)) if (p.type !== 'literal') o[p.type] = +p.value;
+    return o;
+  }
+  const zoneOffset = (ms, tz) => { const p = zoneParts(new Date(ms), tz); return Date.UTC(p.year, p.month - 1, p.day, p.hour % 24, p.minute, p.second) - Math.floor(ms / 1000) * 1000; };
+  function zonedInstant(ymd, hm, tz) {
+    const [y, m, d] = ymd.split('-').map(Number), [hh, mm] = hm.split(':').map(Number);
+    const wall = Date.UTC(y, m - 1, d, hh, mm);
+    return new Date(wall - zoneOffset(wall - zoneOffset(wall, tz), tz));
+  }
+  // The first class on or after a calendar date in the class's zone.
+  function lessonOnOrAfter(ymd, L) {
+    const date = Canto.ui.addDays(ymd, (L.weekday - new Date(ymd + 'T00:00:00').getDay() + 7) % 7);
+    return { date, at: zonedInstant(date, L.time, L.tz) };
+  }
+  function upcomingLesson(now, graceMin, L) {
+    const p = zoneParts(now, L.tz), pad = (n) => String(n).padStart(2, '0');
+    const x = lessonOnOrAfter(`${p.year}-${pad(p.month)}-${pad(p.day)}`, L);
+    return x.at.getTime() + graceMin * 60000 > now.getTime() ? x : lessonOnOrAfter(Canto.ui.addDays(x.date, 1), L);
+  }
+  // The next class as an instant, or null while lessons are paused. graceMin keeps a class that started that recently.
+  Canto.nextLesson = (now, graceMin = 0) => {
+    const L = Canto.lesson();
+    return L.paused ? null : upcomingLesson(now === undefined ? new Date() : new Date(now), graceMin, L).at;
+  };
+
+  // Next session: the date set in Sessions if there is one, otherwise the next class. A date picked by hand is kept as it
+  // is; one carried forward by "Mark done" (or saved before the class day moved) lands on the class weekday on or after
+  // it. `date` is the class's own calendar date; the label is in the phone's time zone.
+  function nextSessionDate() {
+    const L = Canto.lesson(), S = P.load().sessions, today = Canto.ui.today();
+    const stored = /^\d{4}-\d\d-\d\d$/.test(S.nextDate || '') ? S.nextDate : '';
+    const x = !stored ? upcomingLesson(new Date(), 60, L) : S.nextDatePicked ? { date: stored, at: zonedInstant(stored, L.time, L.tz) } : lessonOnOrAfter(stored, L);
+    const local = x.at.getFullYear() + '-' + String(x.at.getMonth() + 1).padStart(2, '0') + '-' + String(x.at.getDate()).padStart(2, '0');
+    const days = Math.round((new Date(local + 'T00:00:00') - new Date(today + 'T00:00:00')) / 86400000);
     const rel = days < 0 ? `${-days} day${days === -1 ? '' : 's'} ago` : days === 0 ? 'today' : days === 1 ? 'tomorrow' : `in ${days} days`;
-    return { date, days, overdue: days < 0, label: `${pretty} · ${rel}` + (syl.time_local ? ` · ${syl.time_local.replace(/^(\d\d):(\d\d)$/, (m, hh, mm) => ((+hh % 12) || 12) + (mm !== '00' ? ':' + mm : '') + (+hh >= 12 ? 'pm' : 'am'))}` : '') };
+    const label = L.paused ? 'Lessons paused' : `${x.at.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' })} · ${x.at.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })} · ${rel}`;
+    return { date: x.date, at: x.at, days, overdue: !L.paused && days < 0, paused: L.paused, label };
   }
   Canto.nextSessionDate = nextSessionDate;
 
@@ -198,17 +255,19 @@
     const wrap = h('div');
     if (!syl) return h('div', { class: 'empty', text: 'No syllabus loaded.' });
     const cur = () => P.load().sessions.current || 1;
+    const L = Canto.lesson(), usual = Canto.nextLesson();
     wrap.append(h('div', { class: 'pagehead' }, h('h1', { text: 'Sessions' }),
-      h('div', { class: 'sub' }, `${syl.tutor} · usually ${syl.schedule} · `, h('a', { href: syl.meeting_link, target: '_blank', rel: 'noopener', text: 'Meeting link' })),
+      h('div', { class: 'sub' }, [syl.tutor, usual ? `usually ${usual.toLocaleDateString(undefined, { weekday: 'long' })}s at ${usual.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })}` : 'lessons paused'].filter(Boolean).join(' · '),
+        L.link && !L.paused ? [' · ', h('a', { href: L.link, target: '_blank', rel: 'noopener', text: 'Join' })] : null),
       h('div', { class: 'small muted mt', text: `Homework series: ${syl.series.title} (${syl.series.year}, ${syl.series.episodes} episodes) — ${syl.series.where}. ${syl.series.notes}` })));
     // Next-session picker: which session, and on what date (the syllabus weekday is only a default).
     const nextBox = h('div', { class: 'card mb' });
     function renderNext() {
       nextBox.innerHTML = '';
       const s = syl.sessions.find((x) => x.n === cur()) || syl.sessions[0];
-      const when = nextSessionDate(syl);
+      const when = nextSessionDate();
       const dateIn = h('input', { type: 'date', value: when.date, style: { width: 'auto' } });
-      dateIn.addEventListener('change', () => { P.load().sessions.nextDate = dateIn.value; P.save(); renderNext(); });
+      dateIn.addEventListener('change', () => { const S = P.load().sessions; S.nextDate = dateIn.value; if (dateIn.value) S.nextDatePicked = true; else delete S.nextDatePicked; P.save(); renderNext(); });
       nextBox.append(
         h('div', { class: 'eyebrow', text: 'Next session' }),
         h('div', { class: 'row between' },
@@ -219,8 +278,8 @@
     function setNext(n, dateStr) {
       const p = P.load();
       p.sessions.current = n;
-      for (const s of syl.sessions) if (s.n < n) p.sessions.completed[s.n] = true;
-      if (dateStr !== undefined) p.sessions.nextDate = dateStr;
+      for (const s of syl.sessions) if (s.n < n && !p.sessions.completed[s.n]) p.sessions.completed[s.n] = true;   // never over a recorded date
+      if (dateStr !== undefined) { p.sessions.nextDate = dateStr; delete p.sessions.nextDatePicked; }
       P.save();
     }
     wrap.append(nextBox);
@@ -241,7 +300,7 @@
               const p = P.load();
               if (done) { delete p.sessions.completed[s.n]; P.save(); render(); return; }
               p.sessions.completed[s.n] = Canto.ui.today();
-              if (isCur) { const when = nextSessionDate(syl); setNext(s.n + 1, Canto.ui.addDays(when.date, 7)); }
+              if (isCur) { const when = nextSessionDate(); setNext(s.n + 1, Canto.ui.addDays(when.date, 7)); }
               else if (s.n >= p.sessions.current) setNext(s.n + 1, undefined);
               P.save(); render();
             } }),
@@ -278,6 +337,10 @@
     newPerDay.addEventListener('change', () => P.setSetting('newPerDay', Math.max(1, +newPerDay.value || 1)));
     const perDay = h('input', { type: 'number', min: 5, max: 500, value: st.reviewsPerDay });
     perDay.addEventListener('change', () => { P.setSetting('reviewsPerDay', Math.max(5, +perDay.value || 30)); Canto.updateDuePill(); });
+    const goalsBox = goalsField();
+    goalsBox.hidden = !Canto.game.extrasOn();
+    const extras = h('input', { type: 'checkbox', checked: Canto.game.extrasOn() });
+    extras.addEventListener('change', () => { Canto.game.setExtras(extras.checked); goalsBox.hidden = !extras.checked; Canto.game.chrome(); });
     const jpFront = h('input', { type: 'checkbox', checked: st.showJpOnFront });
     jpFront.addEventListener('change', () => P.setSetting('showJpOnFront', jpFront.checked));
     const kinds = h('div', { class: 'chips' });
@@ -288,9 +351,12 @@
       h('label', { class: 'field' }, h('span', { text: 'Theme' }), themeSel),
       h('label', { class: 'field' }, h('span', { text: 'Reviews per day (daily review; extra due cards wait for the next days)' }), perDay),
       h('label', { class: 'field' }, h('span', { text: 'New cards per day (daily review)' }), newPerDay),
-      goalsField(),
+      h('label', { class: 'toggle mb' }, extras, ` Extra daily quests. Off: ${Canto.game.floorAt(Canto.ui.today())} cards finish the day.`),
+      goalsBox,
       h('label', { class: 'toggle mb' }, jpFront, ' Show Jyutping on the front of character cards'),
       h('div', { class: 'field' }, h('span', { class: 'small muted', text: 'Card types counted in daily review and the due badge' }), kinds)));
+
+    wrap.append(Canto.plan.settingsCard(), Canto.plan.remindCard());
 
     // Data
     const fileIn = h('input', { type: 'file', accept: '.json,application/json', hidden: true });
@@ -317,17 +383,16 @@
       h('div', { class: 'divider' }),
       h('h3', { text: 'Coming later' }),
       h('ul', { class: 'gbody small muted' },
-        h('li', { text: 'Phone notifications for daily reviews and session prep.' }),
         h('li', { text: 'AI: fresh example sentences for any grammar point, explanations for any word in context, and automatic PDF ingestion.' }),
         h('li', { text: 'Cross-device sync without manual export.' }))));
     return wrap;
   };
 
-  // Daily quest targets (Journey).
+  // Targets for the optional extra daily quests.
   function goalsField() {
     const g = Canto.game.goals();
     const inp = (k) => { const i = h('input', { type: 'number', min: 1, max: 500, value: g[k], style: { width: '80px' } }); i.addEventListener('change', () => { const cur = Object.assign({}, P.settings().goals || {}); cur[k] = Math.max(1, +i.value || Canto.game.DEFAULT_GOALS[k]); P.setSetting('goals', cur); Canto.game.chrome(); }); return i; };
-    return h('div', { class: 'field' }, h('span', { class: 'small muted', text: 'Daily quests (Journey)' }),
+    return h('div', { class: 'field' }, h('span', { class: 'small muted', text: 'Extra daily quest targets' }),
       h('div', { class: 'row' }, h('span', { class: 'small', text: 'Review' }), inp('reviews'), h('span', { class: 'small', text: 'cards · learn' }), inp('learn'), h('span', { class: 'small', text: 'new · answer' }), inp('quiz'), h('span', { class: 'small', text: 'quiz questions' })));
   }
 
@@ -363,6 +428,7 @@
     Canto.native.pull();   // grades made on the Android widget while the app was closed
     window.addEventListener('hashchange', render);
     render();
+    Canto.plan.start();    // reminders and the word of the day to the Android app; a plan waiting in the gist
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
       const hadController = !!navigator.serviceWorker.controller;
       navigator.serviceWorker.register('./sw.js').then((reg) => reg.update().catch(() => {})).catch((e) => console.warn('sw', e));

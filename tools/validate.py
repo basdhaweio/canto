@@ -117,7 +117,19 @@ def main():
         except json.JSONDecodeError as e:
             err(f"{p}: invalid JSON: {e}")
     with open(os.path.join(ROOT, idx["syllabus"]), encoding="utf-8") as f:
-        json.load(f)
+        syl = json.load(f)
+    # The class day and time are public; anything private (meeting link, payment terms) stays on the device.
+    if syl.get("weekday") not in range(7):
+        err("syllabus: 'weekday' must be 0 (Sunday) to 6 (Saturday)")
+    if not re.match(r"^([01]\d|2[0-3]):[0-5]\d$", str(syl.get("time_local", ""))):
+        err("syllabus: 'time_local' must be HH:MM")
+    if not syl.get("timezone"):
+        err("syllabus: 'timezone' missing (IANA name, e.g. America/New_York)")
+    for k in ("meeting_link", "policy", "schedule"):
+        if k in syl:
+            err(f"syllabus: '{k}' does not belong in the public file")
+    if re.search(r"https?://(meet\.google|[\w.-]*zoom\.us|teams\.)", json.dumps(syl)):
+        err("syllabus: contains a meeting link")
     for w in warnings:
         print("WARN ", w)
     for e in errors:

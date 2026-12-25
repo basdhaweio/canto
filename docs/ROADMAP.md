@@ -6,7 +6,7 @@ Core (flashcards, dialogues, grammar, exercises, dictionary, sessions, offline P
 
 Preferred: **ntfy** (free; install the app, subscribe to a private topic).
 
-- A GitHub Actions workflow on a cron sends a morning "review time" ping and a Sunday "session tomorrow: Unit N" ping (syllabus-driven).
+- A GitHub Actions workflow on a cron sends a morning "review time" ping and a day-before "session tomorrow: Unit N" ping (syllabus-driven).
 - Because progress lives in the browser, the server can't know the due count. Two options: (a) keep the ping generic; (b) once sync (phase 3) exists, the workflow reads the synced progress file and includes "N cards due".
 - In-app: when the app is open it can also use the Notifications API for a same-day reminder.
 

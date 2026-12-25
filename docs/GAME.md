@@ -13,7 +13,7 @@ Same model as Forge: XP, levels and titles, a streak with freezes, daily and wee
 | Exercise item finished | 5 |
 | Dialogue run-through or role-play, every line revealed (once a day per dialogue) | 15 |
 | Lesson marked done in Sessions | 50 |
-| Daily quest / all four (perfect day) | 20 / +40 |
+| Daily quest / every quest of the day done | 20 / +40 |
 | Weekly quest / all five (perfect week) | 60 / +120 |
 | Unit epic steps | 30–150 each |
 | Achievements | 10–400 each |
@@ -26,13 +26,20 @@ Level *n* needs 100 × (*n*−1)² XP. Titles: 1 Newcomer 新手, 5 Tourist 游�
 
 ## Streak
 
-A day is active once you grade or answer 10 cards, finish 3 exercise items, practise a dialogue or have your lesson. Every 7 active days banks a freeze (max 2); a missed day spends one instead of breaking the streak. Coming back after 4+ days earns the Comeback achievement.
+A day is active once you grade or answer 5 cards (10 before 2026-12-25), finish 3 exercise items, practise a dialogue or have your lesson. Every 7 active days banks a freeze (max 2); a missed day spends one instead of breaking the streak. Coming back after 4+ days earns the Comeback achievement.
 
 ## Quests
 
-- **Daily** (targets in Settings): review 20 cards, learn 10 new words (met automatically when nothing new is left), answer 15 quiz questions, clear your due cards.
-- **Weekly** (Monday–Sunday): study 5 days; answer 60 quiz questions at 80%+; practise 2 dialogues; do 10 exercise items; have your lesson.
+- **Daily**: 5 cards. Any card answered counts: a flashcard grade, a new word, a quiz answer, a quick quiz, a grade made on the Android widget (counted on the day it was made). Five finish the day; the home screen then shows nothing left to do, and more cards are only an offer. The daily review cap (30 by default) is still the ceiling.
+- **Extra daily quests** (optional, off by default; Settings → "Extra daily quests", targets beside it): review 20 cards, learn 10 new words (met automatically when nothing new is left), answer 15 quiz questions, clear your due cards. Each day remembers whether they were on, so switching them off later takes nothing back.
+- **Weekly** (Monday–Sunday): study 3 days; answer 60 quiz questions at 80%+; practise 2 dialogues; do 10 exercise items; have your lesson.
 - **Unit epics**, one per unit with flashcards: meet every Set 1 word, every Set 2 word, the unit's particles (and numbers in Unit 2); practise every dialogue; finish every exercise; ace a unit-only quiz (20+ questions, 90% right first time); 80% of the unit's word cards mature.
+
+## The five-card day and older history
+
+The rules above apply from 2026-12-25 (`FIVE_FROM` in `js/game.js`). Because the game is recomputed from stored history, every rule that changed is gated on the date, so nothing already earned moves: a day before that date still has the four old daily quests, needs 10 answers to count toward the streak, and keeps its XP; a week that ended before it still asks for 5 study days. The week that contains the date, and every later one, asks for 3.
+
+From the same date each day's log also counts cards answered (`activity[date].n`), so a quiz answer that reschedules its card is one card, not two.
 
 ## Stats
 

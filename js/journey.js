@@ -13,13 +13,13 @@
   }
 
   // Compact card used on the home screen too.
-  Canto.views.questsCard = (C, { title = "Today's quests", full = false } = {}) => {
+  Canto.views.questsCard = (C, { title = C.today.quests.length > 1 ? "Today's quests" : 'Today', full = false } = {}) => {
     const box = h('div', { class: 'card' });
     const met = C.today.quests.filter((q) => q.met).length;
-    box.append(h('div', { class: 'row between' }, h('h2', { text: title }), h('span', { class: 'small muted', text: `${met}/${C.today.quests.length}` + (C.today.perfect ? ' · perfect day ☀️' : ` · all four +${G.XP.perfectDay} bonus`) })));
+    box.append(h('div', { class: 'row between' }, h('h2', { text: title }), h('span', { class: 'small muted', text: C.today.quests.length > 1 ? `${met}/${C.today.quests.length}` + (C.today.perfect ? ' · perfect day ☀️' : ` · all ${C.today.quests.length} +${G.XP.perfectDay} bonus`) : C.today.perfect ? 'done for today ☀️' : `+${G.XP.perfectDay} bonus when done` })));
     for (const q of C.today.quests) box.append(questRow(q, G.XP.daily));
     if (full && C.thisWeek) {
-      box.append(h('div', { class: 'row between mt' }, h('h3', { text: 'This week' }), h('span', { class: 'small muted', text: `${C.thisWeek.met}/${C.thisWeek.list.length}` + (C.thisWeek.perfect ? ' · perfect week 🌟' : ` · all five +${G.XP.perfectWeek}`) })));
+      box.append(h('div', { class: 'row between mt' }, h('h3', { text: 'This week' }), h('span', { class: 'small muted', text: `${C.thisWeek.met}/${C.thisWeek.list.length}` + (C.thisWeek.perfect ? ' · perfect week 🌟' : ` · all ${C.thisWeek.list.length} +${G.XP.perfectWeek}`) })));
       for (const q of C.thisWeek.list) box.append(questRow(q, G.XP.weekly));
     }
     return box;
@@ -48,7 +48,7 @@
         h('div', { class: 'stat' }, h('b', { text: '🔥 ' + C.streak.current }), h('span', { text: 'day streak' })),
         h('div', { class: 'stat' }, h('b', { text: String(C.streak.best) }), h('span', { text: 'best streak' })),
         h('div', { class: 'stat' }, h('b', { text: C.streak.freezes ? '❄️'.repeat(C.streak.freezes) : '0' }), h('span', { text: 'freezes' }))),
-      h('div', { class: 'tiny muted center', text: 'A day counts once you review or answer 10 cards, do 3 exercise items, practise a dialogue or have your lesson. Every 7 active days banks a freeze (max 2); a missed day spends one instead of breaking the streak.' })));
+      h('div', { class: 'tiny muted center', text: 'A day counts once you review or answer ' + G.floorAt(Canto.ui.today()) + ' cards, do 3 exercise items, practise a dialogue or have your lesson. Every 7 active days banks a freeze (max 2); a missed day spends one instead of breaking the streak.' })));
 
     wrap.append(h('div', { class: 'mt' }, Canto.views.questsCard(C, { full: true })));
 

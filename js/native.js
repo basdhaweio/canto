@@ -31,7 +31,7 @@ Canto.native = (() => {
     const due = [], fresh = [];
     for (const c of cards) { const s = p.cards[c.key]; if (Canto.srs.isNew(s)) fresh.push(c); else if (Canto.srs.isDue(s, today)) due.push(c); }
     const learnedToday = ((p.activity || {})[today] || {}).learned || 0;
-    const newLeft = Math.max(0, P().settings().newPerDay - learnedToday);
+    const newLeft = Canto.plan.off(today) ? 0 : Math.max(0, P().settings().newPerDay - learnedToday);
     // New cards: word → meaning before meaning → word, so a reverse card never gives its own answer away.
     const rank = { f: 0, p: 1, n: 1, r: 2, g: 3, d: 4 };
     const news = daySort(fresh, today).sort((a, b) => rank[a.kind] - rank[b.kind]).slice(0, newLeft);

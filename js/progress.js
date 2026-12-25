@@ -53,7 +53,7 @@ Canto.progress = (() => {
     reviews: {},      // YYYY-MM-DD -> count of grades given
     exercises: {},    // itemId -> { answer, result, done, ts }
     quiz: {},         // cardKey -> { r: right, w: wrong, c: close (tones off), last }
-    activity: {},     // date -> { g: {kind: n graded}, learned, q: {r, w, c}, tone, clear }  (game log)
+    activity: {},     // date -> { g: {kind: n graded}, learned, q: {r, w, c}, tone, clear, n: cards answered, x: extra quests on }  (game log)
     quizRuns: [],     // finished quizzes: { date, n, first, best, units, practice }
     dlg: {},          // dialogueId -> [dates practised]
     seen: {},         // what the game has already celebrated
@@ -67,6 +67,7 @@ Canto.progress = (() => {
       showJpOnFront: true,
       cardKinds: { f: true, r: true, p: true, n: true, g: false, d: false },
       hideTones: false,
+      extraQuests: false,  // the optional daily quests beside the five-card day
     },
     lastStudy: null,  // remembered flashcard setup
   };
@@ -154,6 +155,8 @@ Canto.progress = (() => {
     for (const [date, a] of Object.entries(incoming.activity || {})) {
       const cur = d.activity[date];
       if (!cur) { d.activity[date] = a; continue; }
+      if (cur.n !== undefined || a.n !== undefined) { const n = (e) => (e.n !== undefined ? e.n : Object.values(e.g || {}).reduce((x, y) => x + y, 0) + ((e.q && (e.q.r + e.q.w + e.q.c)) || 0)); cur.n = Math.max(n(cur), n(a)); }
+      if (a.x) cur.x = 1;
       for (const [k, n] of Object.entries(a.g || {})) cur.g[k] = Math.max(cur.g[k] || 0, n);
       for (const k of ['r', 'w', 'c']) cur.q[k] = Math.max(cur.q[k] || 0, (a.q || {})[k] || 0);
       cur.learned = Math.max(cur.learned || 0, a.learned || 0); cur.tone = Math.max(cur.tone || 0, a.tone || 0); cur.clear = cur.clear || a.clear;

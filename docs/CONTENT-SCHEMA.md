@@ -99,4 +99,7 @@ Consonants, vowels and tones are stored as `grammar` entries tagged `phonology`,
 
 ## `data/syllabus.json`
 
-Tutor schedule and per-session homework (TV episode questions), transcribed from Syllabus.pdf.
+Class time and per-session homework (TV episode questions), transcribed from Syllabus.pdf.
+
+- `weekday` (0 = Sunday … 6 = Saturday), `time_local` (`"HH:MM"`, 24-hour) and `timezone` (IANA name) say when the class meets, in the class's own zone. The app converts that to the phone's time zone.
+- The file is public, so it holds no meeting link, payment terms or other private detail (`tools/validate.py` rejects `meeting_link`, `policy` and `schedule`). A private plan kept only on the device (`localStorage['canto.plan']`, at `.applied.lesson`: `weekday`, `time`, `tz`, `link`, `paused`) can override the class time, pause lessons and supply the Join link; see `Canto.lesson()` in `js/app.js`.
