@@ -1,5 +1,6 @@
 package io.basdhaweio.canto
 
+import android.Manifest
 import android.annotation.SuppressLint
 import android.content.Intent
 import android.content.res.Configuration
@@ -56,6 +57,15 @@ class MainActivity : ComponentActivity() {
         } catch (e: Exception) {
             Toast.makeText(this, "Couldn't save the file", Toast.LENGTH_LONG).show()
         }
+    }
+
+    // Settings → Reminders, switched on: Android 13+ asks once; the page hears the answer (js/plan.js granted()).
+    private val askNotifications = registerForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->
+        tellNotify(ok)
+    }
+
+    private fun tellNotify(ok: Boolean) {
+        webView.evaluateJavascript("window.Canto&&Canto.plan&&Canto.plan.remind.granted($ok)", null)
     }
 
     @SuppressLint("SetJavaScriptEnabled", "JavascriptInterface")
@@ -143,6 +153,8 @@ class MainActivity : ComponentActivity() {
 
     override fun onResume() {
         super.onResume()
+        Reminders.opened(applicationContext)
+        WordWidget.render(applicationContext)
         // Coming back from the home screen: let the page pick up anything graded on the widget meanwhile.
         if (pageReady) webView.evaluateJavascript("window.Canto&&Canto.native&&Canto.native.pull()", null)
     }
@@ -159,6 +171,12 @@ class MainActivity : ComponentActivity() {
 
     // A widget tap or shortcut carries the page URL as the intent data; anything off-site is ignored.
     private fun targetUrl(intent: Intent?): String {
+        // canto://review (from the Forge app) is the page route #/review
+        val uri = intent?.data
+        if (uri != null && uri.scheme == "canto") {
+            val route = ((uri.host ?: "") + (uri.path ?: "")).filter { it.isLetterOrDigit() || it == '/' || it == '-' || it == '_' }
+            return "$LIVE_URL#/$route"
+        }
         val data = intent?.data?.toString() ?: return LIVE_URL
         return if (data.startsWith(LIVE_URL)) data else LIVE_URL
     }
@@ -182,6 +200,8 @@ class MainActivity : ComponentActivity() {
         try {
             startActivity(Intent(Intent.ACTION_VIEW, url))
         } catch (e: Exception) {
+            // forge://… with the Forge app not installed: the site in the browser instead
+            if (url.scheme == "forge") return openExternally(Uri.parse("https://$LIVE_HOST/forge/"))
             Toast.makeText(this, "No app can open ${url.host}", Toast.LENGTH_SHORT).show()
         }
         return true
@@ -231,5 +251,39 @@ class MainActivity : ComponentActivity() {
         fun theme(dark: Boolean) {
             runOnUiThread { applyBars(dark) }
         }
+
+        // The next 30 days of the word of the day (js/plan.js), for the WordWidget.
+        @JavascriptInterface
+        fun words(json: String) {
+            WordStore.save(applicationContext, json)
+            WordWidget.render(applicationContext)
+        }
+
+        // The next 14 days of reminders, sent after every change (js/plan.js). Stored and scheduled in Reminders.kt.
+        @JavascriptInterface
+        fun reminders(json: String) {
+            Reminders.save(applicationContext, json)
+        }
+
+        @JavascriptInterface
+        fun askNotify() {
+            runOnUiThread {
+                if (notifyNeedsNoAsk()) tellNotify(androidx.core.app.NotificationManagerCompat.from(this@MainActivity).areNotificationsEnabled())
+                else try { askNotifications.launch(Manifest.permission.POST_NOTIFICATIONS) } catch (e: Exception) { tellNotify(false) }
+            }
+        }
+
+        @JavascriptInterface
+        fun testReminder(seconds: Int) {
+            Reminders.test(applicationContext, seconds)
+        }
+
+        @JavascriptInterface
+        fun pauseReminders(days: Int) {
+            Reminders.pause(applicationContext, days)
+        }
+
+        @JavascriptInterface
+        fun reminderInfo(): String = Reminders.info(applicationContext)
     }
 }

@@ -2,6 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Reminders (Reminders.kt): asked for only when they are switched on in Settings; alarms are set again after a restart -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
     <!-- allowBackup=false, like Forge: progress lives in the page's own storage on this phone; Settings → Export
          progress is the way to keep or move a copy. -->
@@ -23,11 +26,44 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+            <!-- canto://review and the like: opened from the Forge app (the path is the page's #/ route) -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="canto" />
+            </intent-filter>
             <!-- long-press the icon: review, quiz, particles, dictionary -->
             <meta-data
                 android:name="android.app.shortcuts"
                 android:resource="@xml/shortcuts" />
         </activity>
+
+        <!-- Reminders: the alarm, the "Pause for a week" button, and re-setting the alarm after a restart, an update,
+             or a change of clock or time zone -->
+        <receiver
+            android:name=".ReminderReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Word of the day: a second, smaller widget -->
+        <receiver
+            android:name=".WordWidget"
+            android:exported="false"
+            android:label="@string/word_widget_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_word_info" />
+        </receiver>
 
         <!-- Home-screen flashcards: flip, skip, grade; grades are saved in the app the next time it opens -->
         <receiver

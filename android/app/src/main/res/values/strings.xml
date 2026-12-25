@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Canto</string>
+    <string name="word_widget_label">Canto · Word of the day</string>
+    <string name="word_widget_description">One Cantonese word a day: characters, Jyutping, meaning and a sentence it appears in.</string>
+    <string name="word_eyebrow">WORD OF THE DAY</string>
+    <string name="word_placeholder">粵</string>
+    <string name="word_hint">Open Canto once and this fills in</string>
     <string name="widget_label">Canto flashcards</string>
     <string name="widget_description">Your due Cantonese cards on the home screen: tap to flip, then grade. Grades are saved the next time Canto opens.</string>
     <string name="btn_show">Show answer</string>

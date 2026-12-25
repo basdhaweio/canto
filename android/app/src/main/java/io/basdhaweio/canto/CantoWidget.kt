@@ -215,6 +215,14 @@ object WidgetStore {
 
     fun pendingCount(ctx: Context) = pendingArray(ctx).length()
 
+    // A card graded on the widget today and not yet handed to the page: the daily reminder has no reason to fire.
+    fun gradedToday(ctx: Context): Boolean {
+        val a = pendingArray(ctx)
+        val day = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
+        for (i in 0 until a.length()) if (a.optJSONObject(i)?.optString("d") == day) return true
+        return false
+    }
+
     private fun pendingKeys(ctx: Context): Set<String> {
         val a = pendingArray(ctx)
         val out = HashSet<String>()

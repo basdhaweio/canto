@@ -45,6 +45,14 @@ runs out it says so and opens Review.
 
 Long-press the icon: **Review**, **Quiz**, **Particles** (particles & endings deck), **Dictionary**.
 
+## Reminders, word of the day, links
+
+- `window.CantoAndroid.reminders(json)`, `askNotify()`, `testReminder(seconds)`, `pauseReminders(days)`, `reminderInfo()`:
+  reminders that arrive with the app closed (`Reminders.kt`; rules in docs/PLAN.md). Notification permission is asked
+  for only when reminders are switched on in Settings.
+- `words(json)`: the next 30 days of the word of the day, for the second widget (`WordWidget`).
+- `canto://<route>` opens the app on that page; a `forge://` link in the page opens the Forge app, or its site.
+
 ## Building locally
 
 ```sh

@@ -7,10 +7,10 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="@drawable/widget_bg"
-    android:paddingStart="12dp"
-    android:paddingEnd="12dp"
-    android:paddingTop="10dp"
-    android:paddingBottom="8dp">
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="9dp">
 
     <!-- streak, level and XP: opens Canto -->
     <LinearLayout
@@ -30,7 +30,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:textColor="@color/widget_accent"
-                android:textSize="14sp"
+                android:textSize="17sp"
                 android:textStyle="bold"
                 android:maxLines="1"
                 android:text="@string/placeholder_streak" />
@@ -61,7 +61,7 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:layout_marginTop="6dp"
+        android:layout_marginTop="8dp"
         android:orientation="vertical"
         android:gravity="center"
         android:background="@drawable/widget_card"
@@ -85,7 +85,7 @@
             android:layout_height="wrap_content"
             android:gravity="center"
             android:textColor="@color/widget_text"
-            android:textSize="24sp"
+            android:textSize="27sp"
             android:maxLines="2"
             android:ellipsize="end"
             android:text="@string/placeholder_front" />
@@ -97,6 +97,7 @@
             android:gravity="center"
             android:textColor="@color/widget_accent"
             android:textSize="14sp"
+            android:textStyle="bold"
             android:maxLines="1"
             android:ellipsize="end"
             android:text="@string/placeholder_front2" />
@@ -133,7 +134,7 @@
         android:id="@+id/row_front"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="6dp"
+        android:layout_marginTop="8dp"
         android:orientation="horizontal"
         android:visibility="gone">
 
@@ -146,7 +147,7 @@
         android:id="@+id/row_back"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="6dp"
+        android:layout_marginTop="8dp"
         android:orientation="horizontal"
         android:visibility="gone">
 
@@ -159,7 +160,8 @@
         android:id="@+id/status"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="3dp"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
         android:textSize="10sp"
         android:textColor="@color/widget_muted"
         android:maxLines="1"

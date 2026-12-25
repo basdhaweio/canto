@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="canto_bg">#0F1318</color>
-    <color name="widget_bg">#F2161C24</color>
+    <color name="widget_bg">#FA1B222C</color>
+    <color name="widget_bg2">#FA10151B</color>
+    <color name="widget_line">#1FFFFFFF</color>
     <color name="widget_card">#1F2731</color>
     <color name="widget_text">#E6EBF2</color>
     <color name="widget_muted">#8A9BB0</color>
