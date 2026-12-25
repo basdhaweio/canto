@@ -57,7 +57,7 @@ Canto.plan = (() => {
       return { start: r.start, end: r.end || r.start };
     });
     if (p.reminders) { out.reminders = {}; for (const [k, v] of Object.entries(p.reminders)) if (k in TYPES) out.reminders[k] = !!v; }
-    if (p.links) out.links = { forge: !!p.links.forge };
+    // p.links (an older plan's switch for a button that opened Forge) is accepted and ignored: that button is gone.
     return out;
   }
 
@@ -78,7 +78,6 @@ Canto.plan = (() => {
       if (a !== b) add(a ? `🌙 No new cards on: ${a}. Reviews carry on, and the daily reminder rests.` : '🌙 The days off from new cards are cleared.', null);
     }
     for (const [k, v] of Object.entries(p.reminders || {})) if (typeOn(k) !== v) add(`🔔 Reminder “${TYPES[k][0]}”: ${v ? 'on' : 'off'}.`, () => setType(k, v));
-    if (p.links && !!P().settings().forgeRow !== p.links.forge) add(`⚒️ “One PT exercise” row after a session: ${p.links.forge ? 'shown' : 'hidden'}.`, () => P().setSetting('forgeRow', p.links.forge));
     return out;
   }
   const changes = (p) => steps(p).map((s) => s.text);
@@ -86,7 +85,7 @@ Canto.plan = (() => {
   // ---------- applying and undoing ----------
   function apply(p) {
     const cur = applied() || {};
-    const prev = { applied: st.applied ? Object.assign({}, st.applied) : null, floors: JSON.parse(JSON.stringify(P().settings().floors || [])), reminders: JSON.parse(JSON.stringify(P().settings().reminders || null)), forgeRow: !!P().settings().forgeRow };
+    const prev = { applied: st.applied ? Object.assign({}, st.applied) : null, floors: JSON.parse(JSON.stringify(P().settings().floors || [])), reminders: JSON.parse(JSON.stringify(P().settings().reminders || null)) };
     for (const s of steps(p)) if (s.run) s.run();
     st.applied = { rev: p.rev, at: Date.now(), lesson: Object.assign({}, cur.lesson || {}, p.lesson || {}), off: p.off || cur.off || [] };
     st.prev = prev; st.last = p; st.pending = null; st.locked = null; st.snoozed = null;
@@ -100,7 +99,6 @@ Canto.plan = (() => {
     const rev = st.applied.rev, prev = st.prev;
     P().setSetting('floors', prev.floors);
     P().setSetting('reminders', prev.reminders || undefined);
-    P().setSetting('forgeRow', prev.forgeRow);
     if (prev.applied) st.applied = prev.applied; else delete st.applied;
     delete st.prev;
     st.snoozed = rev;
@@ -225,8 +223,6 @@ Canto.plan = (() => {
         h('button', { class: 'btn primary mt', text: 'Read it', onClick: async () => { if (!ta.value.trim()) return; sh.close(); await take(ta.value.trim()); } })));
     };
     const tok = h('input', { type: 'password', placeholder: 'ghp_…', autocomplete: 'off', spellcheck: 'false' });
-    const forgeCb = h('input', { type: 'checkbox', checked: !!P().settings().forgeRow });
-    forgeCb.addEventListener('change', () => P().setSetting('forgeRow', forgeCb.checked));
     return h('div', { class: 'card mt' }, h('h2', { text: 'Plan' }),
       h('p', { class: 'small muted', text: 'A plan is a small private file that sets how many cards finish a day, the lesson time and its meeting link, days off from new cards, and reminders. A newer one shows what it would change first; nothing changes until you tap Apply.' }),
       h('div', { class: 'small', text: a ? `In use: revision ${a.rev}, applied ${new Date(a.at).toLocaleDateString(undefined, MD)}.` : 'No plan applied yet.' }),
@@ -242,8 +238,7 @@ Canto.plan = (() => {
       h('div', { class: 'small muted', text: st.token ? `GitHub is connected: Canto looks for ${FILE} in your gists when it opens and when you come back to it.${st.error ? ' Last try: ' + st.error : ''}` : `Optional: connect GitHub and Canto picks up ${FILE} from your secret gist by itself. Paste a token that has only the gist scope; it stays on this device.` }),
       st.token
         ? h('div', { class: 'btngroup mt' }, h('button', { class: 'btn sm', text: 'Check now', onClick: () => fetchGist({ loud: true }) }), h('button', { class: 'btn sm ghost', text: 'Disconnect', onClick: () => { delete st.token; delete st.gistId; delete st.locked; persist(); redrawNow(); } }))
-        : h('div', { class: 'row mt' }, tok, h('button', { class: 'btn sm', text: 'Connect', onClick: async () => { if (!tok.value.trim()) return; st.token = tok.value.trim(); persist(); await fetchGist({ loud: true }); if (st.error) { delete st.token; persist(); } redrawNow(); } })),
-      h('label', { class: 'toggle mt' }, forgeCb, ' Show “One PT exercise” (opens Forge) when a session ends'));
+        : h('div', { class: 'row mt' }, tok, h('button', { class: 'btn sm', text: 'Connect', onClick: async () => { if (!tok.value.trim()) return; st.token = tok.value.trim(); persist(); await fetchGist({ loud: true }); if (st.error) { delete st.token; persist(); } redrawNow(); } })));
   }
 
   // ================= reminders =================
@@ -375,14 +370,8 @@ Canto.plan = (() => {
       e.ex ? h('div', { class: 'small muted mt', text: (e.ex.zh ? e.ex.zh + ' · ' : '') + e.ex.jp + (e.ex.en ? ' — ' + e.ex.en : '') }) : null);
   }
 
-  // Forge link shown when a session ends (Settings → Plan switches it on).
-  function forgeRow() {
-    if (!P().settings().forgeRow) return null;
-    return h('a', { class: 'btn', href: Canto.native.on() ? 'forge://do/ptpick' : 'https://basdhaweio.github.io/forge/#/do/ptpick', target: Canto.native.on() ? null : '_blank', rel: 'noopener', text: '⚒️ One PT exercise' });
-  }
-
   function start() { push(); pushWords(); if (st.token) setTimeout(() => fetchGist(), 1500); }
 
   return { check, changes, apply, undo, canUndo, offer, pending, applied, off, card, settingsCard, remindCard, readText, fetchGist,
-    remind: { build, payload, push, granted, typeOn, setType, TYPES }, word, wordEntry, wordCard, pushWords, forgeRow, start };
+    remind: { build, payload, push, granted, typeOn, setType, TYPES }, word, wordEntry, wordCard, pushWords, start };
 })();

@@ -13,8 +13,7 @@ repository. The shape, with placeholders:
   "floor": 5,
   "lesson": { "weekday": 4, "time": "18:00", "tz": "America/New_York", "link": "https://…", "paused": false },
   "off": [{ "start": "YYYY-MM-DD", "end": "YYYY-MM-DD" }],
-  "reminders": { "cards": true, "lesson": false },
-  "links": { "forge": true }
+  "reminders": { "cards": true, "lesson": false }
 }
 ```
 
@@ -24,7 +23,6 @@ repository. The shape, with placeholders:
 - `lesson`: the class keeps its own time zone; the app shows it in the phone's. `link` puts a Join button on Home and
   Sessions. `paused` hides the next session and the lesson reminder.
 - `off`: days with no new cards (reviews carry on, the daily reminder rests).
-- `links.forge`: a "One PT exercise" button when a session ends, which opens the Forge app.
 
 How it arrives: **Settings → Plan → Import plan file** (or Paste a plan), or — if a GitHub token with only the `gist`
 scope is connected in Settings → Plan — as `canto-plan.json` in a secret gist, checked when the app opens and when you
@@ -58,4 +56,4 @@ appears in. The page hands the app the next 30 days of words, so the widget chan
 
 ## Opening the other app
 
-`canto://<route>` opens the Android app on that page (`canto://review` is what Forge's "Canto: 5 cards" row uses).
+`canto://<route>` opens the Android app on that page (for example `canto://review`).

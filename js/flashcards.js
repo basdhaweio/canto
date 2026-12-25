@@ -248,8 +248,7 @@
           h('div', { class: 'stat' }, h('b', { style: { color: 'var(--sky)' }, text: String(e) }), h('span', { text: 'easy' }))),
         h('div', { class: 'btngroup mt', style: { justifyContent: 'center' } },
           h('a', { class: 'btn primary', href: '#/study', text: 'Another session' }),
-          h('a', { class: 'btn', href: '#/', text: 'Home' }),
-          Canto.plan.forgeRow())));
+          h('a', { class: 'btn', href: '#/', text: 'Home' }))));
       counter.textContent = `${s.total} / ${s.total}`; bar.firstChild.style.width = '100%';
       Canto.session = null;
       const gained = Canto.game.compute().total - (s.xp0 || 0);

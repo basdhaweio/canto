@@ -362,8 +362,7 @@
       host.append(h('div', { class: 'btngroup mt', style: { justifyContent: 'center' } },
         missed.length ? h('button', { class: 'btn primary', text: `Retry the ${missed.length} missed (practice)`, onClick: () => startQuiz(shuffle(missed.map((m) => m.card)), { style: z.style, practice: true, title: 'Retry' }) }) : null,
         h('a', { class: 'btn', href: '#/quiz', text: 'New quiz' }),
-        h('a', { class: 'btn ghost', href: '#/', text: 'Home' }),
-        Canto.plan.forgeRow()));
+        h('a', { class: 'btn ghost', href: '#/', text: 'Home' })));
       counter.textContent = `${z.total} / ${z.total}`; bar.firstChild.style.width = '100%';
       let best = 0, run = 0;
       for (const x of z.results) { run = x.result === 'right' ? run + 1 : 0; best = Math.max(best, run); }
