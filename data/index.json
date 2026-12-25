@@ -1,7 +1,6 @@
 {
   "version": 1,
   "course": "Cantonese Tutoring Beginner",
-  "tutor": "Dr. Candise Lin",
   "units": [
     { "id": "unit-0", "number": 0, "title": "Phonology", "file": "units/unit-0.json" },
     { "id": "unit-1", "number": 1, "title": "Encounters", "file": "units/unit-1.json" },

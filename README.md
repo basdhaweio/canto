@@ -1,6 +1,6 @@
 # Canto
 
-A personal study app for the Cantonese tutoring course (Dr. Candise Lin). Everything from the course PDFs — vocabulary, dialogues, grammar notes, exercises, the syllabus — transcribed into JSON and served as an installable web app.
+A personal study app for a Cantonese tutoring course. Everything from the course PDFs — vocabulary, dialogues, grammar notes, exercises, the syllabus — transcribed into JSON and served as an installable web app.
 
 **Live:** https://basdhaweio.github.io/canto/
 
