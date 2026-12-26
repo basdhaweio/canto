@@ -7,6 +7,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.util.TypedValue
 import android.view.View
 import android.widget.RemoteViews
 import org.json.JSONArray
@@ -84,14 +85,33 @@ class CantoWidget : AppWidgetProvider() {
             } else {
                 val flipped = WidgetStore.flipped(ctx)
                 v.setOnClickPendingIntent(R.id.card, action(ctx, 12, ACTION_FLIP))
-                v.setTextViewText(R.id.tag, card.optString("tag"))
-                v.setTextViewText(R.id.front1, card.optString("f1"))
-                v.setTextViewText(R.id.front2, card.optString("f2"))
-                v.setViewVisibility(R.id.front2, if (card.optString("f2").isEmpty()) View.GONE else View.VISIBLE)
-                v.setTextViewText(R.id.back1, card.optString("b1"))
-                v.setTextViewText(R.id.back2, card.optString("b2"))
-                v.setViewVisibility(R.id.back1, if (flipped) View.VISIBLE else View.GONE)
-                v.setViewVisibility(R.id.back2, if (flipped && card.optString("b2").isNotEmpty()) View.VISIBLE else View.GONE)
+                val f1 = card.optString("f1")
+                val f2 = card.optString("f2")
+                // An answer with no first line (a number with no characters) moves its second line up.
+                val b1 = card.optString("b1").ifEmpty { card.optString("b2") }
+                val b2 = if (card.optString("b1").isEmpty()) "" else card.optString("b2")
+                if (!flipped) {
+                    v.setTextViewText(R.id.tag, card.optString("tag"))
+                    v.setTextViewText(R.id.front1, f1)
+                    size(v, R.id.front1, if (f1.length <= 10) 27f else if (f1.length <= 24) 21f else 17f)
+                    v.setTextViewText(R.id.front2, f2)
+                    v.setViewVisibility(R.id.front1, View.VISIBLE)
+                    v.setViewVisibility(R.id.front2, if (f2.isEmpty()) View.GONE else View.VISIBLE)
+                    v.setViewVisibility(R.id.back1, View.GONE)
+                    v.setViewVisibility(R.id.back2, View.GONE)
+                } else {
+                    // Flipped: the question shrinks to the one small line at the top and the answer takes the card.
+                    // The card is short and a LinearLayout gives its rows room in order, so a long question left at
+                    // full size above the answer pushed the answer out of sight.
+                    v.setTextViewText(R.id.tag, f1)
+                    v.setViewVisibility(R.id.front1, View.GONE)
+                    v.setViewVisibility(R.id.front2, View.GONE)
+                    v.setTextViewText(R.id.back1, b1)
+                    size(v, R.id.back1, if (b1.length <= 16) 24f else if (b1.length <= 32) 19f else 15f)
+                    v.setTextViewText(R.id.back2, b2)
+                    v.setViewVisibility(R.id.back1, View.VISIBLE)
+                    v.setViewVisibility(R.id.back2, if (b2.isEmpty()) View.GONE else View.VISIBLE)
+                }
                 v.setViewVisibility(R.id.row_front, if (flipped) View.GONE else View.VISIBLE)
                 v.setViewVisibility(R.id.row_back, if (flipped) View.VISIBLE else View.GONE)
             }
@@ -111,13 +131,17 @@ class CantoWidget : AppWidgetProvider() {
             v.setOnClickPendingIntent(R.id.card, open(ctx, 2, "#/review"))
             v.setTextViewText(R.id.tag, "")
             v.setTextViewText(R.id.front1, title)
+            size(v, R.id.front1, 21f)
             v.setTextViewText(R.id.front2, sub)
+            v.setViewVisibility(R.id.front1, View.VISIBLE)
             v.setViewVisibility(R.id.front2, View.VISIBLE)
             v.setViewVisibility(R.id.back1, View.GONE)
             v.setViewVisibility(R.id.back2, View.GONE)
             v.setViewVisibility(R.id.row_front, View.GONE)
             v.setViewVisibility(R.id.row_back, View.GONE)
         }
+
+        private fun size(v: RemoteViews, id: Int, sp: Float) = v.setTextViewTextSize(id, TypedValue.COMPLEX_UNIT_SP, sp)
 
         private fun action(ctx: Context, code: Int, what: String): PendingIntent {
             val i = Intent(ctx, CantoWidget::class.java).setAction(what)

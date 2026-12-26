@@ -55,7 +55,8 @@
             android:progressTint="@color/widget_accent" />
     </LinearLayout>
 
-    <!-- the card: tap to flip -->
+    <!-- the card: tap to flip. It is short, and rows get their room in order, so CantoWidget.kt sizes front1 and
+         back1 by length and, once flipped, shows the question in the small tag line with the answer below it. -->
     <LinearLayout
         android:id="@+id/card"
         android:layout_width="match_parent"
@@ -77,6 +78,7 @@
             android:textColor="@color/widget_muted"
             android:textSize="10sp"
             android:maxLines="1"
+            android:ellipsize="end"
             android:text="" />
 
         <TextView
